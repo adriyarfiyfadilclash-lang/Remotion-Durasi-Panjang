@@ -5,24 +5,24 @@ import type { Busana } from "../tokoh3d/TokohBaju";
 import type { Pose, Rupa } from "../tokoh3d/Tokoh3D";
 import { kulit, TINTA, V3 } from "../tokoh3d/tinta";
 
-type C = CanvasRenderingContext2D;
-type P = (az: number, t: number, luar?: number) => V3;
+export type C = CanvasRenderingContext2D;
+export type P = (az: number, t: number, luar?: number) => V3;
 
 // ---- Rincian jahitan
-const garis = (c: C, w: string, t: number, putus: number[] = []) => { c.strokeStyle = w; c.lineWidth = t; c.lineCap = c.lineJoin = "round"; c.setLineDash(putus); };
-const jalur = (c: C, p: [number, number][]) => { c.beginPath(); p.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); };
+export const garis = (c: C, w: string, t: number, putus: number[] = []) => { c.strokeStyle = w; c.lineWidth = t; c.lineCap = c.lineJoin = "round"; c.setLineDash(putus); };
+export const jalur = (c: C, p: [number, number][]) => { c.beginPath(); p.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); };
 /** Saku tempel dengan jahitan putus-putus dan tutup. */
-const saku = (c: C, x: number, y: number, w: number, h: number, a: string, benang: string, tutup = false) => { c.fillStyle = a; garis(c, TINTA, 6); c.beginPath(); c.moveTo(x, y); c.lineTo(x + w, y); c.lineTo(x + w, y + h * 0.78); c.lineTo(x + w / 2, y + h); c.lineTo(x, y + h * 0.78); c.closePath(); c.fill(); c.stroke(); garis(c, benang, 3, [9, 8]); jalur(c, [[x + 9, y + 12], [x + 9, y + h * 0.72], [x + w / 2, y + h - 13], [x + w - 9, y + h * 0.72], [x + w - 9, y + 12]]); c.setLineDash([]); if (tutup) { garis(c, TINTA, 5); jalur(c, [[x, y + h * 0.24], [x + w, y + h * 0.24]]); } };
-const kancing = (c: C, h: number, dari: number, sampai: number, n: number, a: string, benang: string) => { garis(c, TINTA, 6); jalur(c, [[490, h * dari], [490, h * sampai]]); garis(c, benang, 3, [9, 8]); jalur(c, [[536, h * dari], [536, h * sampai]]); c.setLineDash([]); for (let i = 0; i < n; i++) { c.fillStyle = a; garis(c, TINTA, 4); c.beginPath(); c.arc(513, h * (dari + ((i + 0.6) / n) * (sampai - dari)), 10, 0, 7); c.fill(); c.stroke(); } };
+export const saku = (c: C, x: number, y: number, w: number, h: number, a: string, benang: string, tutup = false) => { c.fillStyle = a; garis(c, TINTA, 6); c.beginPath(); c.moveTo(x, y); c.lineTo(x + w, y); c.lineTo(x + w, y + h * 0.78); c.lineTo(x + w / 2, y + h); c.lineTo(x, y + h * 0.78); c.closePath(); c.fill(); c.stroke(); garis(c, benang, 3, [9, 8]); jalur(c, [[x + 9, y + 12], [x + 9, y + h * 0.72], [x + w / 2, y + h - 13], [x + w - 9, y + h * 0.72], [x + w - 9, y + 12]]); c.setLineDash([]); if (tutup) { garis(c, TINTA, 5); jalur(c, [[x, y + h * 0.24], [x + w, y + h * 0.24]]); } };
+export const kancing = (c: C, h: number, dari: number, sampai: number, n: number, a: string, benang: string) => { garis(c, TINTA, 6); jalur(c, [[490, h * dari], [490, h * sampai]]); garis(c, benang, 3, [9, 8]); jalur(c, [[536, h * dari], [536, h * sampai]]); c.setLineDash([]); for (let i = 0; i < n; i++) { c.fillStyle = a; garis(c, TINTA, 4); c.beginPath(); c.arc(513, h * (dari + ((i + 0.6) / n) * (sampai - dari)), 10, 0, 7); c.fill(); c.stroke(); } };
 /** Lipatan kain di pinggang. */
-const lipatan = (c: C, h: number, y: number, a = "rgba(23,17,15,.42)") => { garis(c, a, 6); for (const [x, p, b] of [[322, 46, -12], [344, 32, 16], [702, -46, -12], [680, -32, 16]]) { c.beginPath(); c.moveTo(x, h * y + b); c.quadraticCurveTo(x + p * 0.5, h * y + b + 10, x + p, h * y + b + 4); c.stroke(); } };
+export const lipatan = (c: C, h: number, y: number, a = "rgba(23,17,15,.42)") => { garis(c, a, 6); for (const [x, p, b] of [[322, 46, -12], [344, 32, 16], [702, -46, -12], [680, -32, 16]]) { c.beginPath(); c.moveTo(x, h * y + b); c.quadraticCurveTo(x + p * 0.5, h * y + b + 10, x + p, h * y + b + 4); c.stroke(); } };
 /** Jahitan sejajar tepi bawah. */
-const kelim = (c: C, y: number, a: string) => { garis(c, a, 4, [12, 9]); jalur(c, [[0, y], [1024, y]]); c.setLineDash([]); };
+export const kelim = (c: C, y: number, a: string) => { garis(c, a, 4, [12, 9]); jalur(c, [[0, y], [1024, y]]); c.setLineDash([]); };
 const bunga = (c: C, x: number, y: number, u: number, a: string, inti: string) => { c.fillStyle = a; for (let k = 0; k < 5; k++) { c.beginPath(); c.arc(x + Math.cos(k * 1.257 - 0.3) * u * 0.55, y + Math.sin(k * 1.257 - 0.3) * u * 0.55, u * 0.4, 0, 7); c.fill(); } c.fillStyle = inti; c.beginPath(); c.arc(x, y, u * 0.28, 0, 7); c.fill(); };
 const kebun = (c: C, h: number, kolom: number, u: number, a: string[], inti: string) => { const l = 1024 / kolom, n = Math.round(h / l); for (let j = 0; j < n; j++) for (let i = 0; i < kolom; i++) bunga(c, (i + (j % 2 ? 0.75 : 0.25)) * l, (j + 0.5) * (h / n), u * (0.85 + 0.25 * ((i + j) % 2)), a[(i + j) % a.length], inti); };
 /** Batik kawung: empat kelopak bersilang. */
 const kawung = (c: C, h: number, a: string, titik: string, l = 85.33) => { for (let j = 0; j * l < h + l; j++) for (let i = 0; i < 1024 / l; i++) { const x = (i + 0.5) * l, y = (j + 0.5) * l; c.fillStyle = a; for (let k = 0; k < 4; k++) { c.beginPath(); c.ellipse(x + Math.cos(k * Math.PI / 2 + 0.785) * l * 0.29, y + Math.sin(k * Math.PI / 2 + 0.785) * l * 0.29, l * 0.24, l * 0.12, k * Math.PI / 2 + 0.785, 0, 7); c.fill(); } c.fillStyle = titik; c.beginPath(); c.arc(x, y, l * 0.06, 0, 7); c.fill(); } };
-const pita = (p: V3[], l: number, tutup = false) => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p.map((q) => new THREE.Vector3(...q)), tutup), p.length * 5, l, 8, tutup);
+export const pita = (p: V3[], l: number, tutup = false) => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p.map((q) => new THREE.Vector3(...q)), tutup), p.length * 5, l, 8, tutup);
 const kalung = (q: P, r: number, turun: number, w: string) => [{ g: pita(Array.from({ length: 15 }, (_, i) => { const x = (i / 14 - 0.5) * 2; return q(x * 0.95, 0.9 - turun * (1 - x * x), 0.045); }), 0.02 * r), w, t: 0.018 }, { g: new THREE.SphereGeometry(0.062 * r, 14, 12), w, t: 0.022, pos: q(0, 0.9 - turun - 0.02, 0.07) }];
 /** Kerah bulat lebar untuk gaun anak. */
 const kerahPeter = (q: P, w: string) => [-1, 1].map((s) => ({ g: kulit((u, v) => q(s * (0.05 + 1.5 * u), 0.93 - v * (0.05 + 0.12 * Math.sin(Math.min(1, u * 1.6 + 0.12) * Math.PI) ** 0.6), 0.04), 24, 6, s < 0), w, t: 0, tepi: [24, 6] as [number, number] }));

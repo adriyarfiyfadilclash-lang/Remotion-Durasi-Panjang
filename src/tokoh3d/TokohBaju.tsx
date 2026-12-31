@@ -60,7 +60,7 @@ const rakit = (R: Rupa) => {
   const mA = kain(A.warna, A.corak);
   bagian.push({ g: kulit((u, v) => P(-PI + 2 * PI * u, v), 56, 40), m: polosKain(dasar), t: 0.085 });
   bagian.push({ g: lembar(A.masuk ? 0.26 : A.bawah, 1, 0.045, A.masuk ? 0 : 0.045), m: mA, t: 0.085 });
-  if (!A.masuk) tinta.push(cincin(A.bawah, 0.1, 0.04, (az) => 0.004 * Math.sin(az * 5)));
+  if (!A.masuk) tinta.push(cincin(A.bawah, L ? 0.06 : 0.1, 0.04, (az) => 0.004 * Math.sin(az * 5)));
   if (A.masuk) { bagian.push({ g: lembar(0, 0.33, 0.075, 0), m: polosKain(dasar), t: 0.075 }); if (!B.sabuk) tinta.push(cincin(0.33, 0.085, 0.03)); }
   if (B.sabuk) { bagian.push({ g: lembar(0.29, 0.37, 0.1, 0), m: polosKain(B.sabuk), t: 0.035 }); tinta.push(cincin(0.29, 0.105, 0.022), cincin(0.37, 0.105, 0.022)); bagian.push({ g: kulit((u, v) => P(-0.16 + 0.32 * u, 0.283 + 0.094 * v, 0.14), 6, 4), m: polosKain("#f0c65a"), t: 0 }); tinta.push(sekeliling(bagian[bagian.length - 1].g, 6, 4, 0.024 * r)); }
   // Kerah
@@ -80,7 +80,7 @@ const rakit = (R: Rupa) => {
   }
   const mB = B.hias?.((az, t, luar = 0) => P(az, t, luar + 0.06), r).map((x) => ({ ...x, m: polosKain(x.w) })) ?? [];
   for (const x of mB) if (x.tepi) tinta.push(sekeliling(x.g, ...x.tepi, 0.024 * r));
-  const S = B.sepatu, kaki = (l: number, tg: number, naik = 0) => kulit((u, v) => { const f = 2 * PI * u, w = Math.max(0, Math.sin(v * PI)) ** 0.42; return [Math.cos(f) * w * l * r, (Math.max(-0.02 * w, Math.sin(f) * w * tg * (1.15 - 0.45 * v)) + naik) * r, (-0.2 + 0.62 * v) * r]; }, 24, 18, true);
+  const S = B.sepatu, kaki = (l: number, tg: number, naik = 0) => kulit((u, v) => { const f = 2 * PI * u, w = Math.max(0, Math.sin(v * PI)) ** 0.42; return [Math.cos(f) * w * l * r, (Math.max(-0.02 * w, Math.sin(f) * w * tg * (1.15 - 0.45 * v)) + naik) * r, (-0.2 + 0.62 * v) * r]; }, 24, 18);
   return {
     KEP, P, oval, pita, lebar, geser, bagian, tinta, hias: mB, gKepala: kulit((u, v) => KEP(-PI + 2 * PI * u, -PI / 2 + PI * v), 60, 40),
     mKulit: bahanTinta({ warna: "#ffffff", kilau: "kulit" }), mRuas: bahanTinta({ warna: "#17110f", kilau: "garis" }), mCelana: polosKain(celana?.warna ?? "#444"), mLipat: polosKain(celana?.lipat ?? celana?.warna ?? "#444"),

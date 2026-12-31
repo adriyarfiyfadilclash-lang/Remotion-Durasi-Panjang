@@ -11,9 +11,9 @@ import type { Pose } from "../tokoh3d/Tokoh3D";
 import { bahanTinta, suasanaTinta, V3 } from "../tokoh3d/tinta";
 import { tinggi, Tokoh, TOKOH } from "./pemeran";
 
-const { fontFamily } = loadFont("normal", { weights: ["600", "800"], subsets: ["latin"] });
+export const { fontFamily } = loadFont("normal", { weights: ["600", "800"], subsets: ["latin"] });
 type Tampak = "depan" | "samping" | "belakang";
-type Taruh = { t: Tokoh; x: number; tampak: Tampak };
+export type Taruh = { t: Tokoh; x: number; tampak: Tampak };
 const ARAH = { depan: 0.22, samping: 1.25, belakang: 2.85 };
 
 const kayu = bahanTinta({ warna: "#7a4a2b" });
@@ -42,7 +42,7 @@ const Kamera: React.FC<{ skala: number; tengah: number }> = ({ skala, tengah }) 
   }, [camera, size, skala, tengah]);
   return null;
 };
-const Barisan: React.FC<{ isi: Taruh[]; lebar: number; tinggiPx: number; skala: number; tengah: number; siluet?: boolean }> = ({ isi, lebar, tinggiPx, skala, tengah, siluet }) => {
+export const Barisan: React.FC<{ isi: Taruh[]; lebar: number; tinggiPx: number; skala: number; tengah: number; siluet?: boolean }> = ({ isi, lebar, tinggiPx, skala, tengah, siluet }) => {
   suasanaTinta(keadaanCahaya(9));
   return (
     <div style={{ width: lebar, height: tinggiPx, filter: siluet ? "brightness(0)" : undefined }}>
@@ -56,8 +56,8 @@ const Barisan: React.FC<{ isi: Taruh[]; lebar: number; tinggiPx: number; skala: 
   );
 };
 
-const LATAR = "linear-gradient(#cfe9f0 0%, #f4ead2 78%, #ead9b8 100%)";
-const Judul: React.FC<{ teks: string; sub: string }> = ({ teks, sub }) => <div style={{ position: "absolute", top: 34, left: 60, fontFamily, color: "#17110f" }}><div style={{ fontSize: 50, fontWeight: 800, lineHeight: 1.1 }}>{teks}</div><div style={{ fontSize: 27, fontWeight: 600, opacity: 0.75 }}>{sub}</div></div>;
+export const LATAR = "linear-gradient(#cfe9f0 0%, #f4ead2 78%, #ead9b8 100%)";
+export const Judul: React.FC<{ teks: string; sub: string }> = ({ teks, sub }) => <div style={{ position: "absolute", top: 34, left: 60, fontFamily, color: "#17110f" }}><div style={{ fontSize: 50, fontWeight: 800, lineHeight: 1.1 }}>{teks}</div><div style={{ fontSize: 27, fontWeight: 600, opacity: 0.75 }}>{sub}</div></div>;
 const acuan = tinggi(TOKOH[2].rupa), JARAK = 1.02;
 const letak = (i: number) => (i - (TOKOH.length - 1) / 2) * JARAK;
 
