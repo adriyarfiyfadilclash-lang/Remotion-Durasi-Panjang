@@ -11,3 +11,5 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+// Tokoh 3D dirender tanpa kartu grafis di server.
+Config.setChromiumOpenGlRenderer("swangle");

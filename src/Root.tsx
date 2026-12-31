@@ -1,18 +1,49 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { TesKoneksi } from "./TesKoneksi";
+import { LembarDekat, LembarSisi, LembarWarna } from "./tokoh/LembarTokoh";
 import tes from "./data/tes.json";
 
 const FPS = 30;
 const EKOR_DETIK = 0.6;
 
 export const RemotionRoot: React.FC = () => (
-  <Composition
-    id="TesKoneksi"
-    component={TesKoneksi}
-    width={1920}
-    height={1080}
-    fps={FPS}
-    durationInFrames={Math.ceil((tes.durasiDetik + EKOR_DETIK) * FPS)}
-    defaultProps={tes}
-  />
+  <>
+    <Composition
+      id="TesKoneksi"
+      component={TesKoneksi}
+      width={1920}
+      height={1080}
+      fps={FPS}
+      durationInFrames={Math.ceil((tes.durasiDetik + EKOR_DETIK) * FPS)}
+      defaultProps={tes}
+    />
+    <Still
+      id="LembarTokoh"
+      component={LembarWarna}
+      width={1920}
+      height={1080}
+    />
+    <Still
+      id="LembarSiluet"
+      component={LembarWarna}
+      width={1920}
+      height={1080}
+      defaultProps={{ siluet: true }}
+    />
+    <Still id="LembarSisi" component={LembarSisi} width={1920} height={1080} />
+    <Still
+      id="DekatTua"
+      component={LembarDekat}
+      width={1920}
+      height={1080}
+      defaultProps={{ dari: 0, judul: "Orang tua dan dewasa" }}
+    />
+    <Still
+      id="DekatMuda"
+      component={LembarDekat}
+      width={1920}
+      height={1080}
+      defaultProps={{ dari: 4, judul: "Remaja dan anak" }}
+    />
+  </>
 );
