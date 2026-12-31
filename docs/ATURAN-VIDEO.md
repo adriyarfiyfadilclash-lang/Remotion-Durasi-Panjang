@@ -1,4 +1,6 @@
-# Aturan video
+# Aturan video (versi durasi panjang)
+
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Bagian 26 adalah permintaan terbaru pengguna dan menang atas semua bagian lain.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -21,7 +23,7 @@ Mulai film berikutnya, bentuk, bahan, warna, garis, dan cahaya latar mengikuti b
 - Kamera sudut lebar; tokoh ditata di depan, tengah, dan belakang.
 
 ### Subtitle
-- 1-3 kata, putih tebal, garis luar hitam tebal, di sekitar 70% tinggi layar.
+- 1-3 kata, putih tebal, garis luar hitam tebal, di sekitar 85% tinggi layar (rasio 16:9, bagian 26.1).
 
 ### Dilarang
 - Kulit berwarna, hidung, leher, atau tangan dan kaki berdaging.
@@ -67,7 +69,7 @@ Contoh salah: "Kapal Perang yang Menyamar Jadi Pulau" (kejutannya bocor).
 Contoh benar: "Pulau yang Pindah Setiap Malam".
 
 ## 2. Durasi
-- Minimal 60 detik, maksimal 179 detik.
+- Minimal 10 menit, maksimal 15 menit (600-900 detik; 18.000-27.000 frame pada 30 fps). Rinciannya di 26.2.
 
 ## 3. Suara
 - Narator selalu Irsal, dan tidak berlebihan: cerita terutama lewat adegan dan dialog.
@@ -435,7 +437,7 @@ Berlaku untuk film berikutnya. Film yang sudah dikirim tidak diubah kecuali dimi
 | Cuaca | langit, angin, hujan terpisah | satu setelan cuaca untuk semua |
 | Kamera | perpindahan 3D, over-the-shoulder, sudut rendah dan tinggi | daftar shot wajib otomatis |
 
-- Batas gerak mesin adalah `N` di `hidup.ts` (5400 frame). Film yang lebih panjang dari `N` membuat tokoh membeku di akhir. Cek: `N` lebih besar dari total frame sebelum render.
+- Batas gerak mesin adalah `N` di `hidup.ts` (5400 frame). Film yang lebih panjang dari `N` membuat tokoh membeku di akhir. Cek: `N` lebih besar dari total frame sebelum render (film 15 menit = 27.000 frame, jadi `N` wajib dinaikkan).
 - Rekaman suara dan render penuh dijalankan bergantian, tidak bersamaan.
 
 Rotasi 90 dan 135 derajat berarti gambar baru untuk tokoh. Karena gaya gambar terkunci, lembar putarnya diperlihatkan ke pengguna dulu sebelum dipakai di film.
@@ -772,7 +774,7 @@ Penilaian pengguna atas video warung, denda, dan antrean: bagus, tetapi judul da
 - Ada satu momen luka di tengah cerita, 2-3 detik tanpa narator: wajah dekat, tangan berhenti, musik diam. Jangan langsung ditutup lelucon atau fakta.
 - Masalah memburuk minimal tiga kali karena pilihan tokoh sendiri. Pada titik balik, tokoh memilih sesuatu yang ada harganya.
 - Narator tidak menyebut perasaan atau kesimpulan yang sudah terlihat di gambar.
-- Fakta masuk karena kejadian memaksanya muncul: paling banyak dua blok, masing-masing paling lama 12 detik.
+- Fakta masuk karena kejadian memaksanya muncul: paling banyak satu blok per babak (26.2), masing-masing paling lama 12 detik.
 - Cek: hapus semua kalimat narator lalu baca ulang. Rasa dan konfliknya harus tetap terbaca dari dialog dan tindakan. Tulis satu kata rasa untuk tiap adegan; bila tiga adegan berurutan rasanya sama, ubah.
 
 ### 24.3 Komedi akhir
@@ -836,7 +838,7 @@ Ukuran memakai jari-jari kepala (r), diambil dari tokoh pantai dan listrik.
 - Cek: tutup kepalanya dengan tangan. Bila badannya tidak bisa disebut sebagai baju apa, gambar ulang.
 
 ### 25.4 Panjang mengikuti cerita
-- Tidak ada durasi yang dikejar. Tulis cerita dulu, lalu panjangnya mengikuti isi, asalkan 60-179 detik. Cerita yang selesai di 80 detik tidak dipanjangkan; cerita yang memang kaya tidak dipotong dan akhirnya tidak diburu-buru.
+- Panjang film 10-15 menit (26.2). Pilih cerita yang bahannya memang cukup. Bila naskah selesai sebelum 10 menit, ganti atau perkaya ceritanya (masalah, tokoh, rahasia baru), jangan mengulur adegan. Akhir cerita tidak diburu-buru.
 - **Setiap adegan membawa hal baru**: kejadian, rahasia, kegagalan, lelucon, atau perubahan sikap. Paling lama 10 detik tanpa hal baru.
 - Cek buang: hapus satu adegan lalu baca ulang. Bila cerita masih utuh, adegan itu dibuang.
 - Tidak mengulang informasi: narator tidak menceritakan yang sudah terlihat, tokoh tidak menjelaskan lelucon atau twist yang baru saja terjadi.
@@ -878,3 +880,58 @@ Patokan gambar: `docs/patokan-tokoh-baru.jpg` (depan, disandingkan dengan pantai
 **Enam contoh orangnya**: remaja perempuan berkuncir dua dan hoodie; pemuda kurus tinggi dengan kemeja kotak-kotak terbuka; nenek mungil bersanggul dan kebaya; anak SD bertopi dan ransel; ibu berkerudung dan tunik bunga; pegawai kurus berkacamata dan dasi. Ini contoh cara membuat, bukan pemeran tetap: tiap cerita tetap memakai orang baru menurut 25.1.
 
 **Pemeriksaan gambar**: setiap tokoh baru dilihat dari depan, belakang, dan samping saat berjalan. Tidak boleh ada kain tertembus, celah di ujung kain, garis putus, atau motif menumpuk. Tokoh ini baru diperiksa lewat gambar diam; sebelum video pertama yang memakainya, periksa juga saat bergerak (duduk, menjangkau, berbalik).
+
+## 26. Rasio, durasi, pakaian, dan bentuk tokoh (permintaan pengguna, 31 Des 2026)
+Menang atas semua bagian lain. Kulit putih, tanpa hidung, tanpa leher, serta tangan dan kaki garis hitam (bagian 0) tidak berubah. Permintaan pengguna: rasio 16:9, durasi 10-15 menit, pakaian bagus dan tidak asal, beda pria-wanita dan anak-orang tua jelas. Angka dan baris "Cek" adalah ukuran kerja dari Claude dan boleh diubah.
+
+### 26.1 Rasio 16:9
+- Semua video 1920x1080, 30 fps. Tidak memakai tata letak tegak.
+- Manfaatkan lebar layar: dua atau tiga tokoh dalam satu gambar, ruang di arah pandang, latar terlihat di kiri dan kanan. Jangan menaruh satu tokoh di tengah dengan sisi kosong terus-menerus.
+- Subtitle di sekitar 85% tinggi layar, tidak menutupi wajah atau kejadian penting. Teks dan wajah minimal 5% dari tepi layar.
+- Cek: di gambar yang dikecilkan selebar layar HP, wajah tokoh yang bicara dan subtitle tetap terbaca.
+
+### 26.2 Durasi 10-15 menit
+- 600-900 detik. Naskah kira-kira 1.300-2.300 kata termasuk dialog; panjang pasti diukur dari suara jadi.
+- Dibagi 5-7 babak, masing-masing 1,5-3 menit. Tiap babak punya masalah sendiri, mengubah keadaan, dan ditutup pertanyaan baru. Babak yang bisa dibuang tanpa merusak cerita, dibuang.
+- Hook tetap 3 detik pertama; taruhan jelas sebelum detik 15; janji besar cerita terasa sebelum detik 45.
+- Tiap adegan membawa hal baru, paling lama 10 detik tanpa hal baru (25.4 tetap berlaku). Tiap 2-3 menit ada kejutan atau perubahan arah yang besar.
+- Ada satu cerita utama dan paling banyak satu cerita sampingan yang bertemu di akhir. Momen luka (24.2) minimal satu, puncak di 70-85% durasi.
+- Minimal 4 tempat atau suasana berbeda. Tempat yang dipakai lagi diambil dari sudut, jam, atau keadaan lain.
+- Lelucon yang tercatat di `lucu` minimal 12, tersebar di semua babak, dan minimal satu lelucon berulang yang makin parah sampai akhir.
+- Pengerjaan per babak: naskah utuh disetujui dulu, lalu suara, gambar, dan pemeriksaan dikerjakan satu babak demi satu babak.
+
+### 26.3 Pakaian harus bagus dan dipikirkan
+- Tiap tokoh punya **lembar pakaian** sebelum digambar: siapa dia, pekerjaan, keadaan ekonomi, tempat, jam, cuaca, dan alasan tiap potong pakaiannya.
+- Potongan lengkap: atasan dengan kerah atau garis leher, lengan dengan manset atau keliman, bawahan, alas kaki, dan satu aksesori yang dipakai di cerita. Minimal tiga rincian jahitan yang terlihat (kancing, saku, ritsleting, lipatan, sabuk, renda, bordir, tambalan).
+- Warna direncanakan: satu warna utama, satu pendamping, satu aksen. Tokoh dalam satu gambar tidak memakai warna utama yang sama, dan pakaian tidak menyatu dengan latar.
+- Paling banyak satu motif ramai per tokoh; motif mengikuti lekuk kain dan ukurannya sesuai badan.
+- Pakaian pas di badan: tidak seperti karung, tidak menembus badan, tidak mengilap seperti plastik, ikut bergerak saat tokoh bergerak.
+- Sederhana boleh, asal-asalan tidak. Tokoh miskin pun bajunya digambar rapi, misalnya warnanya pudar atau ada tambalan yang jelas.
+- Cerita beberapa hari: tokoh berganti baju sesuai acara dan waktu, tetapi ciri khasnya tetap supaya mudah dikenali.
+- Cek: tutup kepalanya. Jenis baju, pekerjaan atau keadaan orangnya, harus tetap bisa ditebak.
+
+### 26.4 Pria, wanita, anak, dan orang tua harus langsung terbaca
+Dibedakan lewat bentuk, bukan hanya warna atau tulisan. Lebar badan tetap 1,2-1,8 r (25.2).
+
+| Tokoh | Tinggi (pria dewasa = 100%) | Badan | Kepala, rambut, wajah | Gerak |
+|---|---|---|---|---|
+| Pria dewasa | 100% | Bahu lebih lebar daripada pinggul, badan lurus | Alis tebal, rambut pendek; kumis atau janggut hanya sesekali | Langkah lebar |
+| Wanita dewasa | 92-97% | Bahu lebih sempit, pinggang sedikit ramping, pinggul membulat | Bulu mata, alis lebih tipis, rambut berbentuk (panjang, sanggul, kuncir) atau kerudung | Langkah lebih rapat, gestur sesuai sifat |
+| Remaja | 85-92% | Ramping, kaki dan tangan tampak panjang | Rambut bergaya, wajah lebih muda | Lincah, kadang canggung |
+| Anak 6-12 tahun | 55-70% | Badan dan kaki pendek, kepala tampak besar | Mata lebih besar dan lebih rendah di wajah, pipi merah, alis pendek | Cepat, banyak bergerak |
+| Balita | 40-50% | Badan bulat, kaki sangat pendek | Rambut tipis, mata besar | Langkah goyah |
+| Orang tua | 85-93% | Punggung sedikit bungkuk, bahu turun | Uban, garis keriput di mata dan pipi, alis putih, kadang kacamata | Pelan, ada jeda, kadang bertongkat |
+
+- Orang tua pria dan wanita tetap dibedakan, begitu juga anak laki-laki dan perempuan: gabungkan ciri umur dengan ciri rambut, wajah, dan pakaian.
+- Tiap tokoh memakai minimal tiga pembeda dari kolom yang berlainan. Warna baju tidak dihitung.
+- Tabel ini bawaan. Tokoh boleh menyimpang bila ceritanya butuh (misalnya ibu yang tinggi besar), asal pembeda lain diperkuat.
+- Umur dan jenis kelamin suara cocok dengan gambarnya.
+- `pemeran` di `rencana` ditambah `kelamin` (pria, wanita), `lembarBaju`, dan `pembeda` (minimal tiga).
+- Cek: buat semua tokoh hitam polos berjajar. Orang yang belum tahu ceritanya harus bisa menebak mana pria, wanita, anak, dan orang tua. Bila ragu, gambar ulang.
+
+### 26.5 Sebelum tokoh dianimasikan
+Kirim satu lembar 16:9 berisi: semua tokoh berdiri utuh dengan perbandingan tinggi yang benar, versi hitam polosnya, dan tampak depan, samping, serta belakang tokoh utama. Tunggu persetujuan pengguna.
+
+### 26.6 Yang belum siap
+- Mesin tokoh, `cek-naskah.mjs`, dan `gerbang.mjs` masih di repo Remotion-Short dan dibuat untuk 9:16, 60-179 detik. Saat dipindahkan, batas dan bidang barunya harus mengikuti bagian ini.
+- Dengan kecepatan yang tercatat di 17.11 (1,8-2,5 detik per frame), film 10-15 menit butuh kira-kira 9-19 jam render. Render dicicil per babak, dan waktunya diukur ulang sebelum film pertama dikerjakan penuh.
