@@ -1,0 +1,118 @@
+{
+  "audio": "audio/tes.mp3",
+  "durasiDetik": 8.8,
+  "captions": [
+    {
+      "text": " Halo!",
+      "startMs": 0,
+      "endMs": 260,
+      "timestampMs": 130,
+      "confidence": 0.79
+    },
+    {
+      "text": " Ini",
+      "startMs": 680,
+      "endMs": 980,
+      "timestampMs": 830,
+      "confidence": 0.972
+    },
+    {
+      "text": " tes",
+      "startMs": 980,
+      "endMs": 1300,
+      "timestampMs": 1140,
+      "confidence": 0.001
+    },
+    {
+      "text": " suara",
+      "startMs": 1300,
+      "endMs": 1580,
+      "timestampMs": 1440,
+      "confidence": 0.979
+    },
+    {
+      "text": " pertama.",
+      "startMs": 1580,
+      "endMs": 1920,
+      "timestampMs": 1750,
+      "confidence": 0.997
+    },
+    {
+      "text": " Remotion,",
+      "startMs": 2520,
+      "endMs": 3120,
+      "timestampMs": 2820,
+      "confidence": 0.669
+    },
+    {
+      "text": " Whisper,",
+      "startMs": 3600,
+      "endMs": 4080,
+      "timestampMs": 3840,
+      "confidence": 0.968
+    },
+    {
+      "text": " dan",
+      "startMs": 4360,
+      "endMs": 4420,
+      "timestampMs": 4390,
+      "confidence": 0.985
+    },
+    {
+      "text": " ElevenLabs",
+      "startMs": 4420,
+      "endMs": 5280,
+      "timestampMs": 4850,
+      "confidence": 0.379
+    },
+    {
+      "text": " sekarang",
+      "startMs": 5280,
+      "endMs": 5740,
+      "timestampMs": 5510,
+      "confidence": 0.973
+    },
+    {
+      "text": " sudah",
+      "startMs": 5740,
+      "endMs": 6060,
+      "timestampMs": 5900,
+      "confidence": 0.993
+    },
+    {
+      "text": " terhubung.",
+      "startMs": 6060,
+      "endMs": 6700,
+      "timestampMs": 6380,
+      "confidence": 0.601
+    },
+    {
+      "text": " Kita",
+      "startMs": 7180,
+      "endMs": 7380,
+      "timestampMs": 7280,
+      "confidence": 0.991
+    },
+    {
+      "text": " siap",
+      "startMs": 7380,
+      "endMs": 7800,
+      "timestampMs": 7590,
+      "confidence": 0.995
+    },
+    {
+      "text": " membuat",
+      "startMs": 7800,
+      "endMs": 8120,
+      "timestampMs": 7960,
+      "confidence": 0.992
+    },
+    {
+      "text": " video.",
+      "startMs": 8120,
+      "endMs": 8440,
+      "timestampMs": 8280,
+      "confidence": 0.997
+    }
+  ]
+}
