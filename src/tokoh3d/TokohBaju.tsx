@@ -65,7 +65,7 @@ const rakit = (R: Rupa) => {
   if (B.sabuk) { bagian.push({ g: lembar(0.29, 0.37, 0.1, 0), m: polosKain(B.sabuk), t: 0.035 }); tinta.push(cincin(0.29, 0.105, 0.022), cincin(0.37, 0.105, 0.022)); bagian.push({ g: kulit((u, v) => P(-0.16 + 0.32 * u, 0.283 + 0.094 * v, 0.14), 6, 4), m: polosKain("#f0c65a"), t: 0 }); tinta.push(sekeliling(bagian[bagian.length - 1].g, 6, 4, 0.024 * r)); }
   // Kerah
   const wK = A.warnaKerah ?? A.warna;
-  if (A.kerah === "bulat") { bagian.push({ g: cincin(0.86, 0.05, 0.06, (az) => -0.05 * Math.max(0, Math.cos(az)) ** 2), m: polosKain(wK), t: 0.03 }); }
+  if (A.kerah === "bulat") { bagian.push({ g: cincin(0.86, L ? 0.01 : 0.05, 0.06, (az) => -0.05 * Math.max(0, Math.cos(az)) ** 2), m: polosKain(wK), t: 0.03 }); }
   if (A.kerah === "v") for (const s of [-1, 1]) bagian.push({ g: tali([P(s * 1.5, 0.92, 0.07), P(s * 0.75, 0.86, 0.075), P(s * 0.3, 0.74, 0.075), P(0, 0.62, 0.07)], 0.055 * r), m: polosKain(wK), t: 0.03 });
   const kerahLipat = (w: string, luar: number, buka = 0.04) => { for (const s of [-1, 1]) bagian.push({ g: kulit((u, v) => { const az = s * (buka + (3.12 - buka) * u), puncak = 0.925 - 0.045 * Math.cos(az), ujung = Math.max(0, 1 - Math.abs(u - 0.14) / 0.14) * 0.085; return P(az, puncak - v * (0.06 + ujung), luar + 0.05 * Math.sin(v * PI) + 0.015 * v); }, 48, 8, s < 0), m: polosKain(w), t: 0 }); for (const x of bagian.slice(-2)) tinta.push(sekeliling(x.g, 48, 8, 0.026 * r)); };
   if (A.kerah === "kemeja" && !L?.kerah) kerahLipat(wK, 0.07);
@@ -123,7 +123,7 @@ export const TokohBaju: React.FC<{ rupa: Rupa; pose: Pose; pos?: V3; arah?: numb
     const bentuk = (f: number): [number, number] => [Math.cos(f), Math.sin(f) > 0 ? Math.sin(f) * 0.42 + senyum * 0.35 * Math.cos(f) ** 2 : Math.sin(f) * (1 + senyum * 0.3) + senyum * 0.35 * Math.cos(f) ** 2];
     const ix = Math.max(-1, Math.min(1, mata[0])) * (ma - 0.1), iy = Math.max(-1, Math.min(1, mata[1])) * (mb - 0.13);
     return {
-      tepi: [-1, 1].map((s) => oval(s * d, y, ma + 0.045, mb * buka + 0.045, 0.012)), putih: buka > 0.2 ? [-1, 1].map((s) => oval(s * d, y, ma, mb * buka, 0.02)) : [],
+      tepi: [-1, 1].map((s) => buka < 0.15 ? pita((t) => { const x = (t - 0.5) * 2; return [s * d + x * ma, y + (senyum > 0.3 ? 0.13 : -0.1) * (1 - x * x) - (senyum > 0.3 ? 0.05 : 0)]; }, (t) => 0.075 * (0.55 + 0.45 * Math.sin(t * PI)), 0.02) : oval(s * d, y, ma + 0.045, mb * buka + 0.045, 0.012)), putih: buka > 0.2 ? [-1, 1].map((s) => oval(s * d, y, ma, mb * buka, 0.02)) : [],
       hitam: buka > 0.35 ? [-1, 1].map((s) => oval(s * d + ix, y + iy * buka, 0.105, Math.min(0.115, mb * buka * 0.9), 0.028)) : [], titik: buka > 0.6 ? [-1, 1].map((s) => oval(s * d + ix - 0.035, y + 0.042 + iy * buka, 0.034, 0.036, 0.036)) : [],
       bulu: R.lentik ? [-1, 1].flatMap((s) => [0, 1].map((i) => batang([a.KEP(s * (d + (ma + 0.03) * (0.88 - i * 0.34)), y + (mb * buka + 0.03) * (0.5 + i * 0.36), 0.03), a.KEP(s * (d + ma + 0.13 - i * 0.09), y + mb * buka + 0.05 + i * 0.05, 0.05)], 0.02 * r, 6))) : [],
       alis: [-1, 1].map((s) => pita((t) => { const x = (t - 0.5) * 2; return [s * d + x * 0.2, y + mb + 0.13 + alis * 0.09 + s * x * (alis < 0 ? -0.05 - 0.2 * alis : -0.05 * (1 + alis)) - x * x * 0.06]; }, (t) => R.alis * (0.55 + 0.45 * Math.sin(t * PI)), 0.03)),
@@ -147,7 +147,7 @@ export const TokohBaju: React.FC<{ rupa: Rupa; pose: Pose; pos?: V3; arah?: numb
     const lenganBaju = (n: number, tb: number) => lengan.map((l) => pipa([l.bahu, l.sendi, l.ujung], n, (t) => (tb + 0.05 * (1 - t) ** 2 + (n < 0.6 ? 0.05 * t : -0.02 * t)) * r));
     const Lu = B.luar && B.luar.lengan > 0 ? B.luar : undefined, lb = B.atas.lebar ?? 0.17;
     const baju = Lu ? lenganBaju(Lu.lengan, lb + 0.02) : B.atas.lengan > 0 ? lenganBaju(B.atas.lengan, lb) : [], dalam = Lu && B.atas.lengan > Lu.lengan ? lenganBaju(B.atas.lengan, lb - 0.03) : [];
-    const c = B.celana, celana = c ? tungkai.map((t) => pipa([dunia([t.s * 0.3 * bw * r, 0.42 * r, 0]), t.h, t.sendi, t.ujung], c.panjang * 0.96, (v) => ((c.lebar ?? 0.19) + (R.siluet === "pria" ? 0.21 : 0.15) * (1 - v) ** 3 + (c.panjang < 0.7 ? 0.05 * v : 0)) * r)) : [];
+    const c = B.celana, celana = c ? tungkai.map((t) => pipa([dunia([t.s * 0.3 * bw * r, 0.42 * r, 0]), t.h, t.sendi, t.ujung], c.panjang * 0.96, (v) => ((c.lebar ?? 0.19) + (R.siluet === "pria" ? 0.21 : 0.15) * (1 - v) ** 3 * (B.atas.masuk ? 1 : 0.25 + 0.75 * halus(0.02, 0.2, v)) + (c.panjang < 0.7 ? 0.05 * v : 0)) * r)) : [];
     const bahuBaju = baju.length ? lengan.map((l) => l.bahu) : [], jariBahu = ((Lu ? lb + 0.02 : lb) + 0.05) * r;
     return { bahuBaju, gBahu: new THREE.SphereGeometry(jariBahu, 20, 16), g: [...lengan.map((l) => batang([l.bahu, l.sendi, l.ujung], R1)), ...tungkai.map((t) => batang([t.h, t.sendi, t.ujung], R1))], jari, bulat: [...lengan.map((l) => l.ujung), ...tungkai.map((t) => t.ujung)], tungkai, baju, dalam, celana, cincin: [...baju, ...dalam, ...celana].map((x) => tali(x.ujung, 0.056 * r, true)), manset: [...((Lu?.ujung ?? B.atas.ujung) ? baju : []), ...(c?.lipat ? celana : [])].map((x) => tali(x.manset, 0.03 * r, true)) };
   }, [R, a, JSON.stringify(P)]);

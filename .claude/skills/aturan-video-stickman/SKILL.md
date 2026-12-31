@@ -17,7 +17,8 @@ File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Ge
 - **Pakaian bagus, tidak asal**: tiap tokoh punya lembar pakaian (siapa dia, pekerjaan, tempat, cuaca, alasan bajunya), potongan lengkap, minimal tiga rincian jahitan, tiga warna yang direncanakan, pas di badan.
 - **Pria, wanita, anak, remaja, dan orang tua langsung terbaca** dari tinggi, bentuk badan, rambut, wajah, dan gerak. Minimal tiga pembeda per tokoh; warna baju tidak dihitung. Tabel ukurannya di 26.4.
 - **Uji siluet**: semua tokoh dihitamkan dan dijajarkan; pria, wanita, anak, dan orang tua harus tetap bisa ditebak.
-- **Gambar acuan tokoh (disetujui Arke)**: `docs/acuan-tokoh/1` sampai `5`. Lihat dulu sebelum membuat tokoh; bentuk, garis, dan mutu pakaian tokoh baru harus setara. Mesinnya `src/tokoh3d/`, contoh datanya `src/tokoh/pemeran.tsx`. Orangnya tetap baru di tiap cerita.
+- **Gambar acuan tokoh (disetujui Arke)**: `docs/acuan-tokoh/1` sampai `5`. Lihat dulu sebelum membuat tokoh; bentuk, garis, dan mutu pakaian tokoh baru harus setara. Mesinnya `src/tokoh3d/`, contoh datanya `src/tokoh/pemeran.tsx`. Tokoh pendamping tetap orang baru di tiap cerita.
+- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, nama usulan Raka, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Lembarnya `docs/raka/`, datanya `src/tokoh/raka.tsx`.
 - Kirim satu lembar 16:9 (semua tokoh, versi hitam polos, dan tiga sisi tokoh utama), lalu tunggu persetujuan Arke sebelum menganimasikan.
 
 ## 0. Gaya gambar (TERKUNCI)
@@ -58,7 +59,7 @@ Rincian, contoh, dan daftar jenis ada di bagian 24 `docs/ATURAN-VIDEO.md`. Bila 
 
 ## Tokoh berganti, bentuk, pakaian, isi adegan, komedi (bagian 25, saran Arke 31 Des 2026, WAJIB)
 Rincian ada di bagian 25 `docs/ATURAN-VIDEO.md`, patokan gambarnya `docs/patokan-tokoh.jpg` (baris atas ditiru, baris bawah dihindari). Gaya tokoh tetap terkunci. Bila berbeda dengan bagian lain skill ini, bagian ini yang dipakai.
-- Tokoh: tokoh utama tidak sesosok (umur + bentuk tubuh) dengan 3 video terakhir. Ganti baju saja tidak cukup; kepala, rambut, jenis pakaian, dan aksesori juga berbeda. "Bapak bulat berkumis" diistirahatkan sampai Arke meminta.
+- Tokoh pendamping utama (tokoh utamanya selalu Raka, 26.7): tidak sesosok (umur + bentuk tubuh) dengan 3 video terakhir. Ganti baju saja tidak cukup; kepala, rambut, jenis pakaian, dan aksesori juga berbeda. "Bapak bulat berkumis" diistirahatkan sampai Arke meminta.
 - Bentuk: seperti video pantai dan listrik. Badan lebih sempit daripada kepala (1,2-1,8 r), kacang ramping, kaki panjang terlihat minimal 1,2 r, lengan terpisah dari badan, mata bulat putih besar yang melirik.
 - **Patokan tokoh baru (25.7, disimpan 31 Des 2026)**: tiru `docs/patokan-tokoh-baru.jpg` (depan) dan `docs/patokan-tokoh-baru-belakang.jpg` (belakang, samping berjalan). Mata oval putih besar yang melirik, badan ramping berbahu sempit, kaki terlihat, garis kilau putih di tangan dan kaki, rambut berbentuk. Pakaian dibuat per potongan (baju, lengan, kerah, luaran, celana atau rok, sabuk, sepatu, aksesori) dengan tepi bergaris hitam dan motif rata. Enam orang di gambar itu contoh cara membuat, bukan pemeran tetap. Mesin: `src/tokoh3d/TokohBaju.tsx` (`busana` pada `Rupa`), contoh `src/sinema/stik3d/pemeran4.tsx`, lembar periksa komposisi `LembarBaju`.
 - Pakaian: terlihat dipakai, bukan kain pembungkus. Ada kerah, lengan baju, keliman, celana dua pipa, dan minimal dua rincian. Kain bawah melebar hanya untuk rok, gaun, gamis. Tidak mengilap seperti plastik.

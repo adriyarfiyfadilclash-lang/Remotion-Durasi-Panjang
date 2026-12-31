@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { TesKoneksi } from "./TesKoneksi";
 import { LembarDekat, LembarSisi, LembarWarna } from "./tokoh/LembarTokoh";
 import { PilihanBaju, UjiLatar } from "./tokoh/LembarUtama";
+import { RakaBaju, RakaEkspresi, RakaSisi } from "./tokoh/LembarRaka";
 import tes from "./data/tes.json";
 
 const FPS = 30;
@@ -61,5 +62,13 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ siapa: "wanita" as const }}
     />
     <Still id="UtamaLatar" component={UjiLatar} width={1920} height={1080} />
+    <Still id="RakaSisi" component={RakaSisi} width={1920} height={1080} />
+    <Still
+      id="RakaEkspresi"
+      component={RakaEkspresi}
+      width={1920}
+      height={1080}
+    />
+    <Still id="RakaBaju" component={RakaBaju} width={1920} height={1080} />
   </>
 );

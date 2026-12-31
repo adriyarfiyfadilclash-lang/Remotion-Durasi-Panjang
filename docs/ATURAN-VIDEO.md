@@ -239,7 +239,7 @@ Berlaku mulai video baru. Video yang sudah dibuat (Juara Lari, Malu Melapor, Pra
 - Gaya tokoh di bagian 0 tetap terkunci: garis tinta, kepala putih, mata besar, badan stickman, cara arsir.
 - Dalam satu video, tiap tokoh utama berbeda minimal di 4 hal: bentuk kepala (bulat, lonjong, lebar, dagu runcing), tinggi dan lebar badan, mata/alis, hidung, rambut/kumis/janggut, pakaian dan siluetnya, warna utama, cara berjalan, benda khas.
 - Uji siluet: bila dihitamkan semua, tiap tokoh utama harus tetap bisa dikenali.
-- Antarvideo: tokoh utama tidak memakai ulang wajah, kumis, atau kombinasi baju dari video sebelumnya.
+- (Tidak berlaku untuk tokoh tetap, 26.7.) Antarvideo: tokoh utama tidak memakai ulang wajah, kumis, atau kombinasi baju dari video sebelumnya.
 - Bagian ini lebih baru daripada "kepala: bulat" di bagian 0: bentuk kepala sekarang boleh bervariasi.
 
 ### Latar harus 3D sungguhan dan hidup
@@ -816,6 +816,7 @@ Penilaian pengguna atas video kondangan, bintang, dan ketukan: tokohnya "bapak t
 Patokan gambar: `docs/patokan-tokoh.jpg`. Baris atas (video pantai dan listrik) **ditiru**, baris bawah (video 3D tinta) **dihindari**. Hasil perbaikannya, yang menjadi patokan tokoh video baru, ada di bagian 25.7.
 
 ### 25.1 Tokoh berbeda di setiap cerita
+- **Sejak 26.7, tokoh utama adalah tokoh tetap (Raka).** Empat aturan pergantian di bawah ini sekarang berlaku untuk tokoh pendamping utama tiap cerita.
 - Tokoh utama tidak boleh sesosok dengan tokoh utama 3 video terakhir. Sosok = umur + bentuk tubuh. Mengganti baju, topi, atau warna saja belum dianggap tokoh baru.
 - "Bapak berbadan bulat dan berkumis" diistirahatkan sampai pengguna memintanya lagi. Itu tokoh utama di denda, antrean, kondangan, dan ketukan. Tokoh utama bergilir: anak, remaja, perempuan muda, laki-laki kurus, ibu, nenek, dan seterusnya.
 - Tokoh utama baru berbeda dari tokoh utama 3 video terakhir di **semua** hal ini: umur atau bentuk tubuh, bentuk kepala, rambut atau penutup kepala, jenis pakaian, dan aksesori khas. Warna tidak dihitung.
@@ -937,3 +938,14 @@ Lembar acuan delapan tokoh (kakek, nenek, pria, wanita, remaja, anak) ada di `do
 ### 26.6 Yang belum siap
 - Mesin tokoh sudah dipindahkan, tetapi belum diuji bergerak di sini. Panggung, latar, `cek-naskah.mjs`, dan `gerbang.mjs` masih di repo Remotion-Short dan dibuat untuk 9:16, 60-179 detik. Saat dipindahkan, batas dan bidang barunya harus mengikuti bagian ini.
 - Dengan kecepatan yang tercatat di 17.11 (1,8-2,5 detik per frame), film 10-15 menit butuh kira-kira 9-19 jam render. Render dicicil per babak, dan waktunya diukur ulang sebelum film pertama dikerjakan penuh.
+
+### 26.7 Tokoh tetap channel (dipilih pengguna, 31 Des 2026)
+Permintaan pengguna: "Saya pilih pria kemeja merah bata, jadikan tokoh tetap tapi outfit bisa menyesuaikan tema". Menang atas aturan tokoh utama bergilir di 25.1. Status lembar lengkap `docs/raka/` (nama, sifat, ekspresi, baju per tema): **menunggu persetujuan**; yang sudah disetujui adalah orangnya dan baju sehari-harinya.
+- Remaja pria 17 tahun, tokoh utama di semua video panjang. Nama usulan: **Raka**. Datanya hanya di `src/tokoh/raka.tsx`.
+- **Tidak boleh berubah**: bentuk kepala dan badan, tinggi, mata, alis, rambut cokelat acak, dan suaranya.
+- **Boleh berubah**: pakaian, mengikuti tempat, acara, cuaca, dan pekerjaan di cerita (26.3 tetap berlaku). Baju sehari-hari adalah kemeja merah bata terbuka, kaus krem, celana biru tua, sepatu putih.
+- Benang merah: tiap baju punya minimal satu sentuhan merah bata `#c9503f`. Tas selempang hijau dibawa bila keluar rumah dan masuk akal; tidak dipakai saat tidur, olahraga, atau acara resmi.
+- Topi, helm, atau tudung boleh dipakai bila perlu, asalkan wajah dan sebagian poni tetap terlihat.
+- Sifat usulan: penasaran, suka menolong, cepat percaya diri. Kelemahan yang memancing masalah: menyanggupi dulu, berpikir belakangan. Ia belajar sesuatu di tiap cerita, tetapi kelemahannya tidak pernah hilang.
+- Supaya video tidak terasa sama, yang wajib baru di tiap cerita: masalah, tempat, tokoh pendamping, jenis lelucon, hook, dan cara tamat.
+- Cek: jajarkan Raka dari cerita baru dengan `docs/raka/1-tiga-sisi.jpg`; wajah dan rambutnya harus sama persis.
