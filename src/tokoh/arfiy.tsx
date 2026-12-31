@@ -1,5 +1,5 @@
 // TOKOH TETAP channel (dipilih pengguna 31 Des 2026): remaja pria 17 tahun. Wajah, rambut, dan badan tidak boleh berubah; hanya `busana` yang mengikuti tema.
-// Ciri yang selalu ada: rambut cokelat acak, sentuhan merah bata (#c9503f), dan tas selempang hijau bila keluar rumah. "Raka" masih nama usulan.
+// Ciri yang selalu ada: rambut cokelat acak, sentuhan merah bata (#c9503f), dan tas selempang hijau bila keluar rumah.
 
 
 import type { Busana } from "../tokoh3d/TokohBaju";
@@ -26,9 +26,9 @@ export const BAJU = {
 
 /** Satu rupa per baju; wajah dan badan selalu sama. */
 const rupa = (busana: Busana): Rupa => ({ ...DASAR_P, busana });
-export const RAKA = Object.fromEntries(Object.entries(BAJU).map(([k, b]) => [k, rupa(b)])) as Record<keyof typeof BAJU, Rupa>;
+export const ARFIY = Object.fromEntries(Object.entries(BAJU).map(([k, b]) => [k, rupa(b)])) as Record<keyof typeof BAJU, Rupa>;
 const biasa: Partial<Pose> = { senyum: 0.8, alis: 0.2, mata: [0.4, 0.05] };
-export const raka = (baju: keyof typeof BAJU, nama: string, peran: string, wajah: Partial<Pose> = biasa): Tokoh => ({ nama, peran, umur: 17, rupa: RAKA[baju], wajah });
+export const arfiy = (baju: keyof typeof BAJU, nama: string, peran: string, wajah: Partial<Pose> = biasa): Tokoh => ({ nama, peran, umur: 17, rupa: ARFIY[baju], wajah });
 
 export const EKSPRESI: [string, Partial<Pose>][] = [
   ["Senang", { senyum: 1, mulut: 0.55, alis: 0.4, mata: [0.2, 0] }], ["Tertawa", { senyum: 1, mulut: 1, kedip: 0.93, alis: 0.7 }], ["Kaget", { senyum: 0, mulut: 1, bibir: 0.6, alis: 1.4, mata: [0, 0] }], ["Curiga", { senyum: -0.25, alis: -0.45, kedip: 0.45, mata: [0.95, 0] }],

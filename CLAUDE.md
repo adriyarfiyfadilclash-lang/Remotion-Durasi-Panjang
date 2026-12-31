@@ -5,4 +5,4 @@
 - Repo ini publik: rekaman suara dan SFX tidak boleh ikut Git.
 - Judul dan tema yang sudah dipakai ada di `src/data/riwayat.json`.
 - Gambar acuan tokoh yang disetujui: `docs/acuan-tokoh/`. Lihat sebelum membuat atau mengubah tokoh.
-- Tokoh utama semua video: tokoh tetap **Raka** (`docs/raka/`, `src/tokoh/raka.tsx`, aturan 26.7). Hanya bajunya yang boleh berubah.
+- Tokoh utama semua video: tokoh tetap **Arfiy** (`docs/arfiy/`, `src/tokoh/arfiy.tsx`, aturan 26.7). Hanya bajunya yang boleh berubah.
