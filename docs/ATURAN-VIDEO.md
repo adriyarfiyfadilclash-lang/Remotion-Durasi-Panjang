@@ -932,7 +932,7 @@ Dibedakan lewat bentuk, bukan hanya warna atau tulisan. Lebar badan tetap 1,2-1,
 ### 26.5 Sebelum tokoh dianimasikan
 Kirim satu lembar 16:9 berisi: semua tokoh berdiri utuh dengan perbandingan tinggi yang benar, versi hitam polosnya, dan tampak depan, samping, serta belakang tokoh utama. Tunggu persetujuan pengguna.
 
-Lembar acuan delapan tokoh (kakek, nenek, pria, wanita, remaja, anak) ada di `docs/acuan-tokoh/`. **Status: menunggu persetujuan pengguna.** Datanya di `src/tokoh/pemeran.tsx`, mesinnya di `src/tokoh3d/`, dibuat ulang dengan `npm run lembar-tokoh 2`. Ini acuan bentuk dan mutu pakaian, bukan pemeran tetap: tiap cerita tetap memakai tokoh baru (25.2).
+Lembar acuan delapan tokoh (kakek, nenek, pria, wanita, remaja, anak) ada di `docs/acuan-tokoh/`. **Status: DISETUJUI pengguna sebagai gambar acuan (31 Des 2026: "Bagus nantinya jadikan gambar acuan").** Lihat kelima gambarnya sebelum membuat tokoh. Bila berbeda dengan `patokan-tokoh*.jpg` yang lama, lembar ini yang menang. Persetujuan ini untuk bentuk dan mutu pakaian; tokoh baru tiap cerita tetap dikirim dulu untuk disetujui. Datanya di `src/tokoh/pemeran.tsx`, mesinnya di `src/tokoh3d/`, dibuat ulang dengan `npm run lembar-tokoh 2`. Ini acuan bentuk dan mutu pakaian, bukan pemeran tetap: tiap cerita tetap memakai tokoh baru (25.2).
 
 ### 26.6 Yang belum siap
 - Mesin tokoh sudah dipindahkan, tetapi belum diuji bergerak di sini. Panggung, latar, `cek-naskah.mjs`, dan `gerbang.mjs` masih di repo Remotion-Short dan dibuat untuk 9:16, 60-179 detik. Saat dipindahkan, batas dan bidang barunya harus mengikuti bagian ini.
