@@ -1,0 +1,8 @@
+{
+  "catatan": "Suara tiap tokoh. Arfiy WAJIB memakai voice_id yang sama di semua video; narator sama dengan film jam.",
+  "model": "eleven_v4",
+  "suara": {
+    "narator": ["BaK0DnU7qd7JbmdDUdwV", "Senaditya"], "arfiy": ["IrYd4UHXbHwNdmPDOwLF", "Hary"],
+    "ratmi": ["I7sakys8pBZ1Z5f0UhT9", "Putri Maharani"], "satpam": ["P1r8V2JEuGaOLdQncRiD", "Asep"], "ibu": ["lPCdVUbwBSRKcNACLeVv", "Ibu Iis"]
+  }
+}
