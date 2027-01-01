@@ -1,0 +1,9 @@
+{
+  "catatan": "Suara tiap tokoh. Arfiy WAJIB memakai voice_id yang sama di semua video.",
+  "model": "eleven_v4",
+  "suara": {
+    "narator": ["BaK0DnU7qd7JbmdDUdwV", "Senaditya"], "arfiy": ["IrYd4UHXbHwNdmPDOwLF", "Hary"], "nunu": ["oqYhZuLUylaRj6bAUBpK", "Shamalia"],
+    "bibi wening": ["Bxb9VuxtvHakalX8jJmI", "Herna"], "pak jaya": ["UGNVKXHzJ7lLHyWT5Uvj", "Pak Jarot"], "bu endah": ["o5s6XRBkPSTD4syv6mZg", "Arunika"],
+    "bang rojali": ["YEhb4KpvHK2LWkaOlZ0X", "Arki"], "mbah giman": ["tX4zpyB6s34no1FgD0Mm", "Eyang"], "seno": ["lQ3UqXE6Ccxb6ntXvuyr", "Rafly"], "petugas": ["ULOwK6CJYOad8aQau7kr", "Ria"]
+  }
+}
