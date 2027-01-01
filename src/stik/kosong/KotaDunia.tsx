@@ -59,7 +59,7 @@ export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "
     {/* Zebra cross dan garis henti */}
     {Array.from({ length: 16 }, (_, i) => <mesh key={i} rotation={REBAH} position={[-9 + i * 1.2, 0.014, -6]} receiveShadow><planeGeometry args={[0.66, 3.2]} />{putih}</mesh>)}
     <mesh rotation={REBAH} position={[-4.9, 0.013, -3.3]}><planeGeometry args={[9, 0.3]} />{putih}</mesh>
-    <LampuMerah pos={[-10.7, 0.18, -3.9]} nyala={lampu} /><LampuMerah pos={[10.7, 0.18, -8]} nyala={lampu} />
+    <LampuMerah pos={[-10.7, 0.18, -3.9]} nyala={lampu} /><LampuMerah pos={[10.7, 0.18, -2.6]} nyala={lampu} />
     <Halte pos={[12.5, 0.18, -13.5]} arah={-0.42} />
     <PapanIklan pos={[-12.6, 0.18, -16]} arah={0.28} nyala={iklan} />
     {GEDUNG.map((g) => <Gedung key={g.b} g={g} />)}
@@ -67,7 +67,7 @@ export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "
     <group position={[0, 0, -66]}><mesh position={[0, 8.6, 0]} castShadow receiveShadow><boxGeometry args={[150, 1.1, 7]} />{beton}</mesh><mesh position={[0, 9.5, 3.4]} castShadow><boxGeometry args={[150, 0.8, 0.25]} /><meshStandardMaterial color="#dcd5c6" roughness={0.9} /></mesh>{[-32, -11.6, 11.6, 32].map((x) => <mesh key={x} position={[x, 4, 0]} castShadow><cylinderGeometry args={[0.9, 0.9, 8.2, 18]} />{beton}</mesh>)}</group>
     <Tugu pos={[0, 0, -165]} />
     {[-1, 1].flatMap((d) => [3, -22, -29, -40, -50, -60].map((z, i) => <React.Fragment key={`${d}${z}`}><Pohon pos={[d * (13.2 + (i % 2) * 0.5), 0.15, z - (d > 0 ? 2.5 : 0)]} s={1.5 + acak(i * 3 + d) * 0.4} benih={i * 5 + d + 60} /><Bayang x={d * 13} z={z} l={5} d={3.4} k={0.35} y={0.2} /></React.Fragment>))}
-    {[-1, 1].flatMap((d) => [-9.5, -25, -41, -57].filter((z) => d > 0 || z < -10).map((z) => <LampuJalan key={`${d}${z}`} x={d * 10.6} z={z} />))}
+    {[-1, 1].flatMap((d) => [-9.5, -25, -41, -57].filter((z) => z < -10).map((z) => <LampuJalan key={`${d}${z}`} x={d * 10.6} z={z} />))}
     <Serpih />
     <fog attach="fog" args={["#fff", ...kabut]} color={keWarna(k.ufuk)} />
   </>;

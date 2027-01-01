@@ -4,8 +4,9 @@ import json, os, re, subprocess
 import numpy as np
 from scipy.signal import butter, sosfilt, fftconvolve
 
-SR, D = 48000, "public/audio/jam"
-W = json.load(open("out/waktu.json"))
+# Film lain: CERITA=kosong python3 scripts/campur-suara.py memakai out/kosong/ dan public/audio/kosong/.
+CERITA = os.environ.get("CERITA", "jam"); SR, D, OUT = 48000, f"public/audio/{CERITA}", "out" if CERITA == "jam" else f"out/{CERITA}"
+W = json.load(open(f"{OUT}/waktu.json")); W.setdefault("adegan", W.get("gambar"))
 N = int((W["total"] / 30 + 0.5) * SR)
 dB = lambda x: 10 ** (x / 20)
 acak = np.random.default_rng(7)
@@ -41,7 +42,7 @@ def klakson2():
     for t, l in ((0, 0.19), (13 / 30, 0.19), (29 / 30, 0.95)):
         y = tepi(satu[: int(l * SR)], 0.008, 0.05); i = int(t * SR); o[i : i + len(y)] += y
     return o
-SFX["motifLonceng"], SFX["klakson2"] = motif(), klakson2()
+if CERITA == "jam": SFX["motifLonceng"], SFX["klakson2"] = motif(), klakson2()
 
 ucap, efek, ruang = np.zeros(N), np.zeros((2, N)), np.zeros((2, N))
 def taruh(b, x, t, pan=0.0):
@@ -67,14 +68,21 @@ def ulang(x, n):
     c = int(1.5 * SR); o = np.zeros(n + len(x)); i = 0; m = np.ones(len(x)); m[:c] = np.sqrt(np.linspace(0, 1, c)); m[-c:] = np.sqrt(np.linspace(1, 0, c))
     while i < n: o[i : i + len(x)] += x * m; i += len(x) - c
     return o[:n]
-PG, ML = ulang(sfx("pagi"), N), ulang(sfx("malam"), N)
-gp, gm = np.zeros(N // 480 + 2), np.zeros(N // 480 + 2)
-for a in W["adegan"]:
-    i, j = int(a["mulai"] / 0.3), int(a["akhir"] / 0.3); m = bool(a.get("malam")); d = a["di"]
-    (gm if m else gp)[i:j] = {"kampung": 1, "kamar": 0.35, "kasur": 0.35, "bus": 0.12, "kantor": 0}[d]
 halus = lambda g, t: np.convolve(np.pad(g, int(t * 50), "edge"), np.ones(int(t * 100) + 1) / (int(t * 100) + 1), "valid")[: len(g)]
 naik = lambda g: np.interp(np.arange(N) / 480, np.arange(len(g)), g)
-ruang += PG * naik(halus(gp, 0.3)) * dB(-15) + ML * naik(halus(gm, 0.3)) * dB(-15)
+if CERITA == "jam":
+    PG, ML = ulang(sfx("pagi"), N), ulang(sfx("malam"), N)
+    gp, gm = np.zeros(N // 480 + 2), np.zeros(N // 480 + 2)
+    for a in W["adegan"]:
+        i, j = int(a["mulai"] / 0.3), int(a["akhir"] / 0.3); m = bool(a.get("malam")); d = a["di"]
+        (gm if m else gp)[i:j] = {"kampung": 1, "kamar": 0.35, "kasur": 0.35, "bus": 0.12, "kantor": 0}[d]
+    ruang += PG * naik(halus(gp, 0.3)) * dB(-15) + ML * naik(halus(gm, 0.3)) * dB(-15)
+else:
+    # Tiap gambar menyebut suasananya sendiri: {"angin": 0.8, "hujan": 1, ...}; 1 = -13 dB
+    for nm, berkas, db in (("angin", "angin", -14), ("bising", "bising", -11), ("hujan", "hujan", -13), ("malam", "malam", -14), ("burung", "pagi", -15)):
+        q = np.zeros(N // 480 + 2)
+        for a in W["adegan"]: q[int(a["mulai"] / 0.3) : int(a["akhir"] / 0.3)] = a["suasana"].get(nm, 0)
+        if q.any(): ruang += ulang(sfx(berkas), N) * naik(halus(q, 0.12)) * dB(db)
 
 # ---- musik: nada petik, marimba, piano lembut, bantalan, bas, kocok ----
 H = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -151,11 +159,11 @@ s = sosfilt(butter(2, 75, "high", fs=SR, output="sos"), ucap)
 mix = np.stack([s, s]) + efek + ruang + musik
 # penahan puncak lembut, lalu keras akhir -14 LUFS
 mix = np.tanh(mix * 1.05) / 1.05
-os.makedirs("out", exist_ok=True)
-p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s24le", "out/mentah.wav"], stdin=subprocess.PIPE); p.communicate(mix.T.astype(np.float32).tobytes())
-u = subprocess.run(["ffmpeg", "-hide_banner", "-i", "out/mentah.wav", "-af", "loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+os.makedirs(OUT, exist_ok=True)
+p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s24le", f"{OUT}/mentah.wav"], stdin=subprocess.PIPE); p.communicate(mix.T.astype(np.float32).tobytes())
+u = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{OUT}/mentah.wav", "-af", "loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
 J = json.loads(u[u.rindex("{") : u.rindex("}") + 1])
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "out/mentah.wav", "-af", f"volume={-14 - float(J['input_i'])}dB,aresample=192000,alimiter=limit=0.84:attack=3:release=60:level=disabled,aresample=48000", "-ar", str(SR), "-c:a", "pcm_s16le", "out/suara.wav"], check=True)
-u = subprocess.run(["ffmpeg", "-hide_banner", "-i", "out/suara.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{OUT}/mentah.wav", "-af", f"volume={-14 - float(J['input_i'])}dB,aresample=192000,alimiter=limit=0.84:attack=3:release=60:level=disabled,aresample=48000", "-ar", str(SR), "-c:a", "pcm_s16le", f"{OUT}/suara.wav"], check=True)
+u = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{OUT}/suara.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
 print("panjang", N / SR, "detik;", *re.findall(r"(?:I:|Peak:|LRA:)\s+-?[\d.]+ \w+", u)[-3:])
 for nm, x in (("ucapan", ucap), ("efek", efek), ("suasana", ruang), ("musik", musik)): print(nm, round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1), "dB")

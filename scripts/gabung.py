@@ -3,9 +3,10 @@ Pakai: python3 scripts/gabung.py <keluaran.mp4> [crf]   (batas kirim ke HP 400 M
 Dikerjakan 4 bagian sekaligus, disatukan tanpa dikodekan ulang, lalu diberi suara."""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
-N = -(-json.load(open("out/waktu.json"))["total"] // 2); T = 1920 * 1080 * 3 // 2
+OUT = os.environ.get("OUT", "out")  # film "kosong": OUT=out/kosong
+N = -(-json.load(open(f"{OUT}/waktu.json"))["total"] // 2); T = 1920 * 1080 * 3 // 2
 asal = [None] * N
-for f in sorted(glob.glob("out/bagian/?????.mp4")) + sorted(glob.glob("out/tambal/?????-?????.mp4")):
+for f in sorted(glob.glob(f"{OUT}/bagian/?????.mp4")) + sorted(glob.glob(f"{OUT}/tambal/?????-?????.mp4")):
     a = int(re.findall(r"(\d{5})[-.\d]*\.?mp4", f)[0]); n = int(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", f]))
     for i in range(n): asal[a + i] = (f, i)
 kosong = [i for i, x in enumerate(asal) if x is None]; assert not kosong, ("gambar belum ada", kosong[:5], len(kosong))
@@ -28,6 +29,6 @@ def kerja(k):
     return o
 with ThreadPoolExecutor(4) as P: bagian = list(P.map(kerja, range(4)))
 daftar = sys.argv[1] + ".txt"; open(daftar, "w").write("".join(f"file '{os.path.abspath(b)}'\n" for b in bagian))
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", daftar, "-i", "out/suara.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "224k", "-ar", "48000", "-t", str(N / 15), "-movflags", "+faststart", sys.argv[1]], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", daftar, "-i", f"{OUT}/suara.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "224k", "-ar", "48000", "-t", str(N / 15), "-movflags", "+faststart", sys.argv[1]], check=True)
 for b in bagian + [daftar]: os.remove(b)
 print("SELESAI", sys.argv[1], N, "gambar", os.path.getsize(sys.argv[1]) // 2**20, "MiB")
