@@ -4,6 +4,8 @@ import { LembarDekat, LembarSisi, LembarWarna } from "./tokoh/LembarTokoh";
 import { PilihanBaju, UjiLatar } from "./tokoh/LembarUtama";
 import { ArfiyBaju, ArfiyEkspresi, ArfiySisi } from "./tokoh/LembarArfiy";
 import { LembarJam, LembarJamDekat } from "./tokoh/LembarJam";
+import { Film, FPS_GAMBAR, LANGKAH } from "./film/Film";
+import { FILM } from "./film/jamFilm";
 import tes from "./data/tes.json";
 
 const FPS = 30;
@@ -11,6 +13,7 @@ const EKOR_DETIK = 0.6;
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="Jam" component={Film} width={1920} height={1080} fps={FPS_GAMBAR} durationInFrames={Math.ceil(FILM.total / LANGKAH)} defaultProps={{}} />
     <Composition
       id="TesKoneksi"
       component={TesKoneksi}

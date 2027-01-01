@@ -1,0 +1,15 @@
+// Gambar periksa: node scripts/lihat.mjs <adegan|semua|f:1,2,3> [--skala 0.4]. Mengambil awal+akhir tiap gambar lalu menjadikannya satu lembar.
+import { bundle } from "@remotion/bundler"; import { renderStill, selectComposition, openBrowser } from "@remotion/renderer"; import { execFileSync } from "node:child_process"; import { mkdirSync, readFileSync, rmSync } from "node:fs"; import path from "node:path";
+// Peringatan memori wadah tidak berarti apa-apa di sini
+const cetak = console.log, saring = (...a) => { if (!/Memory reported|differing memory|docker run|Using the lower/.test(String(a[0]))) cetak(...a); }; console.log = saring; console.warn = saring;
+execFileSync("node", ["scripts/waktu-film.mjs", "--diam"], { stdio: "inherit" });
+const W = JSON.parse(readFileSync("out/waktu.json")), arg = process.argv[2] ?? "semua", sk = Number(process.argv[process.argv.indexOf("--skala") + 1]) || 0.333, kol = Number(process.argv[process.argv.indexOf("--kolom") + 1]) || 4, rapat = process.argv.includes("--rapat");
+let F = [];
+if (arg.startsWith("f:")) F = arg.slice(2).split(",").map((x) => { const [a, b] = x.split("+"); const s = W.adegan.find((q) => q.id === a); return s ? s.mulai + Number(b ?? 0) : Number(a); });
+else for (const id of arg.split(",")) for (const a of W.adegan.filter((q) => arg === "semua" || q.id === id)) a.gambar.forEach((g, i) => { const z = a.gambar[i + 1] ?? a.akhir; F.push(rapat ? Math.round((g + z) / 2) : g + Math.min(16, (z - g) >> 1)); if (!rapat && z - g > 70) F.push(z - 8); });
+const url = await bundle({ entryPoint: path.resolve("src/index.ts"), publicDir: path.resolve("out/pub") }), d = "out/periksa"; rmSync(d, { recursive: true, force: true }); mkdirSync(d, { recursive: true });
+const n = Math.min(4, F.length); let galat = 0; const pesan = new Set(); const t0 = Date.now();
+await Promise.all(Array.from({ length: n }, async (_, j) => { const b = await openBrowser("chrome", { browserExecutable: "/opt/pw-browsers/chromium", chromiumOptions: { gl: "swangle" } }); const c = await selectComposition({ serveUrl: url, id: "Jam", puppeteerInstance: b }); for (let i = j; i < F.length; i += n) await renderStill({ serveUrl: url, composition: c, frame: Math.min(c.durationInFrames - 1, F[i] >> 1), output: `${d}/${String(i).padStart(3, "0")}.jpg`, imageFormat: "jpeg", scale: sk, puppeteerInstance: b, timeoutInMilliseconds: 180000, chromiumOptions: { gl: "swangle" }, onBrowserLog: (l) => { if (l.type === "error" || /tertutup|muat:/.test(l.text)) { if (!pesan.has(l.text.slice(0, 60))) cetak(F[i], l.text.slice(0, 300)); pesan.add(l.text.slice(0, 60)); galat++; } } }); await b.close({ silent: true }); }));
+const fs = `drawtext=text='%{eif\\:n\\:d}':x=6:y=6:fontsize=20:fontcolor=white:box=1:boxcolor=black@0.6`;
+execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", "1", "-i", `${d}/%03d.jpg`, "-vf", `${fs},tile=${kol}x${Math.ceil(F.length / kol)}:padding=4`, "-frames:v", "1", "-q:v", "3", "out/lembar.jpg"]);
+console.log(F.length, "gambar", ((Date.now() - t0) / 1000).toFixed(0), "detik;", F.map((f, i) => `${i}:${f}`).join(" ")); process.exit(galat ? 2 : 0);
