@@ -949,3 +949,13 @@ Permintaan pengguna: "Saya pilih pria kemeja merah bata, jadikan tokoh tetap tap
 - Sifat usulan: penasaran, suka menolong, cepat percaya diri. Kelemahan yang memancing masalah: menyanggupi dulu, berpikir belakangan. Ia belajar sesuatu di tiap cerita, tetapi kelemahannya tidak pernah hilang.
 - Supaya video tidak terasa sama, yang wajib baru di tiap cerita: masalah, tempat, tokoh pendamping, jenis lelucon, hook, dan cara tamat.
 - Cek: jajarkan Arfiy dari cerita baru dengan `docs/arfiy/1-tiga-sisi.jpg`; wajah dan rambutnya harus sama persis.
+
+### 26.8 Nama channel, perkenalan, dan CTA (permintaan pengguna, 1 Jan 2027)
+Permintaan pengguna: "Saya juga ingin ada CTA dan hook serta pengenalan nama channel. Nama channel saja itu Arfiy World."
+- Nama channel: **Arfiy World**. Disebut Arfiy sesudah hook, sebelum detik 60, paling lama 5 detik, dan namanya terlihat sebagai benda di dunia cerita (papan, badan bus, kaca), bukan layar judul yang menghentikan cerita.
+- Tiap video punya CTA subscribe yang lahir dari tema cerita, diucapkan Arfiy, sebelum lelucon terakhir (24.3). Boleh didahului satu ajakan hangat atau pertanyaan untuk komentar. Kalimatnya baru di tiap video.
+- Sebelum menulis cerita, cari judulnya di YouTube. Bila sudah ada cerita yang mirip, ganti rahasia dan alurnya, bukan hanya namanya.
+
+### 26.9 Naskah dan gerbang di repo ini
+- Sumber naskah: `docs/naskah/<cerita>.md` dan `src/cerita/<cerita>Rencana.json`. Susun dengan `node scripts/susun-naskah.mjs <cerita>`, periksa dengan `node scripts/cek-naskah.mjs <cerita>` (batasnya sudah 600-900 detik, 5-7 babak, 12 lelucon).
+- Persetujuan pengguna dicatat lewat `node scripts/gerbang.mjs setuju <cerita> suara|render "<kata pengguna>"`. Di repo ini gerbang belum dipasang otomatis, jadi jalankan `node scripts/gerbang.mjs buka <cerita> suara` sendiri sebelum membuat suara.

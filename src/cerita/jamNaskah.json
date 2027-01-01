@@ -1,0 +1,2386 @@
+{
+ "babak": [
+  {
+   "judul": "Babak 1: Bus yang Selalu Kecepatan",
+   "mulai": null,
+   "tempat": "Halte dan warung Bibi, Selasa 07.00, pagi cerah"
+  },
+  {
+   "judul": "Babak 2: Ikut Jam Siapa?",
+   "mulai": null,
+   "tempat": "Jalan kampung, rumah Pak RT, dan sekolah, Selasa 08.00-11.00"
+  },
+  {
+   "judul": "Babak 3: Dua Puluh Tiga Jam, Satu Obeng",
+   "mulai": null,
+   "tempat": "Jalan kampung, Selasa malam, lampu kuning dan jangkrik"
+  },
+  {
+   "judul": "Babak 4: Satu Kampung, Dua Waktu",
+   "mulai": null,
+   "tempat": "Halte, sekolah, dan perempatan, Rabu 06.55-10.00"
+  },
+  {
+   "judul": "Babak 5: Bangku di Ujung Halte",
+   "mulai": null,
+   "tempat": "Rumah Mbah Giman, Rabu malam, lalu halte, Kamis 06.40-07.00, kabut tipis"
+  },
+  {
+   "judul": "Babak 6: Dua Pendek, Satu Panjang",
+   "mulai": null,
+   "tempat": "Di dalam bus lalu halte lagi, Kamis 07.01-07.25"
+  },
+  {
+   "judul": "Babak 7: Habis Distempel",
+   "mulai": null,
+   "tempat": "Sekolah, halte, lalu kantor pendaftaran di kota, Kamis 07.30-12.06"
+  }
+ ],
+ "baris": [
+  {
+   "id": "b1-01",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Tenang. Busnya masih sepuluh menit lagi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-02",
+   "babak": 1,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Kak. Yang itu apa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-03",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Oh, itu? Itu bus.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-04",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "BUS!",
+   "jedaSebelum": 1
+  },
+  {
+   "id": "b1-05",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Bus ke kota cuma datang sekali sehari. Jam tujuh pagi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-06",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Berarti saya ditinggal... sambil mengaduk.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-07",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Tapi lihat! Jamnya baru enam lima puluh!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-08",
+   "babak": 1,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Memang. Bus itu selalu kecepatan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-09",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Jam warung telat sepuluh menit. Jam tukang cukur juga. Jam pos ronda juga.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-10",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Satu kampung... telat sepuluh menit?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-11",
+   "babak": 1,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Sst. Jangan keras-keras. Nanti mereka sadar.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-12",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Halo, saya Arfiy. Selamat datang di Arfiy World!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-13",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Dunia tempat hal kecil selalu menyimpan rahasia besar.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-14",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Pendaftaran lomba saya tutup hari Kamis. Ini Selasa. Aman, masih ada dua bus.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-15",
+   "babak": 1,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Kamu juga bilang aman waktu membetulkan penanak nasi Bibi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-16",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Kan sudah jalan, Bi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-17",
+   "babak": 1,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Iya. Jalan ke rumah tetangga.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-18",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Lihat saja. Besok semua jam di kampung ini tepat. Tidak ada yang tidak bisa saya betulkan!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b1-19",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Cuma satu orang yang tidak ikut menoleh.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-01",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Jam dinding biasa paling meleset setengah detik sehari.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-02",
+   "babak": 2,
+   "siapa": "nunu",
+   "isi": "E",
+   "teks": "Kalau sampai sepuluh menit?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-03",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Butuh tiga tahun lebih. Dan tidak mungkin semuanya telat bareng, sama persis.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-04",
+   "babak": 2,
+   "siapa": "nunu",
+   "isi": "C",
+   "teks": "Berarti ada penjahatnya?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-05",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Penjahat waktu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-06",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Tersangka pertama, Bibinya sendiri.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-07",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Bibi menyetel jam ikut siapa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-08",
+   "babak": 2,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Ikut jam Pak RT. Dia orang paling tepat waktu di sini.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-09",
+   "babak": 2,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Jam saya? Ikut jam sekolah. Sekolah itu tempat orang pintar.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-10",
+   "babak": 2,
+   "siapa": "bu endah",
+   "isi": "C",
+   "teks": "Jam sekolah ikut lonceng. Lonceng itu dipukul jam tujuh tepat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-11",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Ibu tahu dari mana itu jam tujuh tepat?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-12",
+   "babak": 2,
+   "siapa": "bu endah",
+   "isi": "K",
+   "teks": "Ya dari loncengnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-13",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Kalau jam Abang, ikut siapa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-14",
+   "babak": 2,
+   "siapa": "bang rojali",
+   "isi": "C",
+   "teks": "Ikut warung Bibi kamu. Begitu bau gorengan tercium, saya putar ke jam tujuh.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-15",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Abang menyetel jam... pakai bau?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-16",
+   "babak": 2,
+   "siapa": "bang rojali",
+   "isi": "K",
+   "teks": "Hidung saya belum pernah telat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-17",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Bibi ikut Pak RT. Pak RT ikut sekolah. Sekolah ikut lonceng.",
+   "jedaSebelum": 1
+  },
+  {
+   "id": "b2-18",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Semua orang percaya, karena orang lain juga percaya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-19",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Ibu tidak pernah lihat jam di hp?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-20",
+   "babak": 2,
+   "siapa": "bu endah",
+   "isi": "K",
+   "teks": "Hp saya rusak. Kecepatan sepuluh menit. Sudah dua kali saya servis.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-21",
+   "babak": 2,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Lho, hp saya juga rusak begitu!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-22",
+   "babak": 2,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Kok bisa, ya? Rusaknya kompak.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-23",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Tiga hp sepakat. Tapi karena tetangga bilang lain, yang disalahkan hpnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-24",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah yang memukul lonceng ini?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-25",
+   "babak": 2,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Tiga puluh tahun. Tidak pernah libur.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-26",
+   "babak": 2,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Dua pendek, satu panjang. Biar orang tahu ini lonceng saya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-27",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Selalu jam tujuh, Mbah?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-28",
+   "babak": 2,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Selalu... sesudah bus lewat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-29",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Jam... tujuh. Oke, dicatat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-30",
+   "babak": 2,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Kak, jawabannya bukan itu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-31",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Sst. Detektif sedang bekerja.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-32",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Kesimpulannya, semua jam harus dibetulkan. Setuju?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-33",
+   "babak": 2,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Setuju! Mulai dari jam dia.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b2-34",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Semua setuju jamnya salah. Jam tetangganya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-01",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Dua puluh tiga jam. Satu obeng. Satu malam.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-02",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Kenapa harus malam, Fiy?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-03",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Supaya besok mereka bangun, kaget, lalu bilang terima kasih.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-04",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Pelan-pelan. Bang Rojali tidur di kiosnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-05",
+   "babak": 3,
+   "siapa": "bang rojali",
+   "isi": "K",
+   "teks": "Mau... model apa, Mas?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-06",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Yang... biasa saja, Bang.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-07",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Delapan... sembilan... Bi, senternya jangan tidur.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-08",
+   "babak": 3,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Siapa di situ?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-09",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Arfiy punya rencana. Rencananya jelek.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-10",
+   "babak": 3,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Wah. Sudah jam sepuluh kurang sepuluh.",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b3-11",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Kamu ini. Kenapa sih, segitunya?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-12",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Di rumah, kalau ada barang rusak, yang dicari pasti saya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-13",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Disuruh membetulkan?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-14",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Ditanya, saya apakan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-15",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Sekali saja, Bi. Saya ingin dicari karena dibutuhkan.",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b3-16",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Ya sudah. Nomor sepuluh. Bibi pegang tangganya.",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b3-17",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Dua puluh tiga. Semuanya benar!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-18",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah Giman tinggal sama siapa, Bi?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-19",
+   "babak": 3,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Sendiri. Dari dulu juga sendiri... eh, tidak juga, sih.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b3-20",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Piring keduanya tidak pernah dipakai. Tapi selalu disiapkan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-01",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Rabu pagi, semua jam di kampung ini akhirnya benar.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-02",
+   "babak": 4,
+   "siapa": "bu endah",
+   "isi": "C",
+   "teks": "Sudah jam tujuh. Loncengnya mana?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-03",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Arfiy! Jangan pergi! Kampung butuh kamu!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-04",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Tidak apa-apa. Masih ada bus besok.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-05",
+   "babak": 4,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Kemarin masih ada dua.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-06",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Sepuluh menit kemudian, barulah lonceng berbunyi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-07",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Loncengnya telat!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-08",
+   "babak": 4,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Bukan! Jamnya yang kecepatan!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-09",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Dan kampung itu pecah menjadi dua. Tim Jam dan Tim Lonceng.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-10",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Sebelah sini jam delapan. Sebelah sana jam tujuh lima puluh.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-11",
+   "babak": 4,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Aku telat. Aku tidak telat. Aku telat. Aku tidak telat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-12",
+   "babak": 4,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Gorengan! Di sini baru matang! Di sana sudah dingin!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-13",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Mau menyeberang waktu? Distempel dulu!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-14",
+   "babak": 4,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Saya cuma mau pinjam garam, Pak.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-15",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Pergi lima menit, pulangnya bisa lima belas menit. Harus ada suratnya!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-16",
+   "babak": 4,
+   "siapa": "bibi wening",
+   "isi": "C",
+   "teks": "Garamnya tidak jadi.",
+   "jedaSebelum": 1
+  },
+  {
+   "id": "b4-17",
+   "babak": 4,
+   "siapa": "bu endah",
+   "isi": "C",
+   "teks": "Ini tidak bisa dibiarkan. Setengah murid saya sudah istirahat!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-18",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Tenang. Saya Petugas Waktu. Pasti bisa saya betulkan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-19",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Ide pertama Arfiy, setiap rumah diberi dua jam.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-20",
+   "babak": 4,
+   "siapa": "bu endah",
+   "isi": "K",
+   "teks": "Sekarang murid saya bisa memilih mau telat yang mana.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-21",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Kalau begitu kita ambil tengahnya! Semua telat lima menit saja.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-22",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Adil sekali! Tarik garis lagi!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-23",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Sekarang kampung itu punya tiga jam delapan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-24",
+   "babak": 4,
+   "siapa": "bang rojali",
+   "isi": "C",
+   "teks": "Maaf, Mas. Di sebelah sini kios saya belum buka.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-25",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Gampang. Jamnya dua puluh tiga, loncengnya cuma satu. Siapa yang salah?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-26",
+   "babak": 4,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Lonceng saya yang telat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-27",
+   "babak": 4,
+   "siapa": "bu endah",
+   "isi": "C",
+   "teks": "Sejak kapan, Mbah?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-28",
+   "babak": 4,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Tiga tahun.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-29",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Lho! Kenapa Mbah tidak bilang?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-30",
+   "babak": 4,
+   "siapa": "mbah giman",
+   "isi": "K",
+   "teks": "Saya tunggu ditegur. Kalian malah ikut telat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-31",
+   "babak": 4,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Kamu saja yang pegang. Kamu anak yang tepat waktu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-32",
+   "babak": 4,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Terima kasih, Arfiy! Hidup Petugas Waktu!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b4-33",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Bi... itu tadi ucapan terima kasih, kan? Kok rasanya begini?",
+   "jedaSebelum": 3
+  },
+  {
+   "id": "b5-01",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Masuk. Pintunya memang tidak pernah saya kunci.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-02",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Jangan yang itu, Nak. Itu ada orangnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-03",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Orangnya... sedang keluar, Mbah?",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b5-04",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Iya. Sebentar lagi pulang.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-05",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah, saya mau mengembalikan ini.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-06",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "K",
+   "teks": "Simpan saja. Besok kamu telat, kampung ini bisa bubar.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-07",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Kamis. Bus terakhir sebelum lombanya ditutup.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-08",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Nanti jam tujuh tepat, kamu yang pukul. Bisa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-09",
+   "babak": 5,
+   "siapa": "nunu",
+   "isi": "C",
+   "teks": "Bayarannya?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-10",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Lima permen.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-11",
+   "babak": 5,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Sepuluh. Loncengnya berat, tanggung jawabnya juga.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-12",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah? Kan sudah tidak memukul lonceng. Kok tetap ke sini?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-13",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Menunggu bus.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-14",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Oh, Mbah mau ke kota juga?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-15",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Bukan naik. Menunggu yang turun.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-16",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Siapa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-17",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Seno. Anak saya. Katanya mau pulang naik bus pagi.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-18",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Hari ini?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-19",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Tiga tahun yang lalu.",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b5-20",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Tiap pagi saya tunggu sampai pintu busnya tertutup. Baru saya jalan ke sekolah.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-21",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Jalannya... sepuluh menit?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-22",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "K",
+   "teks": "Dulu lima. Tapi kakinya ikut tua.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-23",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Tidak ada penjahat waktu. Cuma seorang bapak yang tidak mau pergi terlalu cepat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-24",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Kenapa tidak ditelepon, Mbah?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-25",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Nomornya sudah ganti. Kami bertengkar. Sawah saya dijual untuk usahanya, lalu usahanya habis.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-26",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Saya bilang, jangan pulang sebelum uangnya kembali.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-27",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah sungguh-sungguh waktu itu?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-28",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Sepuluh menit. Habis itu menyesal. Tapi dia sudah naik bus.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-29",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Maaf, Mbah. Yang saya betulkan kemarin ternyata bukan yang rusak.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-30",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Jam itu memang harus benar, Nak. Saya saja yang belum sanggup.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-31",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Pintunya terbuka. Tidak ada yang turun.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b5-32",
+   "babak": 5,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Bukan hari ini. Naiklah, Nak. Sopirnya baik, selalu berhenti walau tidak ada yang turun.",
+   "jedaSebelum": 3
+  },
+  {
+   "id": "b5-33",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah... sarapan dulu, ya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-01",
+   "babak": 6,
+   "siapa": "pak sopir",
+   "isi": "C",
+   "teks": "Bapak tua itu... sehat?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-02",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mas kenal?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-03",
+   "babak": 6,
+   "siapa": "pak sopir",
+   "isi": "C",
+   "teks": "Tidak. Cuma sering lihat.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-04",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Itu Nunu. Sepuluh permen, dibayar di muka.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-05",
+   "babak": 6,
+   "siapa": "pak sopir",
+   "isi": "C",
+   "teks": "Salah. Harusnya dua pendek, satu panjang.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-06",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mas... dari mana tahu bunyinya?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-07",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mas Seno?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-08",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Selama ini mereka bertemu setiap pagi. Cuma satu orang yang tahu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-09",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Delapan bulan saya bawa bus ini. Tiap pagi dia berdiri. Tiap pagi dia duduk lagi.",
+   "jedaSebelum": 1
+  },
+  {
+   "id": "b6-10",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Jaraknya cuma tiga meter! Kenapa Mas tidak turun?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-11",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Kurang empat juta. Kata Bapak, jangan pulang sebelum uangnya kembali.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-12",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Dia bilang begitu cuma sepuluh menit, Mas. Menyesalnya tiga tahun.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-13",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Dia... bilang begitu?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-14",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mas, yang dia siapkan tiap malam itu piring. Bukan kalkulator.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-15",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Nanti saja. Kalau saya balik sekarang, kamu telat lomba.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-16",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Lagi pula, saya mau bilang apa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-17",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Tidak usah bilang apa-apa. Turun saja dulu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-18",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Lomba saya ada lagi tahun depan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-19",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Mbah Giman... belum tentu, Mas.",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b6-20",
+   "babak": 6,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Kiri! Kiri! Kiri yang satunya!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-21",
+   "babak": 6,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Tuh, kan. Sekarang busnya kelamaan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-22",
+   "babak": 6,
+   "siapa": "nunu",
+   "isi": "K",
+   "teks": "Kak Arfiy! Kembaliannya tidak ada!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-23",
+   "babak": 6,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Ada yang ketinggalan?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-24",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Ada, Pak. Saya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-25",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Uangnya belum cukup, Pak.",
+   "jedaSebelum": 3
+  },
+  {
+   "id": "b6-26",
+   "babak": 6,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Bapak salah hitung, No. Dari dulu sudah cukup.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-27",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Tiap pagi saya lihat Bapak, tapi saya tidak berani turun.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-28",
+   "babak": 6,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Tiap pagi Bapak lihat busnya. Bapak tidak pernah lihat sopirnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-29",
+   "babak": 6,
+   "siapa": "mbah giman",
+   "isi": "K",
+   "teks": "Kamu telat, No.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-30",
+   "babak": 6,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Tiga tahun, Pak.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b6-31",
+   "babak": 6,
+   "siapa": "mbah giman",
+   "isi": "K",
+   "teks": "Tidak apa-apa. Lonceng Bapak juga.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-01",
+   "babak": 7,
+   "siapa": "bu endah",
+   "isi": "C",
+   "teks": "Jadi mulai sekarang, jam kita ikut siapa?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-02",
+   "babak": 7,
+   "siapa": "pak jaya",
+   "isi": "C",
+   "teks": "Saya usul bentuk panitia.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-03",
+   "babak": 7,
+   "siapa": "nunu",
+   "isi": "C",
+   "teks": "Lihat hp saja.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-04",
+   "babak": 7,
+   "siapa": "bibi wening",
+   "isi": "K",
+   "teks": "Jadi selama ini... hp Bibi sehat?",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b7-05",
+   "babak": 7,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Kalau semua orang bilang sama, tetap cek dulu. Siapa tahu semuanya cuma ikut-ikutan.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-06",
+   "babak": 7,
+   "siapa": "pak jaya",
+   "isi": "K",
+   "teks": "Setuju. Eh, yang lain setuju, kan?",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-07",
+   "babak": 7,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Di stasiun besar New York, kereta pernah sengaja berangkat satu menit sesudah jadwalnya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-08",
+   "babak": 7,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Supaya yang terlambat masih sempat naik.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-09",
+   "babak": 7,
+   "siapa": "narator",
+   "isi": "C",
+   "teks": "Di kampung ini, jamnya sekarang tepat. Busnya yang berhenti sepuluh menit. Sopirnya sarapan dulu.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-10",
+   "babak": 7,
+   "siapa": "seno",
+   "isi": "C",
+   "teks": "Lombamu tutup jam dua belas, kan? Naik!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-11",
+   "babak": 7,
+   "siapa": "mbah giman",
+   "isi": "C",
+   "teks": "Arfiy! Terima kasih, ya.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-12",
+   "babak": 7,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Teman-teman, ada yang sedang menunggu kabar kamu? Hubungi dia hari ini.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-13",
+   "babak": 7,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lalu subscribe Arfiy World. Jangan tunggu tiga tahun, ya!",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-14",
+   "babak": 7,
+   "siapa": "petugas",
+   "isi": "C",
+   "teks": "Untung, Mas. Empat menit lagi tutup.",
+   "jedaSebelum": 0
+  },
+  {
+   "id": "b7-15",
+   "babak": 7,
+   "siapa": "petugas",
+   "isi": "C",
+   "teks": "Mas teknisi, kan? Kata orang, jam itu telat. Bisa dibetulkan?",
+   "jedaSebelum": 2
+  },
+  {
+   "id": "b7-16",
+   "babak": 7,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bisa, Bu. Habis distempel.",
+   "jedaSebelum": 2
+  }
+ ],
+ "rencana": {
+  "judul": "Kenapa Semua Jam di Kampung Ini Telat 10 Menit?",
+  "judulPengguna": "Kenapa semua jam di kampung ini telat 10 menit?",
+  "tag": [
+   "jamkaret",
+   "ceritakampung",
+   "ayahdananak"
+  ],
+  "hook": "ucapan-lawan-gambar",
+  "gambarPertama": "Arfiy santai minum teh dan bilang busnya masih lama, sementara bus itu berangkat di belakang kepalanya",
+  "keinginan": "Arfiy ingin sekali saja mendapat ucapan terima kasih karena membetulkan sesuatu",
+  "ketakutan": "Dianggap perusak: di rumah, kalau ada barang rusak, yang dicari pasti dia",
+  "hubungan": "Mbah Giman dan Seno: bertengkar tiga tahun, setiap pagi berjarak tiga meter, akhirnya bertemu",
+  "akhir": "diam-canggung",
+  "sampul": "Bus lewat di belakang Arfiy yang santai minum teh, jam dinding besar menunjuk 06.50",
+  "hookPilihan": [
+   "Tenang. Busnya masih sepuluh menit lagi. (bus berangkat di belakangnya)",
+   "Semua jam di sini bohong! (Arfiy memeluk jam dinding, dikejar warga)",
+   "Besok semua jam tepat, atau saya jalan kaki! (sepatunya sudah jebol)",
+   "Sebelah sini jam delapan, sebelah sana belum. (garis kapur di punggung kambing)",
+   "Wah, sudah jam sepuluh kurang sepuluh. (Pak RT membaca tangan Arfiy)"
+  ],
+  "akhirPilihan": [
+   "Bisa, Bu. Habis distempel. (diminta membetulkan jam yang menyelamatkannya)",
+   "Busnya mundur lagi, warga melambai dua kali",
+   "Arfiy menang lomba, pialanya penanak nasi yang bernyanyi",
+   "Pak Jaya membentuk panitia untuk membubarkan panitia",
+   "Nunu menagih sepuluh permen sampai ke kota"
+  ],
+  "judulPilihan": [
+   "Kenapa Semua Jam di Kampung Ini Telat 10 Menit?",
+   "Kenapa Satu Kampung Telat 10 Menit?",
+   "23 Jam Dinding, Semuanya Salah",
+   "Bus Ini Selalu Kecepatan 10 Menit",
+   "Jangan Betulkan Jam di Kampung Ini",
+   "Lonceng yang Membuat Satu Kampung Telat",
+   "Satu Kampung, Dua Jam Tujuh Pagi",
+   "Hp Saya Rusak, Kata Satu Kampung",
+   "Garis Kapur yang Membelah Waktu",
+   "Jam Tujuh di Sini Bukan Jam Tujuh"
+  ],
+  "fakta": [
+   {
+    "klaim": "Jam kuarsa biasa meleset sekitar 15 detik sebulan atau setengah detik sehari, jadi 10 menit butuh lebih dari tiga tahun",
+    "sumber": "https://tf.nist.gov/general/pdf/2276.pdf"
+   },
+   {
+    "klaim": "Kereta komuter dari Grand Central, New York, pernah dijadwalkan berangkat satu menit sesudah waktu yang diumumkan supaya penumpang yang terlambat sempat naik (laporan 2009)",
+    "sumber": "https://www.nytimes.com/2009/10/17/nyregion/17minute.html"
+   }
+  ],
+  "pemeran": [
+   {
+    "nama": "Arfiy",
+    "utama": true,
+    "tetap": true,
+    "kelamin": "pria",
+    "umur": "remaja",
+    "tubuh": "kurus",
+    "kepala": "bulat",
+    "rambut": "cokelat acak",
+    "baju": "kemeja merah bata terbuka, kaus krem; malam memakai kaus rumah; Rabu memakai rompi Petugas Waktu",
+    "aksesoris": "tas selempang hijau dan obeng",
+    "sifat": "menyanggupi dulu, berpikir belakangan",
+    "lembarBaju": "Baju sehari-hari tokoh tetap karena ia menginap di rumah Bibi dan akan ke kota; rompi dari Pak RT terlalu besar",
+    "pembeda": [
+     "ramping",
+     "rambut acak",
+     "langkah cepat"
+    ]
+   },
+   {
+    "nama": "Mbah Giman",
+    "pendampingUtama": true,
+    "kelamin": "pria",
+    "umur": "tua",
+    "tubuh": "kurus",
+    "kepala": "lonjong",
+    "rambut": "uban tipis disisir basah, telinga besar",
+    "baju": "kemeja safari abu-abu tua disetrika licin, celana kain hitam",
+    "aksesoris": "jam saku berisi foto dan pemukul lonceng",
+    "sifat": "terlalu jujur, tetapi hanya kalau ditanya",
+    "lembarBaju": "Penjaga sekolah; bajunya lama tetapi selalu rapi karena tiap pagi ia siap menyambut anaknya",
+    "pembeda": [
+     "punggung bungkuk",
+     "uban dan keriput",
+     "langkah pelan"
+    ]
+   },
+   {
+    "nama": "Bibi Wening",
+    "kelamin": "wanita",
+    "umur": "dewasa",
+    "tubuh": "sedang",
+    "kepala": "bulat",
+    "rambut": "keriting diikat tinggi, pulpen terselip",
+    "baju": "blus kotak ungu dan celemek kuning bersaku, rok panjang",
+    "aksesoris": "capit gorengan",
+    "sifat": "selalu menyalahkan hal lain dengan tenang",
+    "lembarBaju": "Pemilik warung; celemek untuk menggoreng, saku untuk uang kembalian",
+    "pembeda": [
+     "pinggang ramping",
+     "bulu mata",
+     "rambut diikat tinggi"
+    ]
+   },
+   {
+    "nama": "Pak Jaya",
+    "kelamin": "pria",
+    "umur": "dewasa",
+    "tubuh": "bulat",
+    "kepala": "lebar",
+    "rambut": "klimis belah tengah, tanpa kumis",
+    "baju": "polo hijau dan rompi RT penuh pin, celana krem",
+    "aksesoris": "peluit",
+    "sifat": "semua masalah harus ada aturan dan panitianya",
+    "lembarBaju": "Ketua RT yang ingin terlihat resmi; rompinya ditambah sendiri dengan pin",
+    "pembeda": [
+     "badan lebar",
+     "alis tebal",
+     "gerak tegap berlebihan"
+    ]
+   },
+   {
+    "nama": "Bang Rojali",
+    "kelamin": "pria",
+    "umur": "muda",
+    "tubuh": "kurus",
+    "kepala": "lonjong tinggi",
+    "rambut": "jambul tinggi mengilap",
+    "baju": "kaus garis merah hitam, celemek cukur putih, celana jin",
+    "aksesoris": "gunting dan sisir di saku",
+    "sifat": "percaya penuh pada hidungnya",
+    "lembarBaju": "Tukang cukur; celemek putih berkancing samping dengan saku alat, rambutnya sendiri jadi iklan",
+    "pembeda": [
+     "jambul tinggi",
+     "badan jangkung",
+     "gerak tangan luwes"
+    ]
+   },
+   {
+    "nama": "Bu Endah",
+    "kelamin": "wanita",
+    "umur": "dewasa",
+    "tubuh": "kurus",
+    "kepala": "runcing",
+    "rambut": "bob pendek lurus, kacamata bulat",
+    "baju": "blazer biru tua, rok selutut, syal kecil",
+    "aksesoris": "tumpukan buku",
+    "sifat": "yakin seratus persen walau salah",
+    "lembarBaju": "Kepala sekolah yang selalu terburu-buru; blazer resmi dan sepatu datar untuk jalan cepat",
+    "pembeda": [
+     "tinggi ramping",
+     "rambut bob",
+     "langkah rapat cepat"
+    ]
+   },
+   {
+    "nama": "Nunu",
+    "kelamin": "wanita",
+    "umur": "anak",
+    "tubuh": "sedang",
+    "kepala": "bulat lebar",
+    "rambut": "dua kepang pendek berpita",
+    "baju": "seragam merah putih, kaus kaki beda warna",
+    "aksesoris": "permen tangkai",
+    "sifat": "paling waras dan selalu menagih bayaran",
+    "lembarBaju": "Murid kelas tiga; seragam rapi, kaus kaki dipilih sendiri",
+    "pembeda": [
+     "tinggi anak",
+     "mata besar",
+     "kepang dan pipi merah"
+    ]
+   },
+   {
+    "nama": "Seno",
+    "kelamin": "pria",
+    "umur": "muda",
+    "tubuh": "sedang",
+    "kepala": "lonjong besar",
+    "rambut": "pendek rapi di bawah topi, telinga besar seperti bapaknya",
+    "baju": "kemeja sopir biru muda bergaris, lengan digulung",
+    "aksesoris": "topi, masker, dan kaleng biskuit berisi uang",
+    "sifat": "lebih takut malu daripada takut jalan gelap",
+    "lembarBaju": "Seragam sopir bus; topi dan masker sengaja dipakai supaya tidak dikenali",
+    "pembeda": [
+     "bahu lebar",
+     "telinga besar",
+     "gerak tertahan"
+    ]
+   },
+   {
+    "nama": "Petugas",
+    "kelamin": "wanita",
+    "umur": "muda",
+    "tubuh": "kurus",
+    "kepala": "lonjong kecil",
+    "rambut": "sanggul rendah",
+    "baju": "kemeja putih dan kartu panitia",
+    "aksesoris": "cap stempel",
+    "sifat": "datar, tidak pernah berkedip",
+    "lembarBaju": "Panitia lomba di kota; kemeja rapi dan tali kartu panitia",
+    "pembeda": [
+     "sanggul",
+     "bulu mata",
+     "gerak hemat"
+    ]
+   }
+  ],
+  "adegan": [
+   {
+    "baris": "b1-01",
+    "baru": "Arfiy duduk santai di halte, mengaduk teh. Di belakang punggungnya, pintu bus menutup dan bus mulai jalan."
+   },
+   {
+    "baris": "b1-02",
+    "baru": "Bus lewat persis di belakang kepalanya. Klakson: tin-tin, tiiin. Rambutnya tertiup, tehnya bergelombang. Ia masih tersenyum."
+   },
+   {
+    "baris": "b1-04",
+    "baru": "Senyumnya membeku. (diam 1 detik) Lalu ia lari mengejar sambil masih memegang sendok teh."
+   },
+   {
+    "baris": "b1-05",
+    "baru": "Bus menjauh. Debu turun pelan. Arfiy berdiri di tengah jalan, sendoknya masih terangkat."
+   },
+   {
+    "baris": "b1-06",
+    "baru": "Arfiy melihat sendok tehnya, lalu jalan kosong, lalu sendoknya lagi."
+   },
+   {
+    "baris": "b1-07",
+    "baru": "Arfiy balik ke warung, menunjuk jam dinding. Jarumnya di 06.50."
+   },
+   {
+    "baris": "b1-09",
+    "baru": "Arfiy mengangkat hp: 07.00. Kamera menyapu jam tukang cukur, pos ronda, dan sekolah. Semuanya 06.50."
+   },
+   {
+    "baris": "b1-11",
+    "baru": "Nunu menarik lengan baju Arfiy dan menempelkan permennya ke mulut, tanda diam."
+   },
+   {
+    "baris": "b1-12",
+    "baru": "Papan kayu di gerbang kampung berputar ditiup angin. Di baliknya tertulis ARFIY WORLD. Arfiy menoleh ke kamera."
+   },
+   {
+    "baris": "b1-14",
+    "baru": "Arfiy membuka lipatan formulir: Lomba Teknisi Muda. Tulisan merah: tutup Kamis, 12.00."
+   },
+   {
+    "baris": "b1-16",
+    "baru": "Di dapur warung, penanak nasi melompat-lompat di meja sambil bernyanyi fals."
+   },
+   {
+    "baris": "b1-18",
+    "baru": "Beberapa pembeli menahan tawa. Telinga Arfiy memerah. Ia menggenggam obengnya erat-erat."
+   },
+   {
+    "baris": "b1-19",
+    "baru": "Di bangku ujung halte, seorang kakek berbaju rapi tidak ikut tertawa. Ia masih menatap jalan yang sudah kosong, lalu menutup jam sakunya."
+   },
+   {
+    "baris": "b2-01",
+    "baru": "Arfiy memakai kaca pembesar dan buku catatan. Nunu mengikuti sambil mengisap permen."
+   },
+   {
+    "baris": "b2-03",
+    "baru": "Arfiy menghitung dengan jari, kehabisan jari, lalu meminjam jari Nunu."
+   },
+   {
+    "baris": "b2-06",
+    "baru": "Musik detektif. Arfiy berputar gagah, lalu menabrak tiang jemuran."
+   },
+   {
+    "baris": "b2-09",
+    "baru": "Rumah Pak RT. Ada garis antre, papan jadwal, dan jadwal untuk melihat papan jadwal."
+   },
+   {
+    "baris": "b2-10",
+    "baru": "Halaman sekolah. Bu Endah berjalan cepat sambil membawa tumpukan buku setinggi dagu."
+   },
+   {
+    "baris": "b2-13",
+    "baru": "Kios cukur di seberang sekolah. Bang Rojali mencukur pelanggan sambil menatap jam, bukan kepala."
+   },
+   {
+    "baris": "b2-14",
+    "baru": "Cekrik, cekrik. Guntingnya terus jalan walau matanya tidak melihat. Pelanggannya mulai khawatir."
+   },
+   {
+    "baris": "b2-16",
+    "baru": "Bang Rojali mengendus pelan, memejamkan mata, lalu memutar jarum jam sedikit."
+   },
+   {
+    "baris": "b2-17",
+    "baru": "Pelanggannya berdiri. Rambutnya botak di satu sisi, persis berbentuk jam. Arfiy menulis, mencoret, lalu menatap bukunya lama sekali. (diam 1 detik)"
+   },
+   {
+    "baris": "b2-19",
+    "baru": "Nunu menggambar lingkaran panah di tanah dengan ranting. Seekor ayam berjalan mengikuti panahnya, berputar terus."
+   },
+   {
+    "baris": "b2-21",
+    "baru": "Kepala Pak Jaya muncul dari balik pagar sekolah. Rupanya ia ikut mendengarkan."
+   },
+   {
+    "baris": "b2-22",
+    "baru": "Bibi, Pak Jaya, dan Bu Endah mengeluarkan hp bersamaan. Ketiga layarnya menunjukkan jam yang sama."
+   },
+   {
+    "baris": "b2-24",
+    "baru": "Di bawah pohon sekolah tergantung potongan rel tua. Kakek dari halte sedang mengelapnya seperti benda pusaka."
+   },
+   {
+    "baris": "b2-26",
+    "baru": "Ia memukul pelan untuk contoh. Dua pendek, satu panjang: tung-tung, tuuung."
+   },
+   {
+    "baris": "b2-28",
+    "baru": "Mbah Giman membuka jam sakunya, lalu cepat-cepat menutupnya lagi."
+   },
+   {
+    "baris": "b2-32",
+    "baru": "Arfiy menutup buku dengan gaya. Di halamannya cuma ada gambar jam berkumis."
+   },
+   {
+    "baris": "b2-34",
+    "baru": "Pak Jaya menunjuk Bibi. Bibi menunjuk Bu Endah. Bu Endah menunjuk Pak Jaya."
+   },
+   {
+    "baris": "b3-01",
+    "baru": "Arfiy memikul tangga. Bibi memegang senter, matanya tinggal setengah."
+   },
+   {
+    "baris": "b3-04",
+    "baru": "Deretan kejadian cepat: jam warung beres. Jam tukang cukur jatuh ke kursi cukur, kursinya berputar. Jam pos ronda menggigit lengan bajunya."
+   },
+   {
+    "baris": "b3-05",
+    "baru": "Bang Rojali tidur di kursi cukur, berselimut kain cukur. Jam di atas kepalanya berdetak. Arfiy memanjat melewatinya."
+   },
+   {
+    "baris": "b3-06",
+    "baru": "Arfiy membeku di atas tangga. Mata Bang Rojali tetap terpejam, tetapi tangannya sudah memegang gunting."
+   },
+   {
+    "baris": "b3-07",
+    "baru": "Cekrik. Sejumput rambut belakang Arfiy jatuh. Ia turun tanpa suara, jamnya sudah benar."
+   },
+   {
+    "baris": "b3-08",
+    "baru": "Suara peluit. Pak Jaya ronda, memakai rompi, membawa senter sebesar termos."
+   },
+   {
+    "baris": "b3-09",
+    "baru": "Arfiy tidak sempat turun. Ia menempel di dinding pos ronda dan merentangkan tangan seperti jarum jam. Bibi bersembunyi di balik sapu lidi."
+   },
+   {
+    "baris": "b3-10",
+    "baru": "Senter menyorot Arfiy. Pak Jaya menatapnya lama, melihat tangan Arfiy, lalu melihat jam tangannya sendiri. (diam 2 detik)"
+   },
+   {
+    "baris": "b3-11",
+    "baru": "Pak Jaya menyetel jam tangannya mengikuti tangan Arfiy, memberi hormat, lalu pergi. Arfiy merosot ke tanah."
+   },
+   {
+    "baris": "b3-12",
+    "baru": "Arfiy memutar-mutar obeng. Senyumnya hilang."
+   },
+   {
+    "baris": "b3-15",
+    "baru": "(diam 2 detik) Dari kejauhan penanak nasi bernyanyi satu nada, seperti ikut menjawab."
+   },
+   {
+    "baris": "b3-16",
+    "baru": "(diam 2 detik) Bibi menegakkan senternya lurus-lurus ke jam berikutnya."
+   },
+   {
+    "baris": "b3-17",
+    "baru": "Jam terakhir: sekolah. Jarumnya kini cocok dengan hp. Arfiy mengangkat obeng seperti piala."
+   },
+   {
+    "baris": "b3-18",
+    "baru": "Dari kamar kecil penjaga sekolah tampak cahaya lampu. Mbah Giman menata meja: dua piring, dua gelas. Ia duduk sendirian."
+   },
+   {
+    "baris": "b3-20",
+    "baru": "Sebelum Arfiy bertanya lagi, lampu kamar itu padam. Satu piring masih bersih, tertutup tudung saji."
+   },
+   {
+    "baris": "b4-01",
+    "baru": "Pagi. Semua jam menunjuk 06.55, sama dengan hp Arfiy. Ia berdiri di halte, tasnya siap, menunggu ucapan terima kasih."
+   },
+   {
+    "baris": "b4-02",
+    "baru": "Jam tujuh tepat. Murid-murid sudah berbaris. Lonceng diam. Semua orang menatap lonceng."
+   },
+   {
+    "baris": "b4-03",
+    "baru": "Di halte, bus datang. Tin-tin, tiiin. Pintunya terbuka. Arfiy mengangkat satu kaki ke tangga bus."
+   },
+   {
+    "baris": "b4-04",
+    "baru": "Pak Jaya menyodorkan rompi bertuliskan PETUGAS WAKTU. Arfiy menatap bus, lalu rompi, lalu bus."
+   },
+   {
+    "baris": "b4-06",
+    "baru": "Bus pergi. Arfiy memakai rompi dengan bangga. Di ujung jalan, Mbah Giman baru mulai melangkah dari halte ke sekolah."
+   },
+   {
+    "baris": "b4-07",
+    "baru": "Tung-tung, tuuung. Burung terbang. Semua orang melihat jam, lalu lonceng, lalu jam lagi."
+   },
+   {
+    "baris": "b4-09",
+    "baru": "Warga terbelah. Yang satu mengangkat jam dinding, yang lain mengangkat panci sebagai lonceng."
+   },
+   {
+    "baris": "b4-10",
+    "baru": "Pak Jaya menarik garis kapur lurus di tengah jalan, melewati kaki orang dan punggung seekor kambing yang sedang tidur."
+   },
+   {
+    "baris": "b4-11",
+    "baru": "Nunu melompati garis bolak-balik, tasnya ikut melompat."
+   },
+   {
+    "baris": "b4-12",
+    "baru": "Bibi memindahkan gerobak gorengannya tepat ke atas garis."
+   },
+   {
+    "baris": "b4-13",
+    "baru": "Pak Jaya sudah membuka meja kecil di garis kapur, lengkap dengan stempel besar dan antrean."
+   },
+   {
+    "baris": "b4-15",
+    "baru": "Pak Jaya membuka buku tebal dan menghitung dengan sungguh-sungguh."
+   },
+   {
+    "baris": "b4-16",
+    "baru": "Dok! Stempelnya mendarat di dahi Bibi. Bibi menatap Pak Jaya tanpa berkedip. (diam 1 detik)"
+   },
+   {
+    "baris": "b4-17",
+    "baru": "Bu Endah menerobos antrean, diikuti murid yang setengahnya membawa bola."
+   },
+   {
+    "baris": "b4-19",
+    "baru": "Percobaan pertama. Arfiy memasang dua jam di tiap rumah: satu bertulis JAM, satu bertulis LONCENG."
+   },
+   {
+    "baris": "b4-21",
+    "baru": "Murid-murid berjalan santai sambil menunjuk jam yang paling cocok untuk mereka. Percobaan kedua: Arfiy menulis angka di papan pos ronda."
+   },
+   {
+    "baris": "b4-23",
+    "baru": "Pak Jaya menarik garis kapur kedua, sejajar dengan yang pertama. Kambing itu sekarang punya dua garis."
+   },
+   {
+    "baris": "b4-24",
+    "baru": "Bang Rojali berdiri di garis tengah. Pelanggannya duduk, rambutnya baru dicukur separuh."
+   },
+   {
+    "baris": "b4-25",
+    "baru": "Arfiy meniup peluit. Peluitnya copot dan masuk ke gorengan."
+   },
+   {
+    "baris": "b4-26",
+    "baru": "Keramaian berhenti. Satu per satu kepala menoleh ke bawah pohon. Mbah Giman berdiri di sana, memegang pemukul loncengnya."
+   },
+   {
+    "baris": "b4-29",
+    "baru": "Warga saling pandang. Masing-masing diam-diam menghitung dengan jari."
+   },
+   {
+    "baris": "b4-31",
+    "baru": "Tidak ada yang tertawa lama. Mbah Giman mengelap pemukul kayu itu dengan ujung bajunya, lalu memberikannya kepada Arfiy."
+   },
+   {
+    "baris": "b4-32",
+    "baru": "Warga bersorak. Ada yang mengangkat tangan Arfiy."
+   },
+   {
+    "baris": "b4-33",
+    "baru": "Semua suara menghilang. Di sela orang-orang yang bersorak, Arfiy melihat Mbah Giman mengusap lonceng itu sekali, lalu pulang sendirian. Senyum Arfiy turun pelan. (diam 3 detik)"
+   },
+   {
+    "baris": "b5-01",
+    "baru": "Malam. Arfiy berdiri di depan kamar penjaga sekolah, membawa gorengan dan pemukul lonceng. Ia mengetuk, lalu hampir kabur."
+   },
+   {
+    "baris": "b5-02",
+    "baru": "Di meja ada dua piring. Arfiy menarik kursi di depan piring yang masih bersih."
+   },
+   {
+    "baris": "b5-03",
+    "baru": "Arfiy melihat kursi kosong itu. Ia pelan-pelan mendorongnya kembali, lalu duduk di peti kayu. (diam 2 detik)"
+   },
+   {
+    "baris": "b5-05",
+    "baru": "Di dinding, kalender tiga tahun lalu masih tergantung. Satu tanggal dilingkari merah."
+   },
+   {
+    "baris": "b5-07",
+    "baru": "Mbah Giman membagi gorengan jadi tiga. Sepotong ia taruh di piring yang bersih, lalu ditutup tudung saji. Arfiy terjaga di kasur. Pemukul lonceng ada di sampingnya, berselimut. Matanya terbuka lebar sampai pagi."
+   },
+   {
+    "baris": "b5-08",
+    "baru": "Di gerbang sekolah. Arfiy menyerahkan pemukul itu kepada Nunu, yang berdiri tegap seperti prajurit."
+   },
+   {
+    "baris": "b5-12",
+    "baru": "Halte berkabut. Mbah Giman sudah duduk di bangku ujung, kemejanya disetrika, rambutnya disisir basah."
+   },
+   {
+    "baris": "b5-15",
+    "baru": "Mbah Giman menggeleng. Ia menggeser duduknya supaya Arfiy bisa duduk."
+   },
+   {
+    "baris": "b5-16",
+    "baru": "Di sampingnya ada rantang kecil, masih mengepul. Isinya untuk dua orang."
+   },
+   {
+    "baris": "b5-19",
+    "baru": "Mbah Giman membuka jam sakunya. Di balik tutupnya ada foto kecil seorang pemuda. (diam 2 detik)"
+   },
+   {
+    "baris": "b5-20",
+    "baru": "Arfiy berhenti mengunyah. Kabut lewat pelan di antara mereka."
+   },
+   {
+    "baris": "b5-22",
+    "baru": "Mbah Giman menepuk lututnya, seperti menepuk teman lama."
+   },
+   {
+    "baris": "b5-23",
+    "baru": "Kilas balik cepat, seperti kartu jatuh beruntun: lonceng, jam sekolah, jam Pak RT, jam warung. Semuanya mundur bersama."
+   },
+   {
+    "baris": "b5-24",
+    "baru": "Arfiy menatap obeng di tangannya, lalu menyimpannya."
+   },
+   {
+    "baris": "b5-26",
+    "baru": "Tangan Mbah Giman meremas tutup jam saku."
+   },
+   {
+    "baris": "b5-29",
+    "baru": "Arfiy menunduk. Ia ingat garis kapur, tepuk tangan, dan pemukul kayu itu."
+   },
+   {
+    "baris": "b5-31",
+    "baru": "Lampu bus menembus kabut. Tin-tin, tiiin. Pintu terbuka. Mbah Giman berdiri dan merapikan kerahnya."
+   },
+   {
+    "baris": "b5-32",
+    "baru": "Mbah Giman menunggu. (diam 3 detik) Lalu ia duduk lagi, pelan, seperti sudah hafal caranya."
+   },
+   {
+    "baris": "b5-33",
+    "baru": "Arfiy melangkah naik, tetapi matanya tetap ke bangku itu. Pintu menutup di antara mereka."
+   },
+   {
+    "baris": "b6-01",
+    "baru": "Bus berjalan. Arfiy duduk tepat di belakang sopir yang bertopi dan bermasker. Di kaca spion, bangku halte makin kecil."
+   },
+   {
+    "baris": "b6-04",
+    "baru": "Dari jauh terdengar lonceng dipukul Nunu, kacau sekali: tung, tung tung tung, tung, prang."
+   },
+   {
+    "baris": "b6-06",
+    "baru": "Tanpa sadar jarinya menekan klakson. Tin-tin, tiiin. Arfiy berhenti bergerak."
+   },
+   {
+    "baris": "b6-07",
+    "baru": "Sopir itu diam. Kilas balik: tung-tung, tuuung. Tin-tin, tiiin. Bunyinya sama sejak awal. Foto di jam saku, mata di kaca spion."
+   },
+   {
+    "baris": "b6-09",
+    "baru": "Bus mengerem mendadak. Seekor ayam penumpang melayang dan mendarat di pangkuan Arfiy. (diam 1 detik)"
+   },
+   {
+    "baris": "b6-10",
+    "baru": "Arfiy berdiri. Ayam itu ikut berdiri di kepalanya."
+   },
+   {
+    "baris": "b6-11",
+    "baru": "Seno menurunkan kaleng biskuit dari dasbor. Isinya uang, dilipat rapi sekali."
+   },
+   {
+    "baris": "b6-12",
+    "baru": "Arfiy melihat ke kaca belakang. Halte tinggal titik kecil di balik kabut."
+   },
+   {
+    "baris": "b6-14",
+    "baru": "Masker Seno bergerak turun sedikit. Dagunya bergetar."
+   },
+   {
+    "baris": "b6-15",
+    "baru": "Seno menunduk. Tangannya di setir, tidak jadi bergerak."
+   },
+   {
+    "baris": "b6-17",
+    "baru": "Ia melatih satu kata tanpa suara di kaca spion, lalu menyerah."
+   },
+   {
+    "baris": "b6-18",
+    "baru": "Arfiy membuka formulirnya. Ia menatap tulisan merah: tutup 12.00. Ia melipatnya kecil-kecil."
+   },
+   {
+    "baris": "b6-19",
+    "baru": "(diam 2 detik) Ayam di pangkuannya ikut menatap Seno."
+   },
+   {
+    "baris": "b6-20",
+    "baru": "Seno memasukkan gigi mundur. Bus mundur sepanjang jalan kampung, tiiit, tiiit, tiiit. Pak Jaya berlari di sampingnya dengan peluit."
+   },
+   {
+    "baris": "b6-21",
+    "baru": "Bus melintas mundur di depan warung. Bibi melihat jam, lalu bus."
+   },
+   {
+    "baris": "b6-22",
+    "baru": "Bus melewati sekolah. Nunu masih memukul lonceng dengan semangat, sekarang memakai panci."
+   },
+   {
+    "baris": "b6-23",
+    "baru": "Halte. Mbah Giman baru saja berdiri hendak pulang. Pintu bus terbuka lagi. Kosong."
+   },
+   {
+    "baris": "b6-24",
+    "baru": "Pintu sopir terbuka. Sepasang sepatu turun. Topi dilepas, masker diturunkan."
+   },
+   {
+    "baris": "b6-25",
+    "baru": "Tidak ada musik. (diam 3 detik) Lalu Mbah Giman berjalan. Untuk pertama kalinya, cepat."
+   },
+   {
+    "baris": "b6-26",
+    "baru": "Mbah Giman mengambil kaleng itu, menaruhnya di bangku tanpa dibuka, lalu memeluk anaknya."
+   },
+   {
+    "baris": "b6-27",
+    "baru": "Arfiy menonton dari pintu bus. Tangannya merogoh obeng, tidak ada yang perlu dibetulkan, lalu ia memasukkannya lagi."
+   },
+   {
+    "baris": "b6-29",
+    "baru": "Warga berdatangan dan ikut diam. Pak Jaya menangis, peluitnya masih di mulut. Tiap isakan berbunyi: tuiit, tuiit."
+   },
+   {
+    "baris": "b7-01",
+    "baru": "Mbah Giman dan Seno memukul lonceng bersama. Tung-tung, tuuung. Penanak nasi di kejauhan ikut menjawab, kali ini nadanya pas."
+   },
+   {
+    "baris": "b7-04",
+    "baru": "Semua orang dewasa mengeluarkan hp, pelan-pelan. (diam 2 detik)"
+   },
+   {
+    "baris": "b7-05",
+    "baru": "Bu Endah diam-diam menyembunyikan dua nota servis di balik punggungnya."
+   },
+   {
+    "baris": "b7-06",
+    "baru": "Pak Jaya mengangguk paling keras, lalu melirik ke kiri dan kanan untuk memastikan yang lain juga mengangguk."
+   },
+   {
+    "baris": "b7-07",
+    "baru": "Di jalan, hujan rintik mulai menghapus garis kapur. Kambingnya bangun, bingung mencari garisnya."
+   },
+   {
+    "baris": "b7-09",
+    "baru": "Hari-hari berikutnya: jam warung tepat, lonceng tepat. Bus berhenti, sopirnya turun, dan dua piring di meja akhirnya terpakai."
+   },
+   {
+    "baris": "b7-10",
+    "baru": "Kembali ke Kamis pagi. Seno melihat formulir yang terlipat kecil di tangan Arfiy."
+   },
+   {
+    "baris": "b7-11",
+    "baru": "Warga beramai-ramai mendorong Arfiy masuk, sebagian lewat jendela. Bibi melemparkan sebungkus gorengan. Peluit yang hilang ada di dalamnya."
+   },
+   {
+    "baris": "b7-12",
+    "baru": "Arfiy tidak menjawab. Ia cuma melambai, matanya basah, lalu pura-pura membetulkan kaca jendela. Jendelanya copot."
+   },
+   {
+    "baris": "b7-13",
+    "baru": "Arfiy memegangi daun jendela yang copot seperti layar. Di kacanya yang berembun tertulis: ARFIY WORLD."
+   },
+   {
+    "baris": "b7-14",
+    "baru": "Kota. Arfiy berlari masuk ke kantor pendaftaran, rambutnya berdiri, seekor ayam ikut di tasnya."
+   },
+   {
+    "baris": "b7-15",
+    "baru": "Arfiy melihat hp: 12.06. Ia melihat jam dinding: 11.56. Pelan-pelan ia membalik hpnya ke bawah. (diam 2 detik)"
+   },
+   {
+    "baris": "b7-16",
+    "baru": "Arfiy menatap jam. Menatap cap di tangan petugas. Obengnya ia dorong masuk ke tas, pelan sekali. (diam 2 detik)"
+   }
+  ],
+  "lucu": [
+   {
+    "baris": "b1-01",
+    "tebakan": "Busnya memang belum datang",
+    "kejadian": "Busnya sedang pergi, tepat di belakang kepalanya"
+   },
+   {
+    "baris": "b1-08",
+    "tebakan": "Bibi sadar jamnya salah",
+    "kejadian": "Bibi menyalahkan busnya, dan sudah bertahun-tahun begitu"
+   },
+   {
+    "baris": "b1-17",
+    "tebakan": "\"Jalan\" berarti alatnya berfungsi",
+    "kejadian": "Penanak nasinya benar-benar melompat keluar lewat jendela"
+   },
+   {
+    "baris": "b2-12",
+    "tebakan": "Ada sumber waktu yang resmi",
+    "kejadian": "Buktinya lonceng benar adalah loncengnya sendiri"
+   },
+   {
+    "baris": "b2-16",
+    "tebakan": "Ia melihat jam warung",
+    "kejadian": "Ia menyetel jam dari bau gorengan"
+   },
+   {
+    "baris": "b2-22",
+    "tebakan": "Tiga hp yang sama membuat mereka sadar",
+    "kejadian": "Mereka malah kagum karena rusaknya kompak"
+   },
+   {
+    "baris": "b2-31",
+    "tebakan": "Detektifnya paling teliti",
+    "kejadian": "Anak sembilan tahun sudah dapat jawabannya, detektifnya menyuruh diam"
+   },
+   {
+    "baris": "b2-34",
+    "tebakan": "Warga kompak mau berubah",
+    "kejadian": "Tiap orang cuma setuju jam orang lain yang salah"
+   },
+   {
+    "baris": "b3-06",
+    "tebakan": "Bang Rojali terbangun dan marah",
+    "kejadian": "Ia mencukur sambil tidur, dan Arfiy terpaksa memesan"
+   },
+   {
+    "baris": "b3-10",
+    "tebakan": "Pak Jaya menangkap basah Arfiy",
+    "kejadian": "Pak Jaya membaca tangan Arfiy dan mencocokkan jam tangannya"
+   },
+   {
+    "baris": "b4-05",
+    "tebakan": "Arfiy berangkat karena lombanya penting",
+    "kejadian": "Ia memilih rompi, dan Nunu menghitung sisa busnya"
+   },
+   {
+    "baris": "b4-10",
+    "tebakan": "Pak RT mendamaikan warganya",
+    "kejadian": "Ia membuat perbatasan waktu resmi, termasuk di punggung kambing"
+   },
+   {
+    "baris": "b4-11",
+    "tebakan": "Anak sekolah ikut bingung",
+    "kejadian": "Nunu menikmati bolak-balik waktu"
+   },
+   {
+    "baris": "b4-12",
+    "tebakan": "Bibi kesal karena kampungnya kacau",
+    "kejadian": "Ia menjadikan dua waktu sebagai bahan jualan"
+   },
+   {
+    "baris": "b4-15",
+    "tebakan": "Pak RT mengizinkan karena urusannya sepele",
+    "kejadian": "Ia menghitung waktu tempuh garam melintasi garis"
+   },
+   {
+    "baris": "b4-20",
+    "tebakan": "Semua orang akhirnya tahu jam yang benar",
+    "kejadian": "Murid memilih jam yang menguntungkan"
+   },
+   {
+    "baris": "b4-23",
+    "tebakan": "Jalan tengah menyelesaikan masalah",
+    "kejadian": "Jalan tengah melahirkan zona waktu ketiga"
+   },
+   {
+    "baris": "b4-30",
+    "tebakan": "Mbah Giman menyembunyikan kesalahannya",
+    "kejadian": "Ia menunggu ditegur, tetapi satu kampung malah menyesuaikan diri"
+   },
+   {
+    "baris": "b5-06",
+    "tebakan": "Mbah Giman menerima kembali pemukulnya",
+    "kejadian": "Ia menolak sambil menggoda Arfiy"
+   },
+   {
+    "baris": "b5-11",
+    "tebakan": "Nunu setuju demi tugas mulia",
+    "kejadian": "Ia menaikkan harga karena beratnya tanggung jawab"
+   },
+   {
+    "baris": "b6-04",
+    "tebakan": "Nunu memukul lonceng dengan benar",
+    "kejadian": "Bunyinya kacau dan ada yang pecah"
+   },
+   {
+    "baris": "b6-20",
+    "tebakan": "Pak RT memandu bus dengan benar",
+    "kejadian": "Ada dua macam kiri"
+   },
+   {
+    "baris": "b6-21",
+    "tebakan": "Bibi heran busnya mundur",
+    "kejadian": "Ia tetap menyalahkan ketepatan busnya"
+   },
+   {
+    "baris": "b6-22",
+    "tebakan": "Nunu khawatir Arfiy tidak jadi lomba",
+    "kejadian": "Ia takut permennya diminta kembali"
+   },
+   {
+    "baris": "b6-31",
+    "tebakan": "Bapaknya memarahi atau menasihati",
+    "kejadian": "Ia mengaku sama-sama telat"
+   },
+   {
+    "baris": "b7-04",
+    "tebakan": "Mereka malu lalu minta maaf",
+    "kejadian": "Bibi lega hpnya ternyata sehat"
+   },
+   {
+    "baris": "b7-06",
+    "tebakan": "Pak RT sudah paham pelajarannya",
+    "kejadian": "Ia langsung ikut-ikutan lagi"
+   },
+   {
+    "baris": "b7-13",
+    "tebakan": "Ajakan subscribe biasa",
+    "kejadian": "Ajakannya memakai tiga tahun penantian Mbah Giman"
+   },
+   {
+    "baris": "b7-16",
+    "tebakan": "Arfiy langsung membetulkan seperti biasa, atau mengaku jamnya telat",
+    "kejadian": "Untuk pertama kalinya ia menunda membetulkan sesuatu"
+   }
+  ],
+  "tanam": [
+   "b1-18",
+   "b4-18"
+  ],
+  "luka": "b4-33",
+  "cta": "b7-12"
+ }
+}

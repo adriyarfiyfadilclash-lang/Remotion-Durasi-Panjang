@@ -1,0 +1,104 @@
+// Cek naskah sebelum suara dibuat (docs/ATURAN-VIDEO.md bagian 24, 25, 26): node scripts/cek-naskah.mjs <cerita>
+// src/cerita/<cerita>Naskah.json perlu "rencana": { judul, tag: [], hook, gambarPertama, keinginan, ketakutan, hubungan, luka: "id baris sesudah momen luka", tanam: ["id", "id"], akhir, cta: "id",
+//   hookPilihan: 5 kalimat, akhirPilihan: 5 kalimat, judulPilihan: 10 judul, fakta: [{ klaim, sumber: "https://..." }],
+//   pemeran: [{ nama, utama, umur, tubuh, kepala, rambut, baju, aksesoris, sifat }], adegan: [{ baris: "id", baru }], lucu: [{ baris: "id", tebakan, kejadian }] }
+import { readFileSync } from "node:fs";
+
+const c = process.argv[2];
+if (!c) { console.error("Tulis nama ceritanya: node scripts/cek-naskah.mjs <cerita>"); process.exit(1); }
+const baca = (p) => JSON.parse(readFileSync(new URL(`../src/${p}`, import.meta.url), "utf8"));
+const { baris, babak = [], rencana: r } = baca(`cerita/${c}Naskah.json`);
+const HOOK = ["gerak-aneh", "detik-genting", "tuduhan", "ucapan-lawan-gambar", "akibat-dulu", "benda-janggal", "janji-tokoh", "rahasia-penonton"];
+const AKHIR = ["senjata-makan-tuan", "gambar-lawan-ucapan", "kalimat-lama-arti-baru", "diam-canggung", "makin-parah", "menyambung-ke-awal"];
+const gagal = [], saran = [], rapi = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), kata = (t) => t.trim().split(/\s+/).length;
+if (!r) { console.error(`GAGAL: ${c}Naskah.json belum punya "rencana" (bagian 24.6).`); process.exit(1); }
+for (const k of ["judul", "hook", "gambarPertama", "keinginan", "ketakutan", "hubungan", "luka", "akhir", "cta"]) if (!r[k]) gagal.push(`rencana.${k} belum diisi`);
+for (const k of ["gambarPertama", "keinginan", "ketakutan", "hubungan"]) if (r[k] && r[k].trim().length < 15) gagal.push(`rencana.${k} terlalu singkat, tulis yang jelas`);
+for (const [k, n] of [["hookPilihan", 5], ["akhirPilihan", 5], ["judulPilihan", 10]]) if (new Set((r[k] ?? []).map(rapi)).size < n) gagal.push(`rencana.${k} harus berisi ${n} pilihan berbeda`);
+if (!r.fakta?.length || r.fakta.some((f) => !f.klaim || !/^https?:\/\//.test(f.sumber ?? ""))) gagal.push("rencana.fakta harus berisi { klaim, sumber } dengan alamat sumbernya");
+const urut = new Map(baris.map((b, i) => [b.id, i])), ada = (id) => urut.has(id);
+const semua = baca("data/riwayat.json").video, diri = (v) => rapi(v.judul) === rapi(r.judul ?? ""), lalu = semua.filter((v) => v.pola && !diri(v)).slice(-3);
+
+// Hook
+const awal = (baris[0].teks.match(/^[^.!?]+[.!?]*/) ?? [baris[0].teks])[0];
+if (!HOOK.includes(r.hook)) gagal.push(`hook "${r.hook}" bukan salah satu jenis: ${HOOK.join(", ")}`);
+if (lalu.some((v) => v.pola.hook === r.hook)) gagal.push(`jenis hook "${r.hook}" baru dipakai di 3 video terakhir`);
+if (kata(awal) > 12) gagal.push(`kalimat pertama ${kata(awal)} kata, paling banyak 12`);
+if (/^(di|pada|rapat|suatu|ada|setiap|tiap)\b/i.test(awal)) saran.push(`kalimat pertama "${awal}" terdengar seperti pengenalan tempat atau waktu`);
+
+// Rasa
+if (r.luka && !ada(r.luka)) gagal.push(`rencana.luka "${r.luka}" bukan id baris`);
+let beruntun = 0;
+for (const b of baris) { beruntun = b.siapa === "narator" ? beruntun + 1 : 0; if (beruntun === 4) saran.push(`narator bicara 4 baris berturut-turut sampai ${b.id}`); }
+
+// Akhir
+const ujung = baris.at(-1);
+if (!AKHIR.includes(r.akhir)) gagal.push(`akhir "${r.akhir}" bukan salah satu jenis: ${AKHIR.join(", ")}`);
+if (lalu.some((v) => v.pola.akhir === r.akhir)) gagal.push(`jenis akhir "${r.akhir}" baru dipakai di 3 video terakhir`);
+if (ujung.siapa === "narator") gagal.push("baris terakhir diucapkan narator; lelucon tokoh harus menjadi penutup");
+if (kata(ujung.teks) > 6) gagal.push(`ucapan penutup ${kata(ujung.teks)} kata, paling banyak 6`);
+if (r.cta && !ada(r.cta)) gagal.push(`rencana.cta "${r.cta}" bukan id baris`);
+if (r.cta === ujung.id && ujung.siapa === "narator") gagal.push("CTA berada sesudah lelucon terakhir");
+const tanam = (r.tanam ?? []).filter((id) => ada(id) && urut.get(id) < baris.length - 1);
+if (new Set(tanam).size < 2) gagal.push("lelucon akhir harus ditanam minimal di 2 baris sebelumnya (rencana.tanam)");
+
+// Tokoh (25.1): tokoh utama tidak boleh sesosok atau berciri sama dengan 3 video terakhir
+const UMUR = ["anak", "remaja", "muda", "dewasa", "tua"], TUBUH = ["kurus", "sedang", "bulat"], CIRI = ["kepala", "rambut", "baju", "aksesoris"];
+const pemeran = r.pemeran ?? [], utama = pemeran.filter((p) => p.pendampingUtama);
+if (pemeran.length < 2 || !utama.length) gagal.push('rencana.pemeran harus berisi semua tokoh, dan pendamping utamanya diberi "pendampingUtama": true');
+if (pemeran.find((p) => p.utama)?.nama !== "Arfiy") gagal.push("tokoh utama harus Arfiy (26.7)");
+for (const p of pemeran) if (!["pria", "wanita"].includes(p.kelamin) || !p.lembarBaju || new Set(p.pembeda ?? []).size < 3) gagal.push(`pemeran ${p.nama}: kelamin, lembarBaju, dan minimal tiga pembeda harus diisi (26.4)`);
+for (const p of pemeran) {
+  const kurang = [...CIRI, "nama", "sifat"].filter((k) => !p[k]?.trim());
+  if (kurang.length) gagal.push(`pemeran ${p.nama ?? "?"} belum punya: ${kurang.join(", ")}`);
+  if (!UMUR.includes(p.umur) || !TUBUH.includes(p.tubuh)) gagal.push(`pemeran ${p.nama ?? "?"}: umur (${UMUR.join(", ")}) dan tubuh (${TUBUH.join(", ")}) harus diisi`);
+}
+for (const p of utama) {
+  if (p.tubuh === "bulat" && /kumis/i.test(p.rambut ?? "")) gagal.push(`${p.nama}: bapak bulat berkumis sedang diistirahatkan`);
+  for (const v of lalu) {
+    const u = v.pola.utama;
+    if (!u) continue;
+    if (u.umur === p.umur && u.tubuh === p.tubuh) gagal.push(`${p.nama} sesosok (${p.umur}, ${p.tubuh}) dengan tokoh utama "${v.judul}"`);
+    for (const k of CIRI.slice(1)) if (rapi(u[k]) === rapi(p[k] ?? "")) gagal.push(`${p.nama}: ${k} sama dengan tokoh utama "${v.judul}"`);
+  }
+}
+if (pemeran.filter((p) => p.tubuh === "bulat").length > 1) gagal.push("paling banyak satu tokoh bertubuh bulat dalam satu video");
+for (const k of CIRI.slice(1)) if (new Set(pemeran.map((p) => rapi(p[k] ?? ""))).size < pemeran.length) gagal.push(`ada dua tokoh dengan ${k} yang sama`);
+
+// Isi adegan (25.4): paling lama 10 detik tanpa hal baru. Lama ucapan ditaksir 2,4 kata per detik ditambah jeda 0,4 detik
+const waktu = baris.reduce((a, b) => [...a, a.at(-1) + (b.jedaSebelum ?? 0) + kata(b.teks) / 2.4 + 0.4], [0]), baru = r.adegan ?? [];
+for (const a of baru) if (!ada(a.baris)) gagal.push(`rencana.adegan "${a.baris}" bukan id baris`); else if ((a.baru ?? "").trim().length < 15) gagal.push(`rencana.adegan ${a.baris}: tulis hal baru yang terjadi`);
+if (new Set(baru.map((a) => rapi(a.baru ?? ""))).size < baru.length) gagal.push("rencana.adegan menyebut hal baru yang sama dua kali");
+const titik = [0, ...baru.filter((a) => ada(a.baris)).map((a) => waktu[urut.get(a.baris)]).sort((a, b) => a - b), waktu.at(-1)];
+for (let i = 1; i < titik.length; i++) if (titik[i] - titik[i - 1] > 10) gagal.push(`sekitar detik ${Math.round(titik[i - 1])}-${Math.round(titik[i])} tidak ada hal baru (paling lama 10 detik)`);
+
+// Durasi (26.2): 600-900 detik, 5-7 babak. Taksiran; panjang pasti diukur dari suara jadi
+const jumlah = baris.reduce((a, b) => a + kata(b.teks), 0), lama10 = Math.round(waktu.at(-1));
+if (jumlah < 1300 || jumlah > 2300) saran.push(`naskah ${jumlah} kata, patokannya 1.300-2.300`);
+if (lama10 < 600 || lama10 > 900) gagal.push(`taksiran durasi ${lama10} detik, harus 600-900`);
+if (babak.length < 5 || babak.length > 7) gagal.push(`${babak.length} babak, harus 5-7`);
+babak.forEach((_, i) => { if (!(r.lucu ?? []).some((l) => l.baris.startsWith(`b${i + 1}-`))) saran.push(`babak ${i + 1} tidak punya lelucon`); });
+
+// Komedi (25.5)
+const lucu = (r.lucu ?? []).filter((l) => ada(l.baris) && l.tebakan?.trim() && l.kejadian?.trim());
+if (new Set(lucu.map((l) => l.baris)).size < 12) gagal.push("rencana.lucu harus berisi minimal 12 lelucon di baris berbeda { baris, tebakan, kejadian }");
+if (!lucu.some((l) => l.baris === ujung.id)) gagal.push("rencana.lucu harus memuat lelucon di baris terakhir");
+for (const l of lucu) if (rapi(l.tebakan) === rapi(l.kejadian)) gagal.push(`lelucon ${l.baris}: kejadiannya sama dengan tebakan penonton`);
+
+// Judul dan tag
+const tag = (r.tag ?? []).map((t) => t.replace(/^#/, "").toLowerCase()), teks = `${r.judul ?? ""} ${tag.map((t) => `#${t}`).join(" ")}`, POLA = /^(kenapa )?\S+( \S+){0,2} ini\b/i;
+if (teks.length > 100) gagal.push(`judul dan tag ${teks.length} huruf, maksimal 100`);
+if (tag.length < 3 || tag.length > 5) gagal.push(`${tag.length} tag, harus 3-5`);
+if (r.judul && (kata(r.judul) < 4 || kata(r.judul) > 7)) (r.judulPengguna && rapi(r.judulPengguna) === rapi(r.judul) ? saran : gagal).push(`judul ${kata(r.judul)} kata, harus 4-7`);
+const lama = new Set(lalu.flatMap((v) => v.pola.tag)), ulang = tag.filter((t) => lama.has(t));
+if (ulang.length > 1) gagal.push(`${ulang.length} tag sama dengan 3 video terakhir: ${ulang.join(", ")} (paling banyak 1)`);
+const kembar = semua.filter(diri);
+if (kembar.some((v) => /dikirim/i.test(v.catatan ?? ""))) gagal.push("judul sudah pernah dipakai");
+const sebelum = semua.filter((v) => !diri(v)).at(-1);
+if (r.judul && POLA.test(r.judul) && sebelum && POLA.test(sebelum.judul)) gagal.push('pola judul "... Ini ..." sama dengan video sebelumnya');
+
+saran.forEach((s) => console.warn(`SARAN: ${s}.`));
+if (gagal.length) { gagal.forEach((g) => console.error(`GAGAL: ${g}.`)); process.exit(1); }
+const porsi = ["E", "C", "K"].map((k) => `${k} ${baris.filter((b) => b.isi === k).length}`).join(", ");
+console.log(`${jumlah} kata, ${baris.length} ucapan, taksiran ${Math.floor(lama10 / 60)}:${String(lama10 % 60).padStart(2, "0")}; ${porsi}; ${lucu.length} lelucon`);
+console.log(`LOLOS: hook ${r.hook}, akhir ${r.akhir}, ${teks.length} huruf: ${teks}`);

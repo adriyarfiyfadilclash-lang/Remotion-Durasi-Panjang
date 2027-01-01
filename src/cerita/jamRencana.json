@@ -1,0 +1,210 @@
+{
+ "judul": "Kenapa Semua Jam di Kampung Ini Telat 10 Menit?",
+ "judulPengguna": "Kenapa semua jam di kampung ini telat 10 menit?",
+ "tag": [
+  "jamkaret",
+  "ceritakampung",
+  "ayahdananak"
+ ],
+ "hook": "ucapan-lawan-gambar",
+ "gambarPertama": "Arfiy santai minum teh dan bilang busnya masih lama, sementara bus itu berangkat di belakang kepalanya",
+ "keinginan": "Arfiy ingin sekali saja mendapat ucapan terima kasih karena membetulkan sesuatu",
+ "ketakutan": "Dianggap perusak: di rumah, kalau ada barang rusak, yang dicari pasti dia",
+ "hubungan": "Mbah Giman dan Seno: bertengkar tiga tahun, setiap pagi berjarak tiga meter, akhirnya bertemu",
+ "akhir": "diam-canggung",
+ "sampul": "Bus lewat di belakang Arfiy yang santai minum teh, jam dinding besar menunjuk 06.50",
+ "hookPilihan": [
+  "Tenang. Busnya masih sepuluh menit lagi. (bus berangkat di belakangnya)",
+  "Semua jam di sini bohong! (Arfiy memeluk jam dinding, dikejar warga)",
+  "Besok semua jam tepat, atau saya jalan kaki! (sepatunya sudah jebol)",
+  "Sebelah sini jam delapan, sebelah sana belum. (garis kapur di punggung kambing)",
+  "Wah, sudah jam sepuluh kurang sepuluh. (Pak RT membaca tangan Arfiy)"
+ ],
+ "akhirPilihan": [
+  "Bisa, Bu. Habis distempel. (diminta membetulkan jam yang menyelamatkannya)",
+  "Busnya mundur lagi, warga melambai dua kali",
+  "Arfiy menang lomba, pialanya penanak nasi yang bernyanyi",
+  "Pak Jaya membentuk panitia untuk membubarkan panitia",
+  "Nunu menagih sepuluh permen sampai ke kota"
+ ],
+ "judulPilihan": [
+  "Kenapa Semua Jam di Kampung Ini Telat 10 Menit?",
+  "Kenapa Satu Kampung Telat 10 Menit?",
+  "23 Jam Dinding, Semuanya Salah",
+  "Bus Ini Selalu Kecepatan 10 Menit",
+  "Jangan Betulkan Jam di Kampung Ini",
+  "Lonceng yang Membuat Satu Kampung Telat",
+  "Satu Kampung, Dua Jam Tujuh Pagi",
+  "Hp Saya Rusak, Kata Satu Kampung",
+  "Garis Kapur yang Membelah Waktu",
+  "Jam Tujuh di Sini Bukan Jam Tujuh"
+ ],
+ "fakta": [
+  {
+   "klaim": "Jam kuarsa biasa meleset sekitar 15 detik sebulan atau setengah detik sehari, jadi 10 menit butuh lebih dari tiga tahun",
+   "sumber": "https://tf.nist.gov/general/pdf/2276.pdf"
+  },
+  {
+   "klaim": "Kereta komuter dari Grand Central, New York, pernah dijadwalkan berangkat satu menit sesudah waktu yang diumumkan supaya penumpang yang terlambat sempat naik (laporan 2009)",
+   "sumber": "https://www.nytimes.com/2009/10/17/nyregion/17minute.html"
+  }
+ ],
+ "pemeran": [
+  {
+   "nama": "Arfiy",
+   "utama": true,
+   "tetap": true,
+   "kelamin": "pria",
+   "umur": "remaja",
+   "tubuh": "kurus",
+   "kepala": "bulat",
+   "rambut": "cokelat acak",
+   "baju": "kemeja merah bata terbuka, kaus krem; malam memakai kaus rumah; Rabu memakai rompi Petugas Waktu",
+   "aksesoris": "tas selempang hijau dan obeng",
+   "sifat": "menyanggupi dulu, berpikir belakangan",
+   "lembarBaju": "Baju sehari-hari tokoh tetap karena ia menginap di rumah Bibi dan akan ke kota; rompi dari Pak RT terlalu besar",
+   "pembeda": [
+    "ramping",
+    "rambut acak",
+    "langkah cepat"
+   ]
+  },
+  {
+   "nama": "Mbah Giman",
+   "pendampingUtama": true,
+   "kelamin": "pria",
+   "umur": "tua",
+   "tubuh": "kurus",
+   "kepala": "lonjong",
+   "rambut": "uban tipis disisir basah, telinga besar",
+   "baju": "kemeja safari abu-abu tua disetrika licin, celana kain hitam",
+   "aksesoris": "jam saku berisi foto dan pemukul lonceng",
+   "sifat": "terlalu jujur, tetapi hanya kalau ditanya",
+   "lembarBaju": "Penjaga sekolah; bajunya lama tetapi selalu rapi karena tiap pagi ia siap menyambut anaknya",
+   "pembeda": [
+    "punggung bungkuk",
+    "uban dan keriput",
+    "langkah pelan"
+   ]
+  },
+  {
+   "nama": "Bibi Wening",
+   "kelamin": "wanita",
+   "umur": "dewasa",
+   "tubuh": "sedang",
+   "kepala": "bulat",
+   "rambut": "keriting diikat tinggi, pulpen terselip",
+   "baju": "blus kotak ungu dan celemek kuning bersaku, rok panjang",
+   "aksesoris": "capit gorengan",
+   "sifat": "selalu menyalahkan hal lain dengan tenang",
+   "lembarBaju": "Pemilik warung; celemek untuk menggoreng, saku untuk uang kembalian",
+   "pembeda": [
+    "pinggang ramping",
+    "bulu mata",
+    "rambut diikat tinggi"
+   ]
+  },
+  {
+   "nama": "Pak Jaya",
+   "kelamin": "pria",
+   "umur": "dewasa",
+   "tubuh": "bulat",
+   "kepala": "lebar",
+   "rambut": "klimis belah tengah, tanpa kumis",
+   "baju": "polo hijau dan rompi RT penuh pin, celana krem",
+   "aksesoris": "peluit",
+   "sifat": "semua masalah harus ada aturan dan panitianya",
+   "lembarBaju": "Ketua RT yang ingin terlihat resmi; rompinya ditambah sendiri dengan pin",
+   "pembeda": [
+    "badan lebar",
+    "alis tebal",
+    "gerak tegap berlebihan"
+   ]
+  },
+  {
+   "nama": "Bang Rojali",
+   "kelamin": "pria",
+   "umur": "muda",
+   "tubuh": "kurus",
+   "kepala": "lonjong tinggi",
+   "rambut": "jambul tinggi mengilap",
+   "baju": "kaus garis merah hitam, celemek cukur putih, celana jin",
+   "aksesoris": "gunting dan sisir di saku",
+   "sifat": "percaya penuh pada hidungnya",
+   "lembarBaju": "Tukang cukur; celemek putih berkancing samping dengan saku alat, rambutnya sendiri jadi iklan",
+   "pembeda": [
+    "jambul tinggi",
+    "badan jangkung",
+    "gerak tangan luwes"
+   ]
+  },
+  {
+   "nama": "Bu Endah",
+   "kelamin": "wanita",
+   "umur": "dewasa",
+   "tubuh": "kurus",
+   "kepala": "runcing",
+   "rambut": "bob pendek lurus, kacamata bulat",
+   "baju": "blazer biru tua, rok selutut, syal kecil",
+   "aksesoris": "tumpukan buku",
+   "sifat": "yakin seratus persen walau salah",
+   "lembarBaju": "Kepala sekolah yang selalu terburu-buru; blazer resmi dan sepatu datar untuk jalan cepat",
+   "pembeda": [
+    "tinggi ramping",
+    "rambut bob",
+    "langkah rapat cepat"
+   ]
+  },
+  {
+   "nama": "Nunu",
+   "kelamin": "wanita",
+   "umur": "anak",
+   "tubuh": "sedang",
+   "kepala": "bulat lebar",
+   "rambut": "dua kepang pendek berpita",
+   "baju": "seragam merah putih, kaus kaki beda warna",
+   "aksesoris": "permen tangkai",
+   "sifat": "paling waras dan selalu menagih bayaran",
+   "lembarBaju": "Murid kelas tiga; seragam rapi, kaus kaki dipilih sendiri",
+   "pembeda": [
+    "tinggi anak",
+    "mata besar",
+    "kepang dan pipi merah"
+   ]
+  },
+  {
+   "nama": "Seno",
+   "kelamin": "pria",
+   "umur": "muda",
+   "tubuh": "sedang",
+   "kepala": "lonjong besar",
+   "rambut": "pendek rapi di bawah topi, telinga besar seperti bapaknya",
+   "baju": "kemeja sopir biru muda bergaris, lengan digulung",
+   "aksesoris": "topi, masker, dan kaleng biskuit berisi uang",
+   "sifat": "lebih takut malu daripada takut jalan gelap",
+   "lembarBaju": "Seragam sopir bus; topi dan masker sengaja dipakai supaya tidak dikenali",
+   "pembeda": [
+    "bahu lebar",
+    "telinga besar",
+    "gerak tertahan"
+   ]
+  },
+  {
+   "nama": "Petugas",
+   "kelamin": "wanita",
+   "umur": "muda",
+   "tubuh": "kurus",
+   "kepala": "lonjong kecil",
+   "rambut": "sanggul rendah",
+   "baju": "kemeja putih dan kartu panitia",
+   "aksesoris": "cap stempel",
+   "sifat": "datar, tidak pernah berkedip",
+   "lembarBaju": "Panitia lomba di kota; kemeja rapi dan tali kartu panitia",
+   "pembeda": [
+    "sanggul",
+    "bulu mata",
+    "gerak hemat"
+   ]
+  }
+ ]
+}
