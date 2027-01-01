@@ -998,3 +998,9 @@ Yang **tetap** dari versi durasi panjang: 16:9, 10-15 menit, 5-7 babak (26.1, 26
 - `src/tokoh3d`, `src/tokoh`, dan `src/film` hanya arsip film "jam" dan tidak dipakai untuk video baru. `cek-naskah.mjs` dan `gerbang.mjs` menolaknya.
 - Gambar periksa: `scripts/stik.sh` (kira-kira 20 detik).
 - `rencana` ditambah: `gaya: "stik2d"`, `tekaTeki`, `salahSangka`, `bendaBukti`, `sebabDiDunia`, `caraKeluar`, `bekal`. Isi `luka` dengan baris sesudah momen tegang.
+
+### 27.6 Bentuk "Apa yang terjadi kalau kamu" (pilihan pengguna, 1 Jan 2027)
+- Pengguna ingin cerita pengandaian seperti video ramai "Apa yang Terjadi Kalau Kamu ...", bukan seri kampung aneh (ide itu ditolak). Judulnya tidak memakai "Bagaimana jika", "Apa yang akan terjadi", "Kalau kamu", atau "Ini yang akan terjadi"; langsung sebut kejadiannya.
+- Narator menyebut tokoh "kamu", dan Arfiy yang memerankannya. Ceritanya berjalan hari demi hari dengan hitungan di layar.
+- Durasi yang diminta sekitar **10 menit**. Wajib ada hook, pengenalan Arfiy World sebelum detik 60, dan CTA (26.8).
+- Resep 27.4 tetap berlaku, tetapi tempatnya boleh berpindah mengikuti hari.

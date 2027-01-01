@@ -1,0 +1,2366 @@
+{
+ "babak": [
+  {
+   "judul": "Babak 1: Jalannya Kosong",
+   "mulai": null,
+   "tempat": "Jalan raya, hari ke-19, lalu gang kos dan Bundaran, hari pertama, pagi cerah"
+  },
+  {
+   "judul": "Babak 2: Semuanya Gratis",
+   "mulai": null,
+   "tempat": "Jalan raya, warung Bu Ratmi, lalu minimarket, hari pertama, siang sampai malam"
+  },
+  {
+   "judul": "Babak 3: Jangan Dihirup",
+   "mulai": null,
+   "tempat": "Warung, minimarket, kebun binatang, dan kamar kos, hari ke-2 sampai ke-5"
+  },
+  {
+   "judul": "Babak 4: Kamu Siapa?",
+   "mulai": null,
+   "tempat": "Jalan raya, halte, dan atap kos, hari ke-9 sampai ke-13"
+  },
+  {
+   "judul": "Babak 5: Hari ke-19",
+   "mulai": null,
+   "tempat": "Gang kos, jalan raya, dan halte, hari ke-14 sampai ke-19, hujan lalu pagi berkabut"
+  },
+  {
+   "judul": "Babak 6: Sehari Saja",
+   "mulai": null,
+   "tempat": "Atap gedung, hari ke-30, lalu gang kos, pagi"
+  }
+ ],
+ "baris": [
+  {
+   "id": "b1-01",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tenang. Mulai hari ini kamu tidak akan kena macet.",
+   "jedaSebelum": 0.0
+  },
+  {
+   "id": "b1-02",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Iya, ya. Sepi banget.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b1-03",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Cuma ada satu masalah kecil.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b1-04",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Masalah apa?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b1-05",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Nanti. Kita mundur dulu. Ke malam sebelum semua orang hilang.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b1-06",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Berisik! Sehari saja, bisa nggak semuanya diam?",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b1-07",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Besoknya, mereka diam.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b1-08",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lho. Diam beneran.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b1-09",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bu Ratmi? Pak Satpam? Halo?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b1-10",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Satu kota hilang. Di Jakarta, sekarang cuma ada kamu.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b1-11",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Sebentar. Itu siapa yang ngomong?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b1-12",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Aku narator.",
+   "jedaSebelum": 0.2
+  },
+  {
+   "id": "b1-13",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Katanya cuma ada aku!",
+   "jedaSebelum": 0.2
+  },
+  {
+   "id": "b1-14",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Aku cuma suara. Tidak dihitung.",
+   "jedaSebelum": 0.2
+  },
+  {
+   "id": "b1-15",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Berarti nggak bayar kos?",
+   "jedaSebelum": 0.2
+  },
+  {
+   "id": "b1-16",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tidak.",
+   "jedaSebelum": 0.2
+  },
+  {
+   "id": "b1-17",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Enak banget hidupmu.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b1-18",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ya sudah. Halo semuanya! Aku Arfiy, dan ini Arfiy World.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b1-19",
+   "babak": 1,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Semuanya siapa?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b1-20",
+   "babak": 1,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ya, siapa tahu ada yang nonton. Daripada ngomong sama ember.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-01",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari pertama rasanya seperti menang undian.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b2-02",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Jalannya punyaku! Lampu merahnya juga punyaku!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-03",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Lalu kenapa kamu berhenti?",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b2-04",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Merah, tahu.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-05",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tidak ada mobil. Tidak ada polisi.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-06",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ada malu.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-07",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Lampunya hijau. Kamu parkir di tempat paling depan.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b2-08",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Nggak ada yang minta dua ribu! Bebas!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-09",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kok malah kangen dimundurin, ya. Terus, terus, op.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b2-10",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Jam dua belas, kamu lapar.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b2-11",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bu, mi satu, telur satu. Aku tulis di buku utang, ya.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-12",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tidak ada yang melihat.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-13",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bu Ratmi itu selalu tahu.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-14",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kerupuknya belum dicatat.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-15",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Nanti!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-16",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kucing ini ikut aku. Namanya Lurah.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b2-17",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kenapa Lurah?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-18",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Dicari nggak pernah ada. Sekalinya ada, tidur.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b2-19",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Jam tiga sore, listrik padam.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b2-20",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Paling sebentar.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-21",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Siapa yang mau menyalakan? Pembangkitnya juga kosong.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-22",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Aku telepon PLN!",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-23",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Menara sinyal hidup dari baterai. Paling lama sekitar lima jam.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-24",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Halo? Yah. Malah nada tunggu.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-25",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Sebelum sinyalnya habis, satu pesan suara sempat masuk.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b2-26",
+   "babak": 2,
+   "siapa": "ibu",
+   "isi": "K",
+   "teks": "Nak, jangan lupa makan. Jangan mi terus.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-27",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Iya, Bu. Besok nasi.",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b2-28",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Dikirim kemarin.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-29",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Malam ini kamu boleh tidur di mana saja.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b2-30",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kamar paling atas! Yang paling mahal!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b2-31",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Liftnya pakai listrik.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b2-32",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Sampai. Kartu kamarnya mana?",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b2-33",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah. Kita tidur di tangga.",
+   "jedaSebelum": 1.2
+  },
+  {
+   "id": "b2-34",
+   "babak": 2,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Dari jendela tangga, untuk pertama kali kamu melihat Jakarta penuh bintang.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b2-35",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bagus, ya.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b2-36",
+   "babak": 2,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Tapi kok nggak enak dilihat sendirian.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b3-01",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari kedua. Keranmu batuk, lalu diam.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b3-02",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Airnya kok ikut mati?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-03",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Aku belum sikat gigi!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-04",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Air naik karena pompa. Pompa hidup karena listrik.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-05",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Oke. Galon. Aku butuh galon!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-06",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Satu galon sembilan belas liter. Untuk minum dan masak, kira-kira lima hari.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-07",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kalau buat mandi?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-08",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Habis sebelum kamu menyanyi.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-09",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Jadi kamu mandi di kolam Bundaran.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b3-10",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kolam renang pribadi! Terima kasih, Jakarta!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-11",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Airnya jangan diminum.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-12",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Baru bilang sekarang.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b3-13",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Jangan lupa kulkas. Yang dingin aman sekitar empat jam.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-14",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ini sudah delapan belas jam!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-15",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Yang beku dan penuh, sekitar dua hari.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-16",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Dagingnya sebanyak ini buat siapa?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-17",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Kamu baru ingat. Di Ragunan ada dua ribu satwa lebih.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b3-18",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Yang makan rumput, silakan keluar!",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-19",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Yang makan kamu?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-20",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Dikunci!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-21",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Jangan lihat aku begitu. Itu dagingnya di sana.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-22",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Dia hafal wajahmu sekarang.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-23",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Itu bagus atau jelek?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-24",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tergantung pagarnya.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-25",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari kelima kamu menemukan genset.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b3-26",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kipas nyala! HP nyala! Hidup lagi kita, Lurah!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-27",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Arfiy. Kucingmu di mana?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-28",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah? Kok kepalaku pusing?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-29",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Keluar! Sekarang!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b3-30",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Hah. Hah. Tadi nggak ada baunya!",
+   "jedaSebelum": 1.2
+  },
+  {
+   "id": "b3-31",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Karbon monoksida memang tidak berbau. Genset harus di luar, jauh dari jendela.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-32",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah, maaf, ya.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b3-33",
+   "babak": 3,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Galak juga kamu kalau panik.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b3-34",
+   "babak": 3,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Aku tidak panik. Kerupuknya belum dicatat.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-01",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari kesembilan. Kamu mulai rapat.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-02",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Yang setuju hari ini makan mi, angkat tangan.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-03",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Sah.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-04",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Ada yang bergerak di saluran air.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b4-05",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Itu peserta rapat juga?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-06",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Ular sanca. Setahun ada sekitar dua ratus lima puluh laporan di Jakarta.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-07",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Selama ini tinggal di bawah kita?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-08",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kamu saja yang terlalu berisik untuk mendengar.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-09",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Rapat bubar!",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b4-10",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Eh. Eh! Itu ada orang!",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-11",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Arfiy, tunggu.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-12",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Mas! Mbak! Jangan pergi! Aku di sini!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-13",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Oh.",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b4-14",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kamu tetap menyalaminya.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-15",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Arfiy. Senang ketemu. Tinggi, ya, Mas.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b4-16",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Malam kesepuluh kamu tidak bisa tidur. Terlalu sepi.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-17",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Nggak ada yang ngebor.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b4-18",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Lalu kamu membuatnya sendiri.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-19",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Drrrrt! Tin tin! Goyang, Mbak!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b4-20",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Nah. Begini baru kampungku.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-21",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari kesebelas. Rumput mulai keluar dari retakan jalan.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b4-22",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Narator. Aku mau tanya. Jangan bercanda.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b4-23",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tanya apa?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-24",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kamu beneran ada, kan?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b4-25",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Menurutmu?",
+   "jedaSebelum": 2.5
+  },
+  {
+   "id": "b4-26",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Aku pernah baca. Orang yang dikurung sendirian bisa mendengar suara.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b4-27",
+   "babak": 4,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Ada percobaannya. Dua hari di ruang gelap, mereka melihat yang tidak ada.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-28",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ini sudah sebelas hari.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b4-29",
+   "babak": 4,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kalau kamu bohong pun, jangan berhenti ngomong, ya.",
+   "jedaSebelum": 1.2
+  },
+  {
+   "id": "b5-01",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari keempat belas. Hujannya tidak berhenti-henti.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b5-02",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Biasanya juga surut sendiri!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-03",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Bukan sendiri. Dipompa. Sebagian Jakarta Utara lebih rendah dari laut.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-04",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Terus kalau pompanya mati?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-05",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Airnya tidak punya jalan pulang.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-06",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah, kita pindah! Ke selatan, yang lebih tinggi!",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-07",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Yang kamu selamatkan duluan buku utang?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-08",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kalau basah, Bu Ratmi bisa marah!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-09",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Berhenti. Ada kabel di dalam air.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-10",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kan listriknya mati.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-11",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Gensetmu?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-12",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Oh iya.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b5-13",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "E",
+   "teks": "Rebus dulu air hujannya. Mendidih satu menit penuh.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-14",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lima puluh delapan. Lima puluh sembilan. Lurah, jangan disenggol!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-15",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kalian tidur di jembatan layang. Lantainya kering, pemandangannya mahal.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b5-16",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Narator, kamu tidur nggak?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-17",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kalau kamu tidur, aku tidak punya kerjaan.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b5-18",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kasihan. Nih, selimutnya separuh.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b5-19",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Malam itu, satu pohon tumbang.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b5-20",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Di mana?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-21",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Di Ragunan.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b5-22",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari ketujuh belas, ada jejak kaki di lumpur.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b5-23",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kucing siapa ini?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-24",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Taruh kaki Lurah di sebelahnya.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-25",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kucing orang kaya.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b5-26",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari kesembilan belas.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b5-27",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Masalah kecil apa, sih? Narator?",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-28",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Narator?",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b5-29",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kok diam?",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b5-30",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Jangan lari. Jangan lari. Kakiku, tolong, jangan lari.",
+   "jedaSebelum": 2.5
+  },
+  {
+   "id": "b5-31",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Jangan membelakangi. Mundur. Pelan.",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b5-32",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah, sekarang!",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b5-33",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Dia sudah pergi.",
+   "jedaSebelum": 3.0
+  },
+  {
+   "id": "b5-34",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kamu ke mana tadi?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-35",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Aku tidak mau berisik.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-36",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Kamu takut!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b5-37",
+   "babak": 5,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Aku cuma suara.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b5-38",
+   "babak": 5,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Suaramu gemetar.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b6-01",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Sejak itu, kalian tinggal di atas.",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b6-02",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Cabenya tumbuh! Besok kita makan mi pedas!",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b6-03",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Janji ke Ibu apa?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-04",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Mi pedas. Pakai nasi.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-05",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Hari ketiga puluh. Airmu tinggal satu galon.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-06",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Lurah dulu. Terus aku.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-07",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Kamu mengirim tanda ke seluruh kota.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-08",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ada yang balas! Lihat! Kedip dua kali!",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-09",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Coba kedip tiga kali.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-10",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Yah. Itu kaca.",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b6-11",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Ya sudah. Aku bikin daftar saja. Yang harus disimpan di rumah.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-12",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "E",
+   "teks": "Air minum. Makanan kering. Senter. Radio baterai. Genset di luar.",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b6-13",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Bagus. Buat siapa?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-14",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "C",
+   "teks": "Buat yang nonton. Kalau kamu masih ada di luar sana, subscribe. Biar aku tahu aku nggak sendirian.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-15",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Terus tulis di komentar, barang pertama apa yang kamu ambil.",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b6-16",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Masih mau semuanya diam?",
+   "jedaSebelum": 0.4
+  },
+  {
+   "id": "b6-17",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Nggak. Klakson boleh. Bor boleh. Dangdut jam dua pagi juga boleh.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-18",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Volumenya saja dikecilkan.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b6-19",
+   "babak": 6,
+   "siapa": "narator",
+   "isi": "K",
+   "teks": "Tutup matamu.",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-20",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Hah! Lurah? Narator?",
+   "jedaSebelum": 1.5
+  },
+  {
+   "id": "b6-21",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Sepi lagi. Sepi lagi! Galon! Ember!",
+   "jedaSebelum": 1.0
+  },
+  {
+   "id": "b6-22",
+   "babak": 6,
+   "siapa": "satpam",
+   "isi": "K",
+   "teks": "Mas. Mau ke mana bawa ember?",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b6-23",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Pak! Orang Jakarta hilang semua!",
+   "jedaSebelum": 0.3
+  },
+  {
+   "id": "b6-24",
+   "babak": 6,
+   "siapa": "satpam",
+   "isi": "K",
+   "teks": "Mudik, Mas. Kan Lebaran.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b6-25",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Bapak nyata, kan? Saya peluk, ya.",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-26",
+   "babak": 6,
+   "siapa": "satpam",
+   "isi": "K",
+   "teks": "Nyata, Mas. THR-nya juga harus nyata.",
+   "jedaSebelum": 0.6
+  },
+  {
+   "id": "b6-27",
+   "babak": 6,
+   "siapa": "ratmi",
+   "isi": "K",
+   "teks": "Mas Arfiy! Ini di buku utang tulisan siapa?",
+   "jedaSebelum": 0.8
+  },
+  {
+   "id": "b6-28",
+   "babak": 6,
+   "siapa": "ratmi",
+   "isi": "K",
+   "teks": "Mi tujuh puluh empat bungkus?",
+   "jedaSebelum": 0.5
+  },
+  {
+   "id": "b6-29",
+   "babak": 6,
+   "siapa": "arfiy",
+   "isi": "K",
+   "teks": "Itu cuma mimpi, Bu.",
+   "jedaSebelum": 2.5
+  },
+  {
+   "id": "b6-30",
+   "babak": 6,
+   "siapa": "ratmi",
+   "isi": "K",
+   "teks": "Kerupuknya belum dicatat.",
+   "jedaSebelum": 1.5
+  }
+ ],
+ "rencana": {
+  "judul": "Besok Pagi, Jakarta Cuma Ada Kamu",
+  "judulPengguna": "Besok Pagi, Jakarta Cuma Ada Kamu",
+  "tag": [
+   "jakartakosong",
+   "bertahanhidup",
+   "anakkos"
+  ],
+  "gaya": "stik2d",
+  "hook": "rahasia-penonton",
+  "gambarPertama": "Arfiy menggosok gigi sambil berjalan di tengah jalan raya Jakarta yang kosong, sementara harimau menyeberang di zebra cross di belakangnya",
+  "keinginan": "Arfiy ingin Jakarta diam sehari saja supaya bisa tidur",
+  "ketakutan": "Tidak ada seorang pun yang menjawab ketika ia bicara",
+  "hubungan": "Arfiy dan narator: awalnya saling mengganggu, lalu saling membutuhkan, sampai Arfiy takut suara itu berhenti",
+  "tekaTeki": "Kota paling macet tiba-tiba kosong, tetapi masih ada satu suara yang mengajak Arfiy bicara",
+  "salahSangka": "Arfiy mengira kota tanpa orang berarti bebas dan gratis selamanya",
+  "bendaBukti": "Buku utang bersampul merah milik Bu Ratmi: catatannya masih ada sesudah Arfiy bangun",
+  "sebabDiDunia": "Panah air di pipa, baterai di kaki menara sinyal, gas genset merayap di lantai, dan laut yang lebih tinggi daripada jalan digambar di tempatnya",
+  "caraKeluar": "Arfiy membawa genset keluar, pindah ke tempat tinggi, merebus air, dan mundur pelan menghadap harimau",
+  "bekal": "Daftar persiapan di rumah dan empat aturan: kulkas 4 jam, didihkan 1 menit, genset di luar, jangan lari dari harimau",
+  "akhir": "kalimat-lama-arti-baru",
+  "sampul": "Arfiy menggosok gigi di jalan raya kosong dengan harimau tepat di belakangnya",
+  "cta": "b6-14",
+  "luka": "b5-33",
+  "tanam": [
+   "b2-14",
+   "b3-34",
+   "b2-11"
+  ],
+  "hookPilihan": [
+   "Tenang. Mulai hari ini kamu tidak akan kena macet. (harimau menyeberang di belakangnya)",
+   "Katanya cuma ada aku! (Arfiy memarahi suara dari langit)",
+   "Keluar! Sekarang! (kamar penuh gas yang tidak berbau)",
+   "Yang setuju, angkat tangan. (rapat bersama manekin di jalan raya)",
+   "Airmu tinggal satu galon. (Arfiy di atap kota yang terendam)"
+  ],
+  "akhirPilihan": [
+   "Kerupuknya belum dicatat. (Bu Ratmi mengucapkan kalimat narator)",
+   "Mudik, Mas. Kan Lebaran. (Arfiy memegang dua belas ember)",
+   "Lurah membawa peta Ragunan pulang",
+   "Narator menagih uang kos",
+   "Harimau mengantre di warung Bu Ratmi"
+  ],
+  "judulPilihan": [
+   "Besok Pagi, Jakarta Cuma Ada Kamu",
+   "30 Hari Sendirian di Jakarta",
+   "Jakarta Kosong, Siapa yang Bicara?",
+   "Hari Pertama Gratis, Hari Kedua Haus",
+   "Semua Orang Jakarta Hilang, Kecuali Kamu",
+   "Harimau di Lampu Merah",
+   "Jakarta Tanpa Macet, Tanpa Siapa-siapa",
+   "Satu Kota, Satu Galon, Satu Kucing",
+   "Kamu Minta Sepi, Jakarta Menurut",
+   "Narator Ini Tidak Bayar Kos"
+  ],
+  "adegan": [
+   {
+    "baris": "b1-01",
+    "baru": "Arfiy menggosok gigi sambil berjalan di tengah jalan raya yang kosong; di belakangnya harimau menyeberang di zebra cross"
+   },
+   {
+    "baris": "b1-03",
+    "baru": "Harimau berhenti dan menoleh ke arah Arfiy"
+   },
+   {
+    "baris": "b1-05",
+    "baru": "Gambar berputar mundur: harimau berjalan mundur, hari di layar turun dari 19 ke 0"
+   },
+   {
+    "baris": "b1-06",
+    "baru": "Malam di gang: klakson, bor, dan dangdut; Arfiy berteriak dari jendela kos"
+   },
+   {
+    "baris": "b1-07",
+    "baru": "Pagi: kipas berputar, lalu tidak ada suara lain sama sekali"
+   },
+   {
+    "baris": "b1-09",
+    "baru": "Arfiy berlari di gang; wajan di warung masih berasap tetapi tidak ada orang"
+   },
+   {
+    "baris": "b1-10",
+    "baru": "Kamera naik: gedung, jalan layang, dan jalan raya kosong sampai kejauhan"
+   },
+   {
+    "baris": "b1-11",
+    "baru": "Arfiy mendongak, mencari asal suara, lalu mengintip ke dalam ember"
+   },
+   {
+    "baris": "b1-13",
+    "baru": "Arfiy menunjuk langit sambil bertolak pinggang, seperti memarahi atap tetangga"
+   },
+   {
+    "baris": "b1-15",
+    "baru": "Arfiy mengintip celah atap, siapa tahu naratornya menumpang di plafon"
+   },
+   {
+    "baris": "b1-18",
+    "baru": "Papan iklan raksasa di Bundaran menyala: ARFIY WORLD; Arfiy membungkuk ke jalan kosong"
+   },
+   {
+    "baris": "b1-20",
+    "baru": "Seekor kucing oranye bertepuk ekor sekali di trotoar"
+   },
+   {
+    "baris": "b2-01",
+    "baru": "Arfiy bersepeda zigzag di enam jalur sambil merentangkan tangan"
+   },
+   {
+    "baris": "b2-03",
+    "baru": "Sepedanya mengerem rapi di belakang garis lampu merah"
+   },
+   {
+    "baris": "b2-05",
+    "baru": "Kamera memutar: jalan kosong di empat arah, hanya plastik yang lewat"
+   },
+   {
+    "baris": "b2-07",
+    "baru": "Arfiy memarkir sepeda di tempat khusus direktur di depan gedung tinggi"
+   },
+   {
+    "baris": "b2-08",
+    "baru": "Arfiy refleks merogoh saku, lalu menari karena tidak ada tukang parkir"
+   },
+   {
+    "baris": "b2-09",
+    "baru": "Arfiy memberi aba-aba parkir kepada sepedanya sendiri"
+   },
+   {
+    "baris": "b2-10",
+    "baru": "Warung Bu Ratmi: mi instan bergantungan, kucing oranye tidur di atas timbangan"
+   },
+   {
+    "baris": "b2-11",
+    "baru": "Arfiy menulis di buku utang bersampul merah"
+   },
+   {
+    "baris": "b2-12",
+    "baru": "Lurah membuka satu mata di atas timbangan"
+   },
+   {
+    "baris": "b2-14",
+    "baru": "Arfiy berhenti mengunyah; kerupuk menempel di pipinya"
+   },
+   {
+    "baris": "b2-16",
+    "baru": "Kucing itu menduduki buku utang seperti meja kantor"
+   },
+   {
+    "baris": "b2-17",
+    "baru": "Kucing itu menguap lebar dan menutup matanya dengan ekor"
+   },
+   {
+    "baris": "b2-19",
+    "baru": "Lampu, papan iklan, dan kipas mati berurutan dari ujung jalan sampai ke warung"
+   },
+   {
+    "baris": "b2-20",
+    "baru": "Bayangan gedung bergeser cepat sampai sore, listrik tetap mati"
+   },
+   {
+    "baris": "b2-21",
+    "baru": "Kursi ruang kendali pembangkit berputar pelan tanpa orang, lampu alarm berkedip"
+   },
+   {
+    "baris": "b2-22",
+    "baru": "Sinyal di HP Arfiy turun satu batang demi satu batang"
+   },
+   {
+    "baris": "b2-23",
+    "baru": "Baterai raksasa di kaki menara terlihat menyusut, gelombang sinyalnya mengecil"
+   },
+   {
+    "baris": "b2-25",
+    "baru": "Layar HP menyala: pesan suara dari Ibu, baterai tinggal sepuluh persen"
+   },
+   {
+    "baris": "b2-26",
+    "baru": "Foto Ibu di layar; Arfiy pelan-pelan menyembunyikan mangkuk mi di belakang punggung"
+   },
+   {
+    "baris": "b2-28",
+    "baru": "Tanda waktu di pesan terlihat jelas, lalu tombol balas berputar tanpa selesai"
+   },
+   {
+    "baris": "b2-29",
+    "baru": "Arfiy berdiri di depan hotel paling mewah dengan bantal di ketiak"
+   },
+   {
+    "baris": "b2-31",
+    "baru": "Arfiy merangkak di tangga, angka lantai dua puluh empat, Lurah digendong di kepala"
+   },
+   {
+    "baris": "b2-32",
+    "baru": "Gagang pintu berkedip merah; kartunya ada di meja lobi lantai satu"
+   },
+   {
+    "baris": "b2-34",
+    "baru": "Kota gelap total dan langit penuh bintang; Arfiy dan Lurah bersandar di kaca tangga hotel"
+   },
+   {
+    "baris": "b2-35",
+    "baru": "Satu bintang jatuh melintas di atas menara; Arfiy menoleh ke samping, tidak ada yang bisa diajak menunjuk"
+   },
+   {
+    "baris": "b3-01",
+    "baru": "Keran mengeluarkan satu tetes, lalu seekor semut keluar"
+   },
+   {
+    "baris": "b3-03",
+    "baru": "Arfiy berdiri dengan odol di sikat dan rambut penuh sampo"
+   },
+   {
+    "baris": "b3-04",
+    "baru": "Panah air biru di pipa naik, berhenti, lalu turun lagi ke bawah tanah"
+   },
+   {
+    "baris": "b3-05",
+    "baru": "Arfiy mendorong tiga galon di troli; Lurah duduk paling atas"
+   },
+   {
+    "baris": "b3-06",
+    "baru": "Garis ukuran muncul di galon, dibagi lima hari"
+   },
+   {
+    "baris": "b3-08",
+    "baru": "Arfiy menatap sampo di rambutnya, lalu mengelapnya dengan koran"
+   },
+   {
+    "baris": "b3-09",
+    "baru": "Arfiy berendam di kolam Bundaran dengan topi mandi dan bebek karet"
+   },
+   {
+    "baris": "b3-11",
+    "baru": "Arfiy menyemburkan air seperti patung air mancur dan membeku"
+   },
+   {
+    "baris": "b3-13",
+    "baru": "Pintu kulkas minimarket dibuka dan asap hijau keluar; Lurah pura-pura pingsan"
+   },
+   {
+    "baris": "b3-15",
+    "baru": "Arfiy menarik peti daging beku yang masih berkabut"
+   },
+   {
+    "baris": "b3-16",
+    "baru": "Daging menumpuk di troli sampai Arfiy tidak terlihat di belakangnya"
+   },
+   {
+    "baris": "b3-17",
+    "baru": "Gerbang kebun binatang; puluhan kepala satwa menoleh bersamaan"
+   },
+   {
+    "baris": "b3-18",
+    "baru": "Rusa dan burung keluar berbaris melewati Arfiy"
+   },
+   {
+    "baris": "b3-20",
+    "baru": "Arfiy melempar daging lewat pagar; harimau menangkapnya sambil menatap Arfiy"
+   },
+   {
+    "baris": "b3-22",
+    "baru": "Bola mata harimau mengikuti Arfiy ke kiri dan ke kanan"
+   },
+   {
+    "baris": "b3-24",
+    "baru": "Gerendel pagar yang berkarat diperlihatkan dari dekat"
+   },
+   {
+    "baris": "b3-25",
+    "baru": "Arfiy menyeret genset masuk ke kamar kos dan menutup jendela"
+   },
+   {
+    "baris": "b3-27",
+    "baru": "Lurah menggaruk pintu dari dalam, lalu jalannya oleng"
+   },
+   {
+    "baris": "b3-28",
+    "baru": "Gas abu-abu digambar merayap dari genset memenuhi lantai kamar"
+   },
+   {
+    "baris": "b3-29",
+    "baru": "Arfiy memeluk Lurah dan mendobrak pintu"
+   },
+   {
+    "baris": "b3-31",
+    "baru": "Genset kini berdiri jauh di tengah lapangan, jaraknya diberi panah enam meter"
+   },
+   {
+    "baris": "b3-32",
+    "baru": "Lurah membuang muka, lalu pelan-pelan menyandarkan kepala ke kaki Arfiy"
+   },
+   {
+    "baris": "b3-34",
+    "baru": "Arfiy menulis utang sambil melirik ke langit"
+   },
+   {
+    "baris": "b4-01",
+    "baru": "Arfiy memimpin rapat dengan enam manekin dan Lurah di meja kafe trotoar"
+   },
+   {
+    "baris": "b4-02",
+    "baru": "Tangan satu manekin copot dan jatuh ke meja"
+   },
+   {
+    "baris": "b4-04",
+    "baru": "Kepala ular sanca muncul dari lubang got di belakang manekin"
+   },
+   {
+    "baris": "b4-06",
+    "baru": "Deretan lubang got di jalan; dari beberapa di antaranya ekor ular melambai"
+   },
+   {
+    "baris": "b4-08",
+    "baru": "Ular itu melingkar di kursi kosong, seperti menunggu giliran bicara"
+   },
+   {
+    "baris": "b4-09",
+    "baru": "Arfiy lari, manekin terguling, Lurah sudah lebih dulu sampai"
+   },
+   {
+    "baris": "b4-10",
+    "baru": "Jauh di ujung jalan berkabut, sosok tinggi berdiri dengan tangan di samping"
+   },
+   {
+    "baris": "b4-12",
+    "baru": "Arfiy berlari sekencang-kencangnya sampai sandalnya terbang"
+   },
+   {
+    "baris": "b4-13",
+    "baru": "Sosok itu ternyata ondel-ondel, rambut kertasnya bergoyang ditiup angin"
+   },
+   {
+    "baris": "b4-14",
+    "baru": "Arfiy menjabat tangan ondel-ondel dengan dua tangan"
+   },
+   {
+    "baris": "b4-15",
+    "baru": "Kepala ondel-ondel miring karena angin, seperti mengangguk"
+   },
+   {
+    "baris": "b4-16",
+    "baru": "Arfiy terbelalak di kasur; suara terdengar hanya detak jam dan napas Lurah"
+   },
+   {
+    "baris": "b4-18",
+    "baru": "Di tengah gang Arfiy menabuh panci, membunyikan klakson sepeda, dan menggergaji kayu sekaligus"
+   },
+   {
+    "baris": "b4-19",
+    "baru": "Enam manekin diberi selendang dan berjoget ditarik satu tali"
+   },
+   {
+    "baris": "b4-20",
+    "baru": "Arfiy langsung tertidur pulas sambil berdiri memeluk panci"
+   },
+   {
+    "baris": "b4-21",
+    "baru": "Rumput dan bunga kecil tumbuh dipercepat di garis putih jalan raya"
+   },
+   {
+    "baris": "b4-22",
+    "baru": "Arfiy duduk di halte dengan dua gelas kopi; satu gelas untuk kursi kosong"
+   },
+   {
+    "baris": "b4-24",
+    "baru": "Uap dua gelas kopi berpisah; kursi di sebelah Arfiy tetap kosong"
+   },
+   {
+    "baris": "b4-26",
+    "baru": "Bayangan di dinding halte berubah menjadi orang-orang yang mengobrol"
+   },
+   {
+    "baris": "b4-27",
+    "baru": "Dinding halte menggelap; kulit kerang dan zebra kecil berbaris di bahu Arfiy"
+   },
+   {
+    "baris": "b4-28",
+    "baru": "Arfiy menghitung coretan hari di tiang halte dengan jarinya"
+   },
+   {
+    "baris": "b4-29",
+    "baru": "Kopi di kursi kosong masih mengepul; hujan pertama jatuh ke dalam gelasnya"
+   },
+   {
+    "baris": "b5-01",
+    "baru": "Air naik di tangga kos satu anak tangga demi satu; sandal hanyut berbaris"
+   },
+   {
+    "baris": "b5-03",
+    "baru": "Potongan kota digambar: laut lebih tinggi daripada jalan, pompa di tengahnya berhenti berputar"
+   },
+   {
+    "baris": "b5-04",
+    "baru": "Ikan kecil berenang melewati lutut Arfiy dan masuk ke pos satpam"
+   },
+   {
+    "baris": "b5-05",
+    "baru": "Panah air berputar-putar di gang dan kembali ke kaki Arfiy"
+   },
+   {
+    "baris": "b5-06",
+    "baru": "Arfiy mendorong perahu dari bak mandi berisi galon, buku utang, dan Lurah"
+   },
+   {
+    "baris": "b5-07",
+    "baru": "Arfiy mengangkat buku merah di atas kepala sambil menembus air setinggi lutut"
+   },
+   {
+    "baris": "b5-09",
+    "baru": "Kabel menjulur ke air di depan; Arfiy membeku dengan satu kaki terangkat"
+   },
+   {
+    "baris": "b5-11",
+    "baru": "Kamera mengikuti kabel itu sampai ke genset Arfiy yang masih menyala di atas panggung kayu"
+   },
+   {
+    "baris": "b5-12",
+    "baru": "Arfiy mematikan genset dengan gagang sapu dari tempat kering"
+   },
+   {
+    "baris": "b5-13",
+    "baru": "Di jembatan layang, Arfiy menghitung gelembung panci sambil gemetar"
+   },
+   {
+    "baris": "b5-14",
+    "baru": "Lurah menjulurkan kaki ke arah panci"
+   },
+   {
+    "baris": "b5-15",
+    "baru": "Tenda dari spanduk diskon; Arfiy dan Lurah berbagi satu selimut"
+   },
+   {
+    "baris": "b5-16",
+    "baru": "Arfiy berbicara ke arah bintang dengan mata setengah tertutup"
+   },
+   {
+    "baris": "b5-17",
+    "baru": "Lilin di dalam gelas bergoyang setiap narator bicara"
+   },
+   {
+    "baris": "b5-18",
+    "baru": "Arfiy menggeser selimut ke tempat kosong di sebelahnya"
+   },
+   {
+    "baris": "b5-19",
+    "baru": "Kilat; pohon besar jatuh menimpa pagar"
+   },
+   {
+    "baris": "b5-20",
+    "baru": "Arfiy terduduk dan memeluk Lurah, mendengarkan gemuruh yang jauh"
+   },
+   {
+    "baris": "b5-21",
+    "baru": "Papan tanda kandang harimau tergeletak di lumpur dan di sebelahnya ada jejak kaki besar"
+   },
+   {
+    "baris": "b5-22",
+    "baru": "Hujan reda; di jalan turun ada deretan jejak sebesar piring"
+   },
+   {
+    "baris": "b5-24",
+    "baru": "Kaki Lurah ditaruh di dalam jejak dan muat empat kali"
+   },
+   {
+    "baris": "b5-26",
+    "baru": "Jalan raya berkabut; Arfiy menggosok gigi sambil berjalan, persis gambar pertama"
+   },
+   {
+    "baris": "b5-27",
+    "baru": "Kali ini gambarnya berlanjut: harimau melangkah turun dari zebra cross"
+   },
+   {
+    "baris": "b5-29",
+    "baru": "Arfiy menoleh; harimau berdiri beberapa langkah di belakangnya, tidak ada musik"
+   },
+   {
+    "baris": "b5-30",
+    "baru": "Arfiy menghadap harimau dan mundur setapak demi setapak, busa odol masih di mulut"
+   },
+   {
+    "baris": "b5-31",
+    "baru": "Punggungnya menyentuh pintu halte; tangannya meraba gagang"
+   },
+   {
+    "baris": "b5-32",
+    "baru": "Pintu halte digeser menutup; harimau mengendus kaca dan meninggalkan embun"
+   },
+   {
+    "baris": "b5-33",
+    "baru": "Harimau berjalan pulang ke kabut, berhenti sebentar di lampu merah yang mati"
+   },
+   {
+    "baris": "b5-34",
+    "baru": "Kaki Arfiy lemas; ia duduk di lantai halte dengan odol mengering di dagu"
+   },
+   {
+    "baris": "b5-38",
+    "baru": "Arfiy tertawa dan menangis sekaligus; Lurah menjilat odol di dagunya"
+   },
+   {
+    "baris": "b6-01",
+    "baru": "Tangga darurat ditutup lemari; di atap tumbuh kebun kecil di dalam helm dan ember"
+   },
+   {
+    "baris": "b6-03",
+    "baru": "Arfiy melirik foto Ibu yang ditempel di dinding atap"
+   },
+   {
+    "baris": "b6-05",
+    "baru": "Atap gedung saat matahari terbenam; kota hijau dan berair, coretan tiga puluh hari di dinding"
+   },
+   {
+    "baris": "b6-06",
+    "baru": "Arfiy menuang air ke tutup botol untuk Lurah, baru menuang untuk dirinya"
+   },
+   {
+    "baris": "b6-07",
+    "baru": "Arfiy memantulkan cahaya matahari dengan cermin ke gedung-gedung jauh"
+   },
+   {
+    "baris": "b6-08",
+    "baru": "Satu titik cahaya di gedung seberang berkedip persis dua kali"
+   },
+   {
+    "baris": "b6-10",
+    "baru": "Titik itu meniru tiga kedipan; pantulan Arfiy sendiri melambai dari jendela seberang"
+   },
+   {
+    "baris": "b6-11",
+    "baru": "Daftar dicat besar-besar di lantai atap"
+   },
+   {
+    "baris": "b6-12",
+    "baru": "Tiap benda ditaruh di samping tulisannya; Lurah menduduki tulisan radio"
+   },
+   {
+    "baris": "b6-13",
+    "baru": "Arfiy berhenti mengecat dan memandang kota kosong di bawahnya"
+   },
+   {
+    "baris": "b6-14",
+    "baru": "Arfiy memutar cermin sampai cahayanya tepat mengenai layar penonton"
+   },
+   {
+    "baris": "b6-15",
+    "baru": "Lurah memilih kaleng sarden dan mendorong senter sampai jatuh"
+   },
+   {
+    "baris": "b6-17",
+    "baru": "Arfiy berteriak ke kota kosong dan gemanya kembali sendirian"
+   },
+   {
+    "baris": "b6-19",
+    "baru": "Matahari hilang, layar gelap sebentar, hitungan hari kembali ke nol"
+   },
+   {
+    "baris": "b6-20",
+    "baru": "Arfiy terbangun di kamar kos yang kering; di luar tetap sunyi"
+   },
+   {
+    "baris": "b6-21",
+    "baru": "Arfiy berlari di gang kosong membawa dua belas ember dan satu genset"
+   },
+   {
+    "baris": "b6-22",
+    "baru": "Pak Satpam menyapu daun dengan santai"
+   },
+   {
+    "baris": "b6-24",
+    "baru": "Spanduk selamat Idulfitri terbentang tepat di atas kepala Arfiy"
+   },
+   {
+    "baris": "b6-25",
+    "baru": "Arfiy memeluk Pak Satpam bersama sapunya"
+   },
+   {
+    "baris": "b6-26",
+    "baru": "Pak Satpam menepuk punggung Arfiy dengan satu tangan yang masih memegang sapu"
+   },
+   {
+    "baris": "b6-27",
+    "baru": "Bu Ratmi keluar dari warung membawa buku bersampul merah; Lurah mengikutinya"
+   },
+   {
+    "baris": "b6-28",
+    "baru": "Halaman buku terbuka: tulisan Arfiy, hari pertama sampai ketiga puluh"
+   },
+   {
+    "baris": "b6-30",
+    "baru": "Arfiy menoleh pelan ke langit, mencari suara yang dulu mengucapkan kalimat itu"
+   }
+  ],
+  "lucu": [
+   {
+    "baris": "b1-13",
+    "tebakan": "Arfiy takut mendengar suara misterius",
+    "kejadian": "Ia protes karena hitungan naratornya salah"
+   },
+   {
+    "baris": "b1-17",
+    "tebakan": "Arfiy meratapi kotanya yang hilang",
+    "kejadian": "Ia iri karena narator tidak bayar kos"
+   },
+   {
+    "baris": "b2-04",
+    "tebakan": "Ia menerobos karena jalannya kosong",
+    "kejadian": "Ia tetap patuh lampu merah sendirian"
+   },
+   {
+    "baris": "b2-06",
+    "tebakan": "Ia takut kamera tilang",
+    "kejadian": "Yang membuatnya berhenti rasa malu"
+   },
+   {
+    "baris": "b4-13",
+    "tebakan": "Akhirnya ada orang lain",
+    "kejadian": "Sosok itu ondel-ondel"
+   },
+   {
+    "baris": "b6-10",
+    "tebakan": "Ada penyintas lain yang membalas",
+    "kejadian": "Itu pantulan dirinya sendiri"
+   },
+   {
+    "baris": "b6-04",
+    "tebakan": "Ia menuruti pesan Ibu",
+    "kejadian": "Ia menambahkan nasi ke mi"
+   },
+   {
+    "baris": "b3-12",
+    "tebakan": "Mandinya lancar",
+    "kejadian": "Ia telanjur meminum air kolam"
+   },
+   {
+    "baris": "b5-25",
+    "tebakan": "Ia sadar itu jejak harimau",
+    "kejadian": "Ia mengira pemiliknya kaya"
+   },
+   {
+    "baris": "b4-20",
+    "tebakan": "Ia menikmati sunyi yang ia minta",
+    "kejadian": "Ia baru bisa tidur sesudah membuat bising sendiri"
+   },
+   {
+    "baris": "b2-15",
+    "tebakan": "Ia mencatat kerupuknya",
+    "kejadian": "Ia menunda sambil kerupuk menempel di pipi"
+   },
+   {
+    "baris": "b2-18",
+    "tebakan": "Nama kucingnya dari warna atau kelakuan lucu",
+    "kejadian": "Namanya diambil dari kebiasaan pejabat kampung"
+   },
+   {
+    "baris": "b2-24",
+    "tebakan": "Telepon tersambung",
+    "kejadian": "Ia tersambung ke nada tunggu lalu sinyalnya habis"
+   },
+   {
+    "baris": "b3-20",
+    "tebakan": "Semua satwa dibebaskan",
+    "kejadian": "Yang pemakan daging ia kunci rapat"
+   },
+   {
+    "baris": "b3-34",
+    "tebakan": "Narator mengaku khawatir",
+    "kejadian": "Narator mengalihkan ke kerupuk"
+   },
+   {
+    "baris": "b4-03",
+    "tebakan": "Rapat kacau karena tangan manekin copot",
+    "kejadian": "Tangan yang jatuh dihitung sebagai suara"
+   },
+   {
+    "baris": "b4-05",
+    "tebakan": "Arfiy lari melihat ular",
+    "kejadian": "Ia bertanya apakah ular itu ikut rapat"
+   },
+   {
+    "baris": "b5-14",
+    "tebakan": "Ia menghitung dengan tenang",
+    "kejadian": "Lurah hampir menjatuhkan panci di detik terakhir"
+   },
+   {
+    "baris": "b5-36",
+    "tebakan": "Narator menyelamatkan Arfiy",
+    "kejadian": "Narator ikut diam karena takut"
+   },
+   {
+    "baris": "b5-38",
+    "tebakan": "Arfiy berterima kasih",
+    "kejadian": "Ia menangkap basah naratornya"
+   },
+   {
+    "baris": "b6-18",
+    "tebakan": "Ia pasrah menerima semua bising",
+    "kejadian": "Ia masih menawar volumenya"
+   },
+   {
+    "baris": "b6-24",
+    "tebakan": "Jakarta kosong lagi seperti mimpi",
+    "kejadian": "Semua orang cuma mudik Lebaran"
+   },
+   {
+    "baris": "b6-30",
+    "tebakan": "Bu Ratmi menagih mi",
+    "kejadian": "Ia mengucapkan kalimat narator yang hanya ada di mimpi"
+   }
+  ],
+  "fakta": [
+   {
+    "klaim": "Bila manusia menghilang, listrik termasuk yang pertama mati, lalu pompa berhenti",
+    "sumber": "https://www.scientificamerican.com/article/an-earth-without-people"
+   },
+   {
+    "klaim": "Baterai cadangan menara sinyal bertahan sekitar 3-5 jam saat listrik padam (Jakarta, Agustus 2019)",
+    "sumber": "https://www.cnnindonesia.com/teknologi/20190805152630-213-418524/bts-sinyal-bisa-bertahan-3-5-jam-setelah-listrik-padam"
+   },
+   {
+    "klaim": "Layanan air pipa Jakarta ikut terganggu saat listrik padam 2019",
+    "sumber": "https://www.kompas.id/artikel/power-blackout-needs-special-attention"
+   },
+   {
+    "klaim": "Kulkas tertutup aman sekitar 4 jam, freezer penuh 48 jam",
+    "sumber": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+   },
+   {
+    "klaim": "Ragunan dihuni lebih dari 2.000 satwa, termasuk 30 harimau",
+    "sumber": "https://koran-jakarta.com/2026-01-01/jangan-khawatir-jadup-untuk-30-warga-ragunan-aman"
+   },
+   {
+    "klaim": "Karbon monoksida tidak berbau; genset harus di luar, lebih dari 20 kaki (sekitar 6 meter) dari jendela dan pintu",
+    "sumber": "https://www.cdc.gov/carbon-monoxide/about"
+   },
+   {
+    "klaim": "250 kasus evakuasi ular sanca di DKI Jakarta pada 2023",
+    "sumber": "https://lingkunganhidup.jakarta.go.id/uploads/images/galery/publikasi_data_20260110061806.pdf"
+   },
+   {
+    "klaim": "Relawan yang dikurung 48 jam di ruang kedap suara berhalusinasi, antara lain melihat kulit kerang dan zebra",
+    "sumber": "https://www.bbc.com/future/article/20140514-how-extreme-isolation-warps-minds"
+   },
+   {
+    "klaim": "Sebagian Jakarta Utara berada di bawah permukaan laut dan Pluit memakai sistem polder berpompa",
+    "sumber": "https://big.go.id/uploads/content/produk/Globe/Vol27.2/4.2720.pdf"
+   },
+   {
+    "klaim": "Air darurat minimal 1 galon AS (sekitar 3,8 liter) per orang per hari untuk minum, masak, dan sikat gigi; galon 19 liter berarti sekitar 5 hari",
+    "sumber": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+   },
+   {
+    "klaim": "Air direbus sampai mendidih penuh selama 1 menit",
+    "sumber": "https://www.cdc.gov/water-emergency/about"
+   },
+   {
+    "klaim": "Bila bertemu harimau: jangan lari, jangan membelakangi, mundur perlahan",
+    "sumber": "https://www.mongabay.co.id/2024/03/15/bila-bertemu-harimau-sumatera-apa-yang-harus-kita-lakukan"
+   }
+  ],
+  "pemeran": [
+   {
+    "nama": "Arfiy",
+    "utama": true,
+    "tetap": true,
+    "kelamin": "pria",
+    "umur": "remaja",
+    "tubuh": "kurus",
+    "kepala": "bulat",
+    "rambut": "cokelat berponi lancip",
+    "baju": "kaus tidur krem bergambar bantal dan celana pendek navy, lalu kemeja merah bata yang makin lusuh",
+    "aksesoris": "tas selempang hijau dan sikat gigi",
+    "sifat": "patuh aturan walau tidak ada yang melihat",
+    "lembarBaju": "Anak kos yang terbangun mendadak; kemejanya makin kotor sebagai penanda hari",
+    "pembeda": [
+     "ramping",
+     "poni lancip",
+     "kepala bulat"
+    ]
+   },
+   {
+    "nama": "Bu Ratmi",
+    "pendampingUtama": true,
+    "kelamin": "wanita",
+    "umur": "dewasa",
+    "tubuh": "sedang",
+    "kepala": "lebar",
+    "rambut": "sanggul rendah bertusuk pensil",
+    "baju": "daster batik hijau dengan celemek bersaku",
+    "aksesoris": "buku utang bersampul merah",
+    "sifat": "ingat semua utang sampai kerupuk",
+    "lembarBaju": "Pemilik warung; daster untuk pagi di gang, pensil di sanggul untuk mencatat",
+    "pembeda": [
+     "kepala lebar",
+     "sanggul",
+     "bulu mata"
+    ]
+   },
+   {
+    "nama": "Pak Satpam",
+    "kelamin": "pria",
+    "umur": "tua",
+    "tubuh": "sedang",
+    "kepala": "lonjong",
+    "rambut": "uban pendek di bawah topi",
+    "baju": "seragam satpam biru tua dengan sarung tersampir",
+    "aksesoris": "sapu lidi",
+    "sifat": "tidak pernah terburu-buru",
+    "lembarBaju": "Satpam yang tidak mudik; sarungnya habis dipakai salat Id",
+    "pembeda": [
+     "topi satpam",
+     "keriput dan uban",
+     "gerak pelan"
+    ]
+   },
+   {
+    "nama": "Ibu",
+    "kelamin": "wanita",
+    "umur": "dewasa",
+    "tubuh": "kurus",
+    "kepala": "bulat kecil",
+    "rambut": "kerudung krem",
+    "baju": "gamis merah bata polos",
+    "aksesoris": "ponsel lama",
+    "sifat": "tahu apa yang dimakan anaknya dari jauh",
+    "lembarBaju": "Hanya muncul sebagai foto di layar HP",
+    "pembeda": [
+     "kerudung",
+     "mata mirip Arfiy",
+     "bahu kecil"
+    ]
+   }
+  ]
+ }
+}
