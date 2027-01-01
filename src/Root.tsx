@@ -3,6 +3,7 @@ import { TesKoneksi } from "./TesKoneksi";
 import { LembarDekat, LembarSisi, LembarWarna } from "./tokoh/LembarTokoh";
 import { PilihanBaju, UjiLatar } from "./tokoh/LembarUtama";
 import { ArfiyBaju, ArfiyEkspresi, ArfiySisi } from "./tokoh/LembarArfiy";
+import { LembarJam, LembarJamDekat } from "./tokoh/LembarJam";
 import tes from "./data/tes.json";
 
 const FPS = 30;
@@ -70,5 +71,7 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
     />
     <Still id="ArfiyBaju" component={ArfiyBaju} width={1920} height={1080} />
+    <Still id="LembarJam" component={LembarJam} width={1920} height={1080} />
+    {[0, 5].map((d) => <Still key={d} id={`JamDekat${d}`} component={LembarJamDekat} width={1920} height={1080} defaultProps={{ dari: d, sampai: d ? 9 : 5 }} />)}
   </>
 );

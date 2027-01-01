@@ -12,6 +12,7 @@ export type Busana = {
   luar?: { warna: string; corak?: Corak; bawah: number; buka: number; lengan: number; ujung?: string; kerah?: boolean };
   celana?: { warna: string; /** 1 = sampai mata kaki. */ panjang: number; lebar?: number; lipat?: string };
   rok?: { warna: string; corak?: Corak; /** Pangkal rok di badan (0-1). */ atas: number; /** Panjang ke bawah dari pangkal kaki, dalam r. */ panjang: number; mekar: number; /** Pangkal rok di luar baju (gaun, tunik); tanpa ini pangkalnya tersembunyi di balik baju. */ luar?: boolean };
+  /** Kaus kaki kiri dan kanan. */ kaus?: [string, string];
   sabuk?: string; sepatu: { jenis: "sepatu" | "sandal"; warna: string; sol?: string };
   /** Benda di badan: tali, tas, celemek, pin. P(az, t, luar) = titik di permukaan baju. */ hias?: (P: (az: number, t: number, luar?: number) => V3, r: number) => { g: THREE.BufferGeometry; w: string; t?: number; pos?: V3; /** Lembar datar [nu, nv]: diberi garis tinta di sekelilingnya. */ tepi?: [number, number] }[];
 };
@@ -72,7 +73,7 @@ const rakit = (R: Rupa) => {
   if (A.kerah === "tudung") { bagian.push({ g: tali(Array.from({ length: 30 }, (_, i) => { const az = -PI + (i / 30) * 2 * PI, b = (1 - Math.cos(az)) / 2; return P(az, 0.85 + 0.03 * b, 0.1 + 0.2 * b); }), 0.15 * r, true), m: polosKain(wK), t: 0.07 }); for (const s of [-1, 1]) bagian.push({ g: tali([P(s * 0.26, 0.78, 0.13), P(s * 0.3, 0.68, 0.1), P(s * 0.27, 0.57, 0.1)], 0.028 * r), m: polosKain("#fff6e4"), t: 0.022 }); }
   // Luaran terbuka di depan
   if (L) {
-    const g = kulit((u, v) => { const az = L.buka + (2 * PI - 2 * L.buka) * u, t = L.bawah + (0.97 - L.bawah) * v; return P(az, t, 0.11 + 0.05 * (1 - v) ** 3 + 0.05 * Math.max(0, Math.cos(az)) ** 6 * (1 - v)); }, 80, 28, false, (u, _v, p) => [((L.buka + (2 * PI - 2 * L.buka) * u) / (2 * PI) + 0.5) % 1.0001, p[1] / (bh * r)]);
+    const g = kulit((u, v) => { const az = L.buka + (2 * PI - 2 * L.buka) * u, t = L.bawah + (0.97 - L.bawah) * v; return P(az, t, 0.11 + 0.05 * (1 - v) ** 3 + 0.05 * Math.max(0, Math.cos(az)) ** 6 * (1 - v)); }, 80, 28, false, (u, _v, p) => [(L.buka + (2 * PI - 2 * L.buka) * u) / (2 * PI) + 0.5, p[1] / (bh * r)]);
     bagian.push({ g, m: kain(L.warna, L.corak), t: 0.08 });
     for (const s of [0, 1]) { const q = g.getAttribute("position"); tinta.push(tali(Array.from({ length: 15 }, (_, i) => new THREE.Vector3().fromBufferAttribute(q, i * 2 * 81 + s * 80).toArray() as V3), 0.036 * r)); }
     { const q = g.getAttribute("position"); tinta.push(tali(Array.from({ length: 41 }, (_, i) => new THREE.Vector3().fromBufferAttribute(q, i * 2).toArray() as V3), 0.036 * r)); }
@@ -84,7 +85,7 @@ const rakit = (R: Rupa) => {
   return {
     KEP, P, oval, pita, lebar, geser, bagian, tinta, hias: mB, gKepala: kulit((u, v) => KEP(-PI + 2 * PI * u, -PI / 2 + PI * v), 60, 40),
     mKulit: bahanTinta({ warna: "#ffffff", kilau: "kulit" }), mRuas: bahanTinta({ warna: "#17110f", kilau: "garis" }), mCelana: polosKain(celana?.warna ?? "#444"), mLipat: polosKain(celana?.lipat ?? celana?.warna ?? "#444"),
-    mLengan: polosKain(L && L.lengan > 0 ? L.warna : A.warna), mLenganA: polosKain(A.warna), mUjung: polosKain((L && L.lengan > 0 ? L.ujung : A.ujung) ?? (L && L.lengan > 0 ? L.warna : A.warna)), mRok: B.rok && kain(B.rok.warna, B.rok.corak),
+    mKaus: B.kaus?.map(polosKain), mLengan: polosKain(L && L.lengan > 0 ? L.warna : A.warna), mLenganA: polosKain(A.warna), mUjung: polosKain((L && L.lengan > 0 ? L.ujung : A.ujung) ?? (L && L.lengan > 0 ? L.warna : A.warna)), mRok: B.rok && kain(B.rok.warna, B.rok.corak),
     gSepatu: S.jenis === "sepatu" ? kaki(0.2, 0.25, 0.07) : kaki(0.14, 0.14, 0.09), gSol: kaki(0.225, 0.075, 0.035), mSepatu: bahanTinta({ warna: S.jenis === "sepatu" ? S.warna : "#17110f" }), mSol: bahanTinta({ warna: S.sol ?? S.warna }),
     gTaliSandal: S.jenis === "sandal" ? [-1, 1].map((s) => batang([[0, 0.21 * r, 0.2 * r], [s * 0.1 * r, 0.2 * r, 0.06 * r], [s * 0.18 * r, 0.09 * r, -0.04 * r]], 0.035 * r, 8)) : [],
   };
@@ -148,8 +149,9 @@ export const TokohBaju: React.FC<{ rupa: Rupa; pose: Pose; pos?: V3; arah?: numb
     const Lu = B.luar && B.luar.lengan > 0 ? B.luar : undefined, lb = B.atas.lebar ?? 0.17;
     const baju = Lu ? lenganBaju(Lu.lengan, lb + 0.02) : B.atas.lengan > 0 ? lenganBaju(B.atas.lengan, lb) : [], dalam = Lu && B.atas.lengan > Lu.lengan ? lenganBaju(B.atas.lengan, lb - 0.03) : [];
     const c = B.celana, celana = c ? tungkai.map((t) => pipa([dunia([t.s * 0.3 * bw * r, 0.42 * r, 0]), t.h, t.sendi, t.ujung], c.panjang * 0.96, (v) => ((c.lebar ?? 0.19) + (R.siluet === "pria" ? 0.21 : 0.15) * (1 - v) ** 3 * (B.atas.masuk ? 1 : 0.25 + 0.75 * halus(0.02, 0.2, v)) + (c.panjang < 0.7 ? 0.05 * v : 0)) * r)) : [];
+    const kaus = B.kaus ? tungkai.map((t) => pipa([t.ujung, t.sendi, t.h], 0.3, () => 0.125 * r)) : [];
     const bahuBaju = baju.length ? lengan.map((l) => l.bahu) : [], jariBahu = ((Lu ? lb + 0.02 : lb) + 0.05) * r;
-    return { bahuBaju, gBahu: new THREE.SphereGeometry(jariBahu, 20, 16), g: [...lengan.map((l) => batang([l.bahu, l.sendi, l.ujung], R1)), ...tungkai.map((t) => batang([t.h, t.sendi, t.ujung], R1))], jari, bulat: [...lengan.map((l) => l.ujung), ...tungkai.map((t) => t.ujung)], tungkai, baju, dalam, celana, cincin: [...baju, ...dalam, ...celana].map((x) => tali(x.ujung, 0.056 * r, true)), manset: [...((Lu?.ujung ?? B.atas.ujung) ? baju : []), ...(c?.lipat ? celana : [])].map((x) => tali(x.manset, 0.03 * r, true)) };
+    return { bahuBaju, gBahu: new THREE.SphereGeometry(jariBahu, 20, 16), g: [...lengan.map((l) => batang([l.bahu, l.sendi, l.ujung], R1)), ...tungkai.map((t) => batang([t.h, t.sendi, t.ujung], R1))], jari, bulat: [...lengan.map((l) => l.ujung), ...tungkai.map((t) => t.ujung)], tungkai, baju, dalam, celana, kaus, cincin: [...baju, ...dalam, ...celana, ...kaus].map((x) => tali(x.ujung, 0.056 * r, true)), manset: [...((Lu?.ujung ?? B.atas.ujung) ? baju : []), ...(c?.lipat ? celana : [])].map((x) => tali(x.manset, 0.03 * r, true)) };
   }, [R, a, JSON.stringify(P)]);
   const kecil = useMemo(() => new THREE.SphereGeometry(0.115 * r, 16, 14), [r]), tKep: V3 = [0, (bh + R.kepala[1] - 0.17) * r, (0.04 + a.geser(1)) * r], kz = P.kaki ? Math.max(Math.abs(P.kaki[0][2] - G[2]), Math.abs(P.kaki[1][2] - G[2])) / r : 0;
   return (
@@ -171,6 +173,7 @@ export const TokohBaju: React.FC<{ rupa: Rupa; pose: Pose; pos?: V3; arah?: numb
       {[...ruas.g, ...ruas.jari].map((g, i) => <mesh key={i} geometry={g} material={i < ruas.g.length ? a.mRuas : mB.hitam} castShadow receiveShadow />)}
       {ruas.bulat.map((p, i) => <mesh key={i} position={p} geometry={kecil} material={mB.hitam} castShadow />)}
       {ruas.celana.map((x, i) => <Tinta key={i} g={x.g} bahan={a.mCelana} tebal={0.06 * r} />)}
+      {ruas.kaus.map((x, i) => <Tinta key={i} g={x.g} bahan={a.mKaus![i]} tebal={0.045 * r} />)}
       {ruas.dalam.map((x, i) => <Tinta key={i} g={x.g} bahan={a.mLenganA} tebal={0.055 * r} />)}
       {ruas.baju.map((x, i) => <Tinta key={i} g={x.g} bahan={a.mLengan} tebal={0.06 * r} />)}
       {ruas.bahuBaju.map((p, i) => <Tinta key={i} g={ruas.gBahu} bahan={a.mLengan} tebal={0.06 * r} pos={p} />)}
