@@ -19,6 +19,12 @@ if (!r.fakta?.length || r.fakta.some((f) => !f.klaim || !/^https?:\/\//.test(f.s
 const urut = new Map(baris.map((b, i) => [b.id, i])), ada = (id) => urut.has(id);
 const semua = baca("data/riwayat.json").video, diri = (v) => rapi(v.judul) === rapi(r.judul ?? ""), lalu = semua.filter((v) => v.pola && !diri(v)).slice(-3);
 
+// Gaya pantai dan listrik (27). Film "jam" dibuat sebelum aturan ini
+if (c !== "jam") {
+  if (r.gaya !== "stik2d") gagal.push('rencana.gaya harus "stik2d": tokoh 3D tidak dipakai lagi (27.1)');
+  for (const k of ["tekaTeki", "salahSangka", "bendaBukti", "sebabDiDunia", "caraKeluar", "bekal"]) if ((r[k] ?? "").trim().length < 15) gagal.push(`rencana.${k} belum jelas (27.4)`);
+}
+
 // Hook
 const awal = (baris[0].teks.match(/^[^.!?]+[.!?]*/) ?? [baris[0].teks])[0];
 if (!HOOK.includes(r.hook)) gagal.push(`hook "${r.hook}" bukan salah satu jenis: ${HOOK.join(", ")}`);

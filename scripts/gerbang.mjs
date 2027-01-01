@@ -4,7 +4,7 @@
 // Persetujuan terikat pada isi naskah: satu kata diubah, persetujuannya gugur. Jangan mengisi src/persetujuan.json dengan tangan.
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const akar = new URL("../", import.meta.url), CATATAN = new URL("src/persetujuan.json", akar);
@@ -19,6 +19,9 @@ function tolak(c, tahap) {
   if (!izin?.[tahap]) return `cerita "${c}" belum disetujui pemilik repo untuk ${tahap}`;
   if (izin[tahap].kunci !== kunci(n)) return `naskah "${c}" berubah sesudah disetujui; tunjukkan lagi ke pemilik repo`;
   if (tahap === "render") {
+    const map = new URL(`src/stik/${c}/`, akar);
+    if (c !== "jam" && !existsSync(map)) return `adegan "${c}" harus ada di src/stik/${c}/ (aturan 27.5)`;
+    if (c !== "jam") for (const f of readdirSync(map, { recursive: true })) if (/\.tsx?$/.test(f) && /from "[^"]*\/(tokoh3d|tokoh|film)\//.test(readFileSync(new URL(f, map), "utf8"))) return `${f} memakai tokoh 3D; pakai src/stik (aturan 27.1)`;
     const v = json(new URL("src/data/riwayat.json", akar)).video.find((x) => rapi(x.judul) === rapi(n.rencana.judul));
     if (!v?.pola) return `judul "${n.rencana.judul}" beserta "pola" (hook, akhir, tag) belum dicatat di src/data/riwayat.json`;
   }

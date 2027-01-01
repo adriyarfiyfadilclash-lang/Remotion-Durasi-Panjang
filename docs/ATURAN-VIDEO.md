@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Bagian 26 adalah permintaan terbaru pengguna dan menang atas semua bagian lain.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -960,3 +960,41 @@ Permintaan pengguna: "Saya juga ingin ada CTA dan hook serta pengenalan nama cha
 ### 26.9 Naskah dan gerbang di repo ini
 - Sumber naskah: `docs/naskah/<cerita>.md` dan `src/cerita/<cerita>Rencana.json`. Susun dengan `node scripts/susun-naskah.mjs <cerita>`, periksa dengan `node scripts/cek-naskah.mjs <cerita>` (batasnya sudah 600-900 detik, 5-7 babak, 12 lelucon).
 - Persetujuan pengguna dicatat lewat `node scripts/gerbang.mjs setuju <cerita> suara|render "<kata pengguna>"`. Di repo ini gerbang belum dipasang otomatis, jadi jalankan `node scripts/gerbang.mjs buka <cerita> suara` sendiri sebelum membuat suara.
+
+## 27. Gaya pantai dan listrik (keputusan pengguna, 1 Jan 2027)
+**Menang atas semua bagian lain, termasuk 25.7, 26.3, dan 26.5.** Pengguna menolak tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong": cerita, tokoh, latar, dan cahayanya. Patokan: `docs/patokan-pantai-listrik.jpg` (atas pantai, bawah listrik; dirender dari kode aslinya). Tiru caranya, jangan mengulang kejadian atau tokohnya.
+
+Yang **tetap** dari versi durasi panjang: 16:9, 10-15 menit, 5-7 babak (26.1, 26.2), Arfiy sebagai tokoh utama beserta suaranya (26.7), nama channel dan CTA (26.8). Angka 9:16, 60-179 detik, dan subtitle 70% dari skill akun tidak dipakai di sini.
+
+### 27.1 Tokoh 2D
+- Tokoh selalu 2D datar yang berdiri di dunia 3D. Tokoh 3D dilarang dalam bentuk apa pun.
+- Kepala putih besar, mata bulat putih yang melirik, badan kacang kecil, tangan dan kaki garis tipis yang panjang.
+- Pakaian = warna dan motif di dalam badan, ditambah satu atau dua benda pengenal. Tetap tidak asal: kerah, saku, kancing, atau jahitan terlihat (menggantikan lengan dan celana utuh di 26.3).
+- Topi atau rambut membedakan orangnya. Pria, wanita, anak, dan orang tua tetap harus langsung terbaca (26.4).
+
+### 27.2 Latar dan bingkai
+- Latar 3D luas: langit, kejauhan, dan arah matahari yang jelas. Utamakan luar ruangan pagi atau sore. Air, daun, rumput, awan, atau kain bergerak. Garis hitam tebal hanya milik tokoh.
+- Badan utuh beserta tempatnya: tokoh 25-45% tinggi layar. Wajah dekat hanya sebentar. Ganti gambar tiap 3-4 detik.
+
+### 27.3 Arfiy versi 2D
+- Datanya `arfiy` dan `arfiyBola` di `src/stik/pemeranBaru.ts`; wajah dan badannya hanya di `KEPALA_ARFIY`. Gambar: `docs/arfiy-2d/1-arfiy.jpg`. **Status: menunggu persetujuan pengguna.**
+- Ciri yang dibawa dari versi lama: rambut cokelat berponi lancip, sentuhan merah bata, tas selempang hijau bila keluar rumah.
+
+### 27.4 Resep cerita
+1. Gambar pertama berisi teka-teki terbalik (yang aman dilarang, yang menang dihentikan).
+2. Satu kejadian di satu tempat. Untuk 10-15 menit, tempatnya tetap tetapi cuaca, jam, sudut, dan bahayanya berubah tiap babak; syarat "minimal 4 tempat" di 26.2 menjadi minimal 4 keadaan.
+3. Salah sangka yang masuk akal terhadap orang yang melarang.
+4. Satu benda membuktikan kebenarannya.
+5. Sebab nyata, bersumber, dan **digambar di dalam dunia** (panah, kilat, riak), bukan kartu.
+6. Makin genting, lalu cara keluarnya diperagakan tokoh.
+7. Penonton pulang membawa bekal yang bisa dipakai.
+8. Lucu karena tokohnya serius; salah sangka awal dibalas di akhir.
+- "Momen luka" (24.2) diganti satu momen tegang tanpa narator. CTA sebelum lelucon terakhir, atau satu pertanyaan narator tepat sesudahnya.
+- Hindari: cerita sedih bermodal air mata, tokoh duduk mengobrol, fakta di kartu, cerita tanpa bahaya atau teka-teki.
+- Cari judul dan temanya di YouTube dulu (26.8). Tema keselamatan singkat sudah ramai di Shorts, jadi pilih sudut yang belum ada.
+
+### 27.5 Mesin dan pemeriksaan
+- Semua di `src/stik/`: `TokohKampung.tsx` (pelukis tokoh), `pemeranBaru.ts` (data orang), `stikAlat.ts` (gerak, mulut, susunan adegan), `KlipStik.tsx` (dunia dan kamera), `AkhirStik.tsx` (subtitle dan suara), `LapanganDunia.tsx`, `PantaiDunia.tsx`.
+- `src/tokoh3d`, `src/tokoh`, dan `src/film` hanya arsip film "jam" dan tidak dipakai untuk video baru. `cek-naskah.mjs` dan `gerbang.mjs` menolaknya.
+- Gambar periksa: `scripts/stik.sh` (kira-kira 20 detik).
+- `rencana` ditambah: `gaya: "stik2d"`, `tekaTeki`, `salahSangka`, `bendaBukti`, `sebabDiDunia`, `caraKeluar`, `bekal`. Isi `luka` dengan baris sesudah momen tegang.

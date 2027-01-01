@@ -5,11 +5,22 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 # Aturan video (ringkasan wajib)
 
-**Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Permintaan terbaru" di bawah (bagian 26 file lengkap) menang atas semua bagian lain.
+**Versi durasi panjang: 16:9, 10-15 menit.** Bagian "PATOKAN UTAMA" (bagian 27 file lengkap) menang atas semuanya, lalu "Permintaan terbaru" (bagian 26).
 
 Aturan lengkap (bagian 0-18 dan 24-26, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
+
+## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, MENANG ATAS SEMUA)
+Arke menolak gaya tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong". Lihat `docs/patokan-pantai-listrik.jpg` dulu. Tiru caranya, jangan mengulang kejadian atau tokohnya.
+- **Tokoh 2D** di dunia 3D: kepala putih besar, mata bulat putih yang melirik, badan kacang kecil, tangan dan kaki garis tipis yang panjang. Pakaian = warna dan motif di dalam badan (kerah, saku, atau jahitan terlihat) + satu atau dua benda pengenal. **Tokoh 3D dilarang dalam bentuk apa pun.**
+- **Latar 3D luas** dengan langit, kejauhan, dan arah matahari yang jelas. Utamakan luar ruangan pagi atau sore. Ada yang bergerak. Garis hitam tebal hanya milik tokoh.
+- **Bingkai**: badan utuh beserta tempatnya (tokoh 25-45% tinggi layar), dekat hanya sebentar, ganti gambar 3-4 detik.
+- **Resep cerita**: teka-teki terbalik di gambar pertama; satu kejadian di satu tempat (keadaannya berubah tiap babak); salah sangka yang masuk akal; satu benda membuktikannya; sebab nyata yang bersumber dan **digambar di dalam dunia** (panah, kilat, riak), bukan kartu; makin genting; cara keluarnya diperagakan; penonton dapat bekal; lucu dari tokoh yang serius; salah sangka awal dibalas di akhir.
+- **Hindari**: cerita sedih bermodal air mata, tokoh duduk mengobrol, fakta di kartu, cerita tanpa bahaya atau teka-teki.
+- **Mesin**: `src/stik/`, gambar periksa `scripts/stik.sh`. `src/tokoh3d`, `src/tokoh`, dan `src/film` hanya arsip; pemeriksa menolaknya untuk video baru.
+- **Arfiy** tetap tokoh utama, kini versi 2D (`docs/arfiy-2d/1-arfiy.jpg`).
+- Sebelum mengusulkan ide, cari dulu di YouTube. Bila sudah ramai, cari sudut lain.
 
 ## Permintaan terbaru (bagian 26, 31 Des 2026, WAJIB)
 - **Rasio 16:9** (1920x1080, 30 fps). Pakai lebar layar: beberapa tokoh dalam satu gambar, sisi tidak kosong.
@@ -17,8 +28,8 @@ File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Ge
 - **Pakaian bagus, tidak asal**: tiap tokoh punya lembar pakaian (siapa dia, pekerjaan, tempat, cuaca, alasan bajunya), potongan lengkap, minimal tiga rincian jahitan, tiga warna yang direncanakan, pas di badan.
 - **Pria, wanita, anak, remaja, dan orang tua langsung terbaca** dari tinggi, bentuk badan, rambut, wajah, dan gerak. Minimal tiga pembeda per tokoh; warna baju tidak dihitung. Tabel ukurannya di 26.4.
 - **Uji siluet**: semua tokoh dihitamkan dan dijajarkan; pria, wanita, anak, dan orang tua harus tetap bisa ditebak.
-- **Gambar acuan tokoh (disetujui Arke)**: `docs/acuan-tokoh/1` sampai `5`. Lihat dulu sebelum membuat tokoh; bentuk, garis, dan mutu pakaian tokoh baru harus setara. Mesinnya `src/tokoh3d/`, contoh datanya `src/tokoh/pemeran.tsx`. Tokoh pendamping tetap orang baru di tiap cerita.
-- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Suaranya tetap ElevenLabs "Hary" (`IrYd4UHXbHwNdmPDOwLF`). Lembarnya `docs/arfiy/`, datanya `src/tokoh/arfiy.tsx`.
+- Tokoh pendamping tetap orang baru di tiap cerita. `docs/acuan-tokoh/` hanya dipakai untuk melihat beda pria, wanita, anak, dan orang tua; gambarnya sendiri (3D) tidak ditiru lagi.
+- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Suaranya tetap ElevenLabs "Hary" (`IrYd4UHXbHwNdmPDOwLF`). Datanya `KEPALA_ARFIY` di `src/stik/pemeranBaru.ts`. Suaranya ElevenLabs "Hary" `IrYd4UHXbHwNdmPDOwLF`.
 - Kirim satu lembar 16:9 (semua tokoh, versi hitam polos, dan tiga sisi tokoh utama), lalu tunggu persetujuan Arke sebelum menganimasikan.
 
 ## 0. Gaya gambar (TERKUNCI)
@@ -30,7 +41,7 @@ File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Ge
 - Simbol komik boleh: urat marah, keringat, garis kaget.
 - Latar 3D sungguhan, bervolume, minimal 8 benda, satu sumber cahaya kuat, bayangan ungu kebiruan, minimal 3 gerakan latar per adegan.
 - Subtitle 1-3 kata, putih tebal bergaris hitam, sekitar 85% tinggi layar.
-- Dilarang: kulit berwarna, hidung, leher, tangan/kaki berdaging, gaya balok/anime/kartun 3D plastik, model 3D unduhan, menyalin tokoh video contoh. Tokoh dibuat 3D bergaya tinta, bukan bidang 2D datar.
+- Dilarang: kulit berwarna, hidung, leher, tangan/kaki berdaging, gaya balok/anime/kartun 3D plastik, model 3D unduhan, menyalin tokoh video contoh. Tokoh selalu 2D datar (bagian 27).
 - Tiap tokoh atau tempat baru: buat satu gambar dulu, kirim ke Arke untuk disetujui sebelum dianimasikan.
 
 ## 0b. Gaya gerak (TERKUNCI)
@@ -50,19 +61,17 @@ File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Ge
 ## Hook, rasa, komedi akhir, judul, tag (bagian 24, saran Arke 31 Des 2026, WAJIB)
 Rincian, contoh, dan daftar jenis ada di bagian 24 `docs/ATURAN-VIDEO.md`. Bila berbeda dengan bagian lain skill ini, bagian ini yang dipakai.
 - Hook: gambar pertama langsung kejadian aneh, genting, atau lucu yang bergerak; kalimat pertama paling banyak 12 kata dan bertabrakan dengan gambarnya. Tidak dibuka dengan pengenalan tempat. Tulis 5 hook, pilih satu; jenisnya berbeda dari 3 video terakhir (jangan pocong terus).
-- Rasa: satu keinginan, satu ketakutan, satu hubungan yang berubah, dan satu momen luka 2-3 detik tanpa narator. Narator tidak menjelaskan yang sudah terlihat.
-- Komedi akhir: lelucon terakhir menutup video, lalu reaksi diam 1-2 detik. CTA sebelum lelucon itu atau menjadi bagiannya. Lelucon memanen hal yang ditanam minimal dua kali, diucapkan tokoh, paling banyak 6 kata. Tulis 5 pilihan akhir.
+- Rasa: satu keinginan, satu ketakutan, dan satu momen tegang 2-3 detik tanpa narator. Narator tidak menjelaskan yang sudah terlihat.
+- Komedi akhir: lelucon terakhir menutup video, lalu reaksi diam 1-2 detik. CTA sebelum lelucon itu, atau satu pertanyaan narator tepat sesudahnya. Lelucon memanen hal yang ditanam minimal dua kali, diucapkan tokoh, paling banyak 6 kata. Tulis 5 pilihan akhir.
 - Judul: tulis 10, saring jadi 3. Pola "Si Anu Ini ..." paling banyak satu dari tiga. Jangan membocorkan akhir.
 - Tag: 3-5, khusus untuk cerita itu; paling banyak satu sama dengan 3 video terakhir. Jangan paket tetap #ceritaanimasi #lucu #edukasi.
 - Sebelum membuat suara: isi `rencana` di naskah, jalankan `node scripts/cek-naskah.mjs <cerita>`.
 - Gerbang (24.7): tunjukkan naskah lengkap ke Arke dan tunggu jawabannya sebelum suara; render perlu perintah tersendiri. Catat persetujuan lewat `node scripts/gerbang.mjs setuju`, hanya dengan kata-kata yang benar-benar ia ucapkan. Jangan mencari jalan melewati gerbang.
 
 ## Tokoh berganti, bentuk, pakaian, isi adegan, komedi (bagian 25, saran Arke 31 Des 2026, WAJIB)
-Rincian ada di bagian 25 `docs/ATURAN-VIDEO.md`, patokan gambarnya `docs/patokan-tokoh.jpg` (baris atas ditiru, baris bawah dihindari). Gaya tokoh tetap terkunci. Bila berbeda dengan bagian lain skill ini, bagian ini yang dipakai.
+Rincian ada di bagian 25 `docs/ATURAN-VIDEO.md`, patokan gambarnya `docs/patokan-pantai-listrik.jpg`. Gaya tokoh tetap terkunci. Bila berbeda dengan bagian lain skill ini, bagian ini yang dipakai.
 - Tokoh pendamping utama (tokoh utamanya selalu Arfiy, 26.7): tidak sesosok (umur + bentuk tubuh) dengan 3 video terakhir. Ganti baju saja tidak cukup; kepala, rambut, jenis pakaian, dan aksesori juga berbeda. "Bapak bulat berkumis" diistirahatkan sampai Arke meminta.
 - Bentuk: seperti video pantai dan listrik. Badan lebih sempit daripada kepala (1,2-1,8 r), kacang ramping, kaki panjang terlihat minimal 1,2 r, lengan terpisah dari badan, mata bulat putih besar yang melirik.
-- **Patokan tokoh baru (25.7, disimpan 31 Des 2026)**: tiru `docs/patokan-tokoh-baru.jpg` (depan) dan `docs/patokan-tokoh-baru-belakang.jpg` (belakang, samping berjalan). Mata oval putih besar yang melirik, badan ramping berbahu sempit, kaki terlihat, garis kilau putih di tangan dan kaki, rambut berbentuk. Pakaian dibuat per potongan (baju, lengan, kerah, luaran, celana atau rok, sabuk, sepatu, aksesori) dengan tepi bergaris hitam dan motif rata. Enam orang di gambar itu contoh cara membuat, bukan pemeran tetap. Mesin: `src/tokoh3d/TokohBaju.tsx` (`busana` pada `Rupa`), contoh `src/sinema/stik3d/pemeran4.tsx`, lembar periksa komposisi `LembarBaju`.
-- Pakaian: terlihat dipakai, bukan kain pembungkus. Ada kerah, lengan baju, keliman, celana dua pipa, dan minimal dua rincian. Kain bawah melebar hanya untuk rok, gaun, gamis. Tidak mengilap seperti plastik.
 - Panjang: 10-15 menit dari cerita yang memang kaya, tidak dipanjang-panjangkan dan tidak diburu-buru. Setiap adegan membawa hal baru, paling lama 10 detik tanpa hal baru. Adegan yang bisa dihapus tanpa merusak cerita dibuang.
 - Komedi: dari sifat tokoh yang bertabrakan dengan keadaan, makin parah sampai tiga kali, terlihat dari perbuatan dan wajah, tidak dijelaskan. Hindari salah pencet, salah dengar, dan barang ketinggalan sebagai lelucon utama. Tulis 10 calon, lalu tunjukkan yang terpilih ke Arke bersama naskah.
 - Isi `pemeran`, `adegan`, dan `lucu` di `rencana`; kirim satu lembar gambar tokoh utuh dan tunggu persetujuan sebelum menganimasikan.

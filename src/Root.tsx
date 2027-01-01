@@ -6,6 +6,7 @@ import { ArfiyBaju, ArfiyEkspresi, ArfiySisi } from "./tokoh/LembarArfiy";
 import { LembarJam, LembarJamDekat } from "./tokoh/LembarJam";
 import { Film, FPS_GAMBAR, LANGKAH } from "./film/Film";
 import { Sampul } from "./film/Sampul";
+import { StikArfiy, StikFinal, StikPemeran } from "./stik/Lembar";
 import { FILM } from "./film/jamFilm";
 import tes from "./data/tes.json";
 
@@ -15,6 +16,9 @@ const EKOR_DETIK = 0.6;
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Jam" component={Film} width={1920} height={1080} fps={FPS_GAMBAR} durationInFrames={Math.ceil(FILM.total / LANGKAH)} defaultProps={{}} />
+    <Still id="StikArfiy" component={StikArfiy} width={1920} height={1080} />
+    <Still id="StikPemeran" component={StikPemeran} width={1920} height={1080} />
+    <Still id="StikFinal" component={StikFinal} width={1920} height={1080} />
     <Still id="Sampul" component={Sampul} width={1920} height={1080} />
     <Composition
       id="TesKoneksi"
