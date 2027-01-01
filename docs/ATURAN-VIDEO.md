@@ -943,6 +943,7 @@ Lembar acuan delapan tokoh (kakek, nenek, pria, wanita, remaja, anak) ada di `do
 Permintaan pengguna: "Saya pilih pria kemeja merah bata, jadikan tokoh tetap tapi outfit bisa menyesuaikan tema". Menang atas aturan tokoh utama bergilir di 25.1. Status lembar lengkap `docs/arfiy/` (sifat, ekspresi, baju per tema): **menunggu persetujuan**; yang sudah disetujui adalah orangnya, namanya, dan baju sehari-harinya.
 - Remaja pria 17 tahun, tokoh utama di semua video panjang. Nama: **Arfiy** (dari pengguna). Datanya hanya di `src/tokoh/arfiy.tsx`.
 - **Tidak boleh berubah**: bentuk kepala dan badan, tinggi, mata, alis, rambut cokelat acak, dan suaranya.
+- **Suara tetap Arfiy**: ElevenLabs "Hary", id `IrYd4UHXbHwNdmPDOwLF`, dipakai sejak video "Kenapa Semua Jam di Kampung Ini Telat 10 Menit?". Pakai suara ini di semua video.
 - **Boleh berubah**: pakaian, mengikuti tempat, acara, cuaca, dan pekerjaan di cerita (26.3 tetap berlaku). Baju sehari-hari adalah kemeja merah bata terbuka, kaus krem, celana biru tua, sepatu putih.
 - Benang merah: tiap baju punya minimal satu sentuhan merah bata `#c9503f`. Tas selempang hijau dibawa bila keluar rumah dan masuk akal; tidak dipakai saat tidur, olahraga, atau acara resmi.
 - Topi, helm, atau tudung boleh dipakai bila perlu, asalkan wajah dan sebagian poni tetap terlihat.

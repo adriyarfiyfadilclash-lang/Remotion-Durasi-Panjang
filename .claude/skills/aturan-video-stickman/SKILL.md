@@ -18,7 +18,7 @@ File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Ge
 - **Pria, wanita, anak, remaja, dan orang tua langsung terbaca** dari tinggi, bentuk badan, rambut, wajah, dan gerak. Minimal tiga pembeda per tokoh; warna baju tidak dihitung. Tabel ukurannya di 26.4.
 - **Uji siluet**: semua tokoh dihitamkan dan dijajarkan; pria, wanita, anak, dan orang tua harus tetap bisa ditebak.
 - **Gambar acuan tokoh (disetujui Arke)**: `docs/acuan-tokoh/1` sampai `5`. Lihat dulu sebelum membuat tokoh; bentuk, garis, dan mutu pakaian tokoh baru harus setara. Mesinnya `src/tokoh3d/`, contoh datanya `src/tokoh/pemeran.tsx`. Tokoh pendamping tetap orang baru di tiap cerita.
-- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Lembarnya `docs/arfiy/`, datanya `src/tokoh/arfiy.tsx`.
+- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Suaranya tetap ElevenLabs "Hary" (`IrYd4UHXbHwNdmPDOwLF`). Lembarnya `docs/arfiy/`, datanya `src/tokoh/arfiy.tsx`.
 - Kirim satu lembar 16:9 (semua tokoh, versi hitam polos, dan tiga sisi tokoh utama), lalu tunggu persetujuan Arke sebelum menganimasikan.
 
 ## 0. Gaya gambar (TERKUNCI)
