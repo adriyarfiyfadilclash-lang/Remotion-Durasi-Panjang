@@ -9,6 +9,8 @@ import { Sampul } from "./film/Sampul";
 import { StikArfiy, StikFinal, StikPemeran } from "./stik/Lembar";
 import { KosongHewan, KosongHook, KosongOrang, KosongSiluet } from "./stik/kosong/LembarKosong";
 import { FILM } from "./film/jamFilm";
+import { FilmKosong } from "./stik/kosong/FilmKosong";
+import { FILM as KOSONG } from "./stik/kosong/film";
 import tes from "./data/tes.json";
 
 const FPS = 30;
@@ -17,6 +19,7 @@ const EKOR_DETIK = 0.6;
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Jam" component={Film} width={1920} height={1080} fps={FPS_GAMBAR} durationInFrames={Math.ceil(FILM.total / LANGKAH)} defaultProps={{}} />
+    <Composition id="Kosong" component={FilmKosong} width={1920} height={1080} fps={FPS_GAMBAR} durationInFrames={Math.ceil(KOSONG.total / LANGKAH)} defaultProps={{}} />
     <Still id="StikArfiy" component={StikArfiy} width={1920} height={1080} />
     <Still id="StikPemeran" component={StikPemeran} width={1920} height={1080} />
     <Still id="StikFinal" component={StikFinal} width={1920} height={1080} />
