@@ -1004,3 +1004,4 @@ Yang **tetap** dari versi durasi panjang: 16:9, 10-15 menit, 5-7 babak (26.1, 26
 - Narator menyebut tokoh "kamu", dan Arfiy yang memerankannya. Ceritanya berjalan hari demi hari dengan hitungan di layar.
 - Durasi yang diminta sekitar **10 menit**. Wajib ada hook, pengenalan Arfiy World sebelum detik 60, dan CTA (26.8).
 - Resep 27.4 tetap berlaku, tetapi tempatnya boleh berpindah mengikuti hari.
+- **Film "kosong" (Besok Pagi, Jakarta Cuma Ada Kamu)**: gambar tokoh di `docs/kosong-2d/` (menunggu persetujuan pengguna), naskah sudah disetujui. Orang: `arfiyTidur`, `arfiyLusuh`, `ratmi`, `satpam`, `ibu`. Hewan dan sosok 2D: `src/stik/kosong/Hewan.tsx`. Jalan raya: `src/stik/kosong/KotaDunia.tsx`.
