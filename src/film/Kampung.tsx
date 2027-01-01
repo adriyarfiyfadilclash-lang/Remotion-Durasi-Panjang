@@ -67,7 +67,7 @@ const KamarLuar: React.FC<{ k: Keadaan }> = ({ k }) => <group position={[X.mbah,
 const JALAN_Z: [number, number] = [3.1, 7.2];
 /** Garis kapur di x tertentu, menyeberang jalan dan halaman. */
 const Kapur: React.FC<{ x: number; maju: number; kuat?: number }> = ({ x, maju, kuat = 1 }) => maju <= 0 ? null : <mesh position={[x, 0.022, 0.4 + maju * 3.3]} rotation={[-PI / 2, 0, 0]}><planeGeometry args={[0.13, 6.6 * maju, 1, 1]} /><meshStandardMaterial color="#ffffff" emissive="#ffffff" emissiveIntensity={0.25} transparent opacity={0.94 * kuat} roughness={1} depthWrite={false} /></mesh>;
-export const GARIS_X = [22.3, 20.9];
+export const GARIS_X = [22.3, 21.9];
 const boleh = (x: number, z: number) => (z < JALAN_Z[0] - 0.1 || z > JALAN_Z[1] + 0.15) && !(z > -3.2 && z < 2.6 && ((x > -3.3 && x < 3.9) || (x > 3.2 && x < 8.8 && z < 0.6) || (x > 10.7 && x < 15.3 && z < 0.7) || (x > 15.8 && x < 22.3 && z < 0.6) || (x > 31.5 && x < 45.5 && z < -0.1)));
 /** Kebun di belakang rumah, supaya sela bangunan tidak gersang. */
 const Kebun: React.FC<{ x: number; malam: number; lebar: number }> = ({ x, malam, lebar }) => <>{Array.from({ length: 19 }, (_, i) => [-16 + i * 3.9 + 1.4 * acak(i), -7.5 - 4.5 * acak(i + 40)] as const).map(([a, z], i) => Math.abs(a - x) < lebar + 7 ? <Pohon key={i} p={[a, 0, z]} t={4.4 + 1.8 * acak(i + 9)} lebar={2.3 + 0.7 * acak(i + 3)} benih={i + 80} warna={malam ? "#4f6d4a" : ["#7f9f4a", "#8fae52", "#719548"][i % 3]} daun={260} /> : null)}</>;
@@ -77,10 +77,10 @@ const SeberangJalan: React.FC<{ x: number; malam: number; lebar: number }> = ({ 
 const RumputKampung: React.FC<{ malam: number }> = ({ malam }) => <><Rumput kotak={[-12, 50, -4, 3]} n={2600} boleh={boleh} warna={malam ? "#5b7350" : "#8aa84e"} s={1.1} /><Rumput kotak={[-12, 50, 7.4, 10.5]} n={1900} boleh={boleh} warna={malam ? "#5b7350" : "#8aa84e"} s={1.2} /></>;
 const Semak: React.FC<{ malam: number }> = ({ malam }) => { const d = useMemo(() => ({ g: new THREE.PlaneGeometry(0.3, 0.22).translate(0, 0.1, 0), m: daunan(null, malam ? "#4f6d4a" : "#7fa54c", 0.02), isi: Array.from({ length: 420 }, (_, i) => { const x0 = [-9.5, 9.7, 16.2, 23.2, 28.0, 46.2][i % 6], a = acak(i) * 6.3, q = 0.55 * Math.sqrt(acak(i + 7)), h = 0.5 * acak(i + 13); return { p: [x0 + Math.cos(a) * q, h * (1 - q * 0.7), -0.9 + Math.sin(a) * q * 0.7] as V3, r: [acak(i + 3) * 2 - 1, acak(i + 5) * 6, acak(i + 9) - 0.5] as V3 }; }) }), []); return <Banyak g={d.g} m={d.m} isi={d.isi} />; };
 /** Bukit di segala arah supaya ujung jalan dan seberang tidak kosong. */
-export const Cakrawala: React.FC<{ x: number }> = ({ x }) => <>{[0, 1, 2, 3].map((i) => <group key={i} position={[x, 0, 0]} rotation={[0, (i * PI) / 2, 0]}><Bukit /></group>)}</>;
+export const Cakrawala: React.FC<{ x: number; malam?: number }> = ({ x, malam }) => <>{[0, 1, 2, 3].map((i) => <group key={i} position={[x, 0, 0]} rotation={[0, (i * PI) / 2, 0]}><Bukit terang={malam ? 0.16 : 1} /></group>)}</>;
 /** Semua bagian tetap terpasang; yang jauh dari `tempat` hanya disembunyikan supaya tidak dibangun ulang. */
 export const Kampung: React.FC<{ k: Keadaan; pusat: number }> = ({ k, pusat }) => { const dekat = (x: number, l = 15) => Math.abs(x - pusat) < l; return <group>
-  <Tanah malam={k.malam} /><RumputKampung malam={k.malam} /><Semak malam={k.malam} /><Cakrawala x={pusat} />
+  <Tanah malam={k.malam} /><RumputKampung malam={k.malam} /><Semak malam={k.malam} /><Cakrawala x={pusat} malam={k.malam} />
   <group visible={dekat(X.halte, 17)}><Halte k={k} /></group><group visible={dekat(X.warung, 17)}><Warung k={k} /></group><group visible={dekat(X.cukur)}><Cukur k={k} /></group><group visible={dekat(X.rt, 16)}><Rt k={k} /></group><group visible={dekat(X.ronda)}><Ronda k={k} /></group><group visible={dekat(X.pohon, 17)}><PohonLonceng k={k} /></group><group visible={dekat(X.sekolah, 20)}><Sekolah k={k} /></group><group visible={dekat(X.mbah, 16)}><KamarLuar k={k} /></group>
   {GARIS_X.map((x, i) => <Kapur key={x} x={x} maju={Math.max(0, Math.min(1, k.garis - i))} kuat={k.kapurSisa} />)}
   <Kebun x={pusat} malam={k.malam} lebar={17} /><SeberangJalan x={pusat} malam={k.malam} lebar={17} />

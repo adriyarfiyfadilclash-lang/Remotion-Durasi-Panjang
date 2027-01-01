@@ -20,7 +20,7 @@ export const LANGKAH = 2, FPS_GAMBAR = 15;
 const Isi: React.FC<{ f: number; k: Kam; orang: Orang3[]; malam: number; lantai: string; angin: number; kabur: boolean; children: React.ReactNode }> = ({ f, k, orang, malam, lantai, angin, children }) => {
   const c = useCahaya(), kam = useThree((x) => x.camera) as THREE.PerspectiveCamera;
   suasanaTinta(c, malam, lantai);
-  ANGIN.uT.value = f / 30; ANGIN.uKuat.value = angin; ANGIN.uAir.value = 0; ANGIN.uSinar.value.set(...c.utama.arah); ANGIN.uWarnaSinar.value.copy(W(c.utama.warna)).multiplyScalar(0.25 + 0.2 * c.utama.kuat); ANGIN.uLangit.value.copy(W(c.tengah)).multiplyScalar(malam ? 0.3 : 0.42); ANGIN.uTanah.value.copy(W(c.langit.tanah)).multiplyScalar(malam ? 0.2 : 0.3);
+  ANGIN.uT.value = f / 30; ANGIN.uKuat.value = angin; ANGIN.uAir.value = 0; ANGIN.uSinar.value.set(...c.utama.arah); ANGIN.uWarnaSinar.value.copy(W(c.utama.warna)).multiplyScalar(0.25 + 0.2 * c.utama.kuat); ANGIN.uLangit.value.copy(W(c.tengah)).multiplyScalar(malam ? 1.5 : 0.42); ANGIN.uTanah.value.copy(W(c.langit.tanah)).multiplyScalar(malam ? 0.9 : 0.3);
   kam.position.set(...k.dari); kam.fov = k.fov; kam.lookAt(...k.ke); kam.updateProjectionMatrix(); kam.updateMatrixWorld();
   return <>{children}{orang.map((o) => <TokohBaju key={o.id} rupa={o.rupa} pose={o.pose} pos={o.pos} arah={o.arah} />)}
     {orang.flatMap((o) => o.kaki.map((t, i) => <BayanganSentuh key={o.id + i} pos={[t.p[0], o.pos[1] + 0.008, t.p[2]]} uk={[0.95 * o.rupa.r, 1.3 * o.rupa.r]} kuat={0.5 * Math.max(0, 1 - Math.max(0, t.p[1] - o.pos[1]) / 0.2)} />))}
@@ -45,12 +45,12 @@ const DASAR: Omit<Keadaan, "f" | "jam" | "malam" | "tempat"> = { ayunLonceng: 0,
 export const Film: React.FC<{ tanpaTeks?: boolean; ekspor?: number }> = ({ tanpaTeks, ekspor }) => {
   const f = useCurrentFrame() * LANGKAH, { width, height } = useVideoConfig(), selesai = useTunggu(), [h] = useState(() => delayRender("huruf")), [siap, setSiap] = useState(false);
   useLayoutEffect(() => { const F = new FontFace("Lilita", `url(${staticFile("font/lilita-one.woff2")})`); F.load().then((x) => { document.fonts.add(x); setSiap(true); continueRender(h); }); }, [h]);
-  const a = FILM.di(f), d = a.def, K0 = FILM.kameraDi(f), malam = d.malam ?? 0, mentah = a.orang(f), orang = d.di === "bus" ? mentah : bukaMuka(mentah, K0), o = Object.fromEntries(orang.map((x) => [x.id, x]));
+  const a = FILM.di(f), d = a.def, K0 = FILM.kameraDi(f), malam = d.malam ?? 0, gs = d.geser?.(f, a.T), mentah = a.orang(f).map((x) => { const g = gs?.[x.id]; return g ? { ...x, pos: [x.pos[0] + g[0], x.pos[1] + g[1], x.pos[2] + g[2]] as typeof x.pos, kaki: x.kaki.map((q) => ({ ...q, menapak: false })) } : x; }), orang = d.di === "bus" ? mentah : bukaMuka(mentah, K0), o = Object.fromEntries(orang.map((x) => [x.id, x]));
   if (!siap) return <AbsoluteFill style={{ background: "#000" }} />;
   const P = typeof d.pusat === "function" ? d.pusat(f, a.T) : d.pusat ?? 0, k: Keadaan = { ...DASAR, f, malam, tempat: d.id, jam: () => d.jam - 1 / 6, ...d.k?.(f, a.T) };
   const sub = tanpaTeks ? undefined : SUB.find((x) => f >= x.dari && f < x.sampai), lp = d.lapis?.(f, a.T), us = sub ? f - sub.dari : 9;
   const dalam = d.di === "kamar" || d.di === "kasur" || d.di === "kantor", pusat: [number, number, number] = d.di === "kampung" ? [Math.round(K0.ke[0] * 2) / 2, 0, 1.5] : [0, 0, 0];
   return <AbsoluteFill style={{ background: "#000", visibility: ekspor ? "hidden" : "visible" }}><ThreeCanvas width={width} height={height} shadows frameloop="never" camera={{ fov: 45, near: 0.08, far: 400 }} gl={{ antialias: false, preserveDrawingBuffer: true }}>
-    <Pencahayaan jam={d.jamLangit ?? (malam ? 20.4 : d.jam)} cuaca={d.cuaca} nyata hadap={d.hadapSurya ?? 0.55} luas={dalam ? 5 : 10} pusat={pusat}><Isi f={f} k={K0} orang={orang} malam={malam} lantai={malam ? "#8d8aa0" : dalam ? "#c9b08f" : "#c9b48a"} angin={dalam ? 0 : 0.38} kabur>
+    <Pencahayaan jam={d.jamLangit ?? (malam ? 20.4 : d.jam)} cuaca={d.cuaca} nyata hadap={d.hadapSurya ?? 0.55} kabut={d.kabut} luas={dalam ? 5 : 10} pusat={pusat}><Isi f={f} k={K0} orang={orang} malam={malam} lantai={malam ? "#8d8aa0" : dalam ? "#c9b08f" : "#c9b48a"} angin={dalam ? 0 : 0.38} kabur>
       {d.di === "kampung" && <Kampung k={k} pusat={P} />}{d.benda?.(f, o, a.T)}</Isi>{lp && <Tulisan kunci={lp.kunci} skala={lp.skala ?? 1} gambar={lp.gambar} />}<Tulisan kunci={sub ? `${sub.dari}${sub.teks}` : ""} skala={us < 2 ? 0.92 : us < 4 ? 1.04 : 1} gambar={(c) => huruf(c, sub!.teks, 960, 908, 84, WARNA[sub!.siapa])} /><Lukis selesai={selesai} ekspor={ekspor} /></Pencahayaan></ThreeCanvas></AbsoluteFill>;
 };

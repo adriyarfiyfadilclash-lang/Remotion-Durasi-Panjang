@@ -34,7 +34,7 @@ const sesuaikan = (k: Keadaan, r: number, nyata: boolean): Keadaan => ({
 
 const PUSAT = new THREE.Vector3(0, 0, -3);
 
-export const Pencahayaan: React.FC<{ jam: number; cuaca?: Cuaca; hanyut?: number; awanKartun?: boolean; /** Arah hadap tempat ini terhadap mata angin (radian): memutar matahari dan bulan mengelilinginya. */ hadap?: number; /** Cahaya gaya nyata: matahari lebih kuat dan hangat, terangnya memantul ke bidang teduh. */ nyata?: boolean; /** Setengah lebar daerah berbayang (meter); makin kecil makin tajam. */ luas?: number; pusat?: Arah; children: React.ReactNode }> = ({ jam, cuaca = "cerah", hanyut = 1, awanKartun = false, hadap = 0, nyata = false, luas = 19, pusat, children }) => {
+export const Pencahayaan: React.FC<{ jam: number; cuaca?: Cuaca; hanyut?: number; awanKartun?: boolean; /** Arah hadap tempat ini terhadap mata angin (radian): memutar matahari dan bulan mengelilinginya. */ hadap?: number; /** Cahaya gaya nyata: matahari lebih kuat dan hangat, terangnya memantul ke bidang teduh. */ nyata?: boolean; /** Setengah lebar daerah berbayang (meter); makin kecil makin tajam. */ luas?: number; pusat?: Arah; /** Jarak pandang kabut tebal (meter). */ kabut?: number; children: React.ReactNode }> = ({ jam, cuaca = "cerah", hanyut = 1, awanKartun = false, hadap = 0, nyata = false, luas = 19, pusat, kabut, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const gl = useThree((s) => s.gl);
@@ -46,7 +46,7 @@ export const Pencahayaan: React.FC<{ jam: number; cuaca?: Cuaca; hanyut?: number
   return (
     <Konteks.Provider value={k}>
       <Langit k={k} hanyut={hanyut} kartun={awanKartun} />
-      <fog attach="fog" args={["#fff", k.kabut.dekat, k.kabut.jauh]} color={warna(k.kabut.warna)} />
+      <fog attach="fog" args={["#fff", kabut ? 3 : k.kabut.dekat, kabut ?? k.kabut.jauh]} color={warna(k.kabut.warna)} />
       <hemisphereLight color={warna(k.langit.warna)} groundColor={warna(k.langit.tanah)} intensity={k.langit.kuat} />
       <directionalLight
         position={[P.x + a[0] * 45, P.y + a[1] * 45, P.z + a[2] * 45]}
