@@ -61,7 +61,7 @@ export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "
     <mesh rotation={REBAH} position={[-4.9, 0.013, -3.3]}><planeGeometry args={[9, 0.3]} />{putih}</mesh>
     <LampuMerah pos={[-10.7, 0.18, -3.9]} nyala={lampu} /><LampuMerah pos={[10.7, 0.18, -2.6]} nyala={lampu} />
     <Halte pos={[12.5, 0.18, -13.5]} arah={-0.42} />
-    <PapanIklan pos={[-12.6, 0.18, -16]} arah={0.28} nyala={iklan} />
+    <PapanIklan pos={[-11.3, 0.18, -15.6]} arah={0.28} nyala={iklan} />
     {GEDUNG.map((g) => <Gedung key={g.b} g={g} />)}
     {/* Jalan layang */}
     <group position={[0, 0, -66]}><mesh position={[0, 8.6, 0]} castShadow receiveShadow><boxGeometry args={[150, 1.1, 7]} />{beton}</mesh><mesh position={[0, 9.5, 3.4]} castShadow><boxGeometry args={[150, 0.8, 0.25]} /><meshStandardMaterial color="#dcd5c6" roughness={0.9} /></mesh>{[-32, -11.6, 11.6, 32].map((x) => <mesh key={x} position={[x, 4, 0]} castShadow><cylinderGeometry args={[0.9, 0.9, 8.2, 18]} />{beton}</mesh>)}</group>
