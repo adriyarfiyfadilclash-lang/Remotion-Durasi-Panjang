@@ -7,7 +7,7 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 **Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Pola cerita" (bagian 28 file lengkap) menang atas semuanya, lalu "PATOKAN UTAMA" (bagian 27), lalu "Permintaan terbaru" (bagian 26).
 
-Aturan lengkap (bagian 0-18 dan 24-28, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
+Aturan lengkap (bagian 0-18 dan 24-29, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
 
@@ -20,6 +20,10 @@ Hasil bedahan channel TOI. Ambil polanya saja; cerita, kalimat, tokoh, dan gamba
 - **Baju khas Arfiy**: kemeja merah bata terbuka, kaus krem, celana biru tua. Ganti hanya bila cerita memerlukannya.
 - **Jarak**: setengah badan untuk bicara dan bereaksi, badan utuh untuk aksi dan tempat.
 - Thumbnail: satu kejadian mustahil, wajah besar, paling banyak tiga kata.
+
+## Sepuluh teknik latar 3D (bagian 29, diminta Arke 2 Jan 2027)
+Displacement, procedural texture, alpha-cut foliage, instancing, soft shadow, subsurface scattering, planar reflection, animated normal, volumetric fog, emissive + bloom. Hanya untuk dunia 3D; tokoh tetap 2D datar. Dipilih sesuai adegan, tidak harus semua sekaligus. Aturan pakai dan status kodenya di bagian 29.
+**Semua render ditahan**, termasuk gambar uji, sampai Arke menyuruh dengan jelas.
 
 ## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, menang atas semua kecuali bagian 28)
 Arke menolak gaya tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong". Lihat `docs/patokan-pantai-listrik.jpg` dulu. Tiru caranya, jangan mengulang kejadian atau tokohnya.

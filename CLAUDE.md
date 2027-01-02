@@ -2,6 +2,7 @@
 
 - Video di repo ini **16:9 (1920x1080), 10-15 menit**. Pakai skill proyek `aturan-video-stickman` (`.claude/skills/`) dan baca `docs/ATURAN-VIDEO.md` utuh sebelum mengerjakan video; bagian 28 menang, lalu 27, lalu 26.
 - Skill lain yang bernama sama dari akun, atau yang menyebut durasi/rasio lain (60-179 detik, 2:00-2:58, 9:16), tidak dipakai untuk rasio dan durasi di sini.
+- Sepuluh teknik latar 3D ada di bagian 29. **Semua render ditahan**, termasuk gambar uji, sampai pengguna menyuruh dengan jelas (2 Jan 2027).
 - Repo ini publik: rekaman suara dan SFX tidak boleh ikut Git.
 - Judul dan tema yang sudah dipakai ada di `src/data/riwayat.json`.
 - **Tokoh 2D di dunia 3D** (bagian 27). Patokan: `docs/patokan-pantai-listrik.jpg`. Mesin: `src/stik/`. `src/tokoh3d`, `src/tokoh`, dan `src/film` hanya arsip film lama.
