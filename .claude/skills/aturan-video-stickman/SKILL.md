@@ -5,17 +5,27 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 # Aturan video (ringkasan wajib)
 
-**Versi durasi panjang: 16:9, 10-15 menit.** Bagian "PATOKAN UTAMA" (bagian 27 file lengkap) menang atas semuanya, lalu "Permintaan terbaru" (bagian 26).
+**Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Pola cerita" (bagian 28 file lengkap) menang atas semuanya, lalu "PATOKAN UTAMA" (bagian 27), lalu "Permintaan terbaru" (bagian 26).
 
-Aturan lengkap (bagian 0-18 dan 24-26, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
+Aturan lengkap (bagian 0-18 dan 24-28, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
 
-## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, MENANG ATAS SEMUA)
+## Pola cerita (bagian 28, diminta Arke 2 Jan 2027, WAJIB, MENANG ATAS SEMUA)
+Hasil bedahan channel TOI. Ambil polanya saja; cerita, kalimat, tokoh, dan gambarnya tidak ditiru. Rincian dan daftar periksa ada di bagian 28 `docs/ATURAN-VIDEO.md`.
+- **Susunan**: langsung kejadian; satu aturan aneh dalam satu kalimat; enak dulu lalu makin kacau; rahasia terbongkar di sekitar tengah; ada harganya; tokoh melepas sesuatu demi orang lain; hangat sebentar; kejutan terakhir yang lucu.
+- **Tanam lalu panen**: minimal tiga benda lucu di awal kembali di akhir dengan arti baru.
+- Arfiy tenang, orang sekitarnya panik. Jawaban pendek, lelucon tidak dijelaskan, narasi rapat.
+- CTA menjadi lelucon di dalam cerita, boleh di awal atau tengah.
+- **Baju khas Arfiy**: kemeja merah bata terbuka, kaus krem, celana biru tua. Ganti hanya bila cerita memerlukannya.
+- **Jarak**: setengah badan untuk bicara dan bereaksi, badan utuh untuk aksi dan tempat.
+- Thumbnail: satu kejadian mustahil, wajah besar, paling banyak tiga kata.
+
+## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, menang atas semua kecuali bagian 28)
 Arke menolak gaya tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong". Lihat `docs/patokan-pantai-listrik.jpg` dulu. Tiru caranya, jangan mengulang kejadian atau tokohnya.
 - **Tokoh 2D** di dunia 3D: kepala putih besar, mata bulat putih yang melirik, badan kacang kecil, tangan dan kaki garis tipis yang panjang. Pakaian = warna dan motif di dalam badan (kerah, saku, atau jahitan terlihat) + satu atau dua benda pengenal. **Tokoh 3D dilarang dalam bentuk apa pun.**
 - **Latar 3D luas** dengan langit, kejauhan, dan arah matahari yang jelas. Utamakan luar ruangan pagi atau sore. Ada yang bergerak. Garis hitam tebal hanya milik tokoh.
-- **Bingkai**: badan utuh beserta tempatnya (tokoh 25-45% tinggi layar), dekat hanya sebentar, ganti gambar 3-4 detik.
+- **Bingkai**: badan utuh beserta tempatnya (tokoh 25-45% tinggi layar), ganti gambar 3-4 detik; untuk bicara dan reaksi pakai setengah badan (28.3).
 - **Resep cerita**: teka-teki terbalik di gambar pertama; satu kejadian di satu tempat (keadaannya berubah tiap babak); salah sangka yang masuk akal; satu benda membuktikannya; sebab nyata yang bersumber dan **digambar di dalam dunia** (panah, kilat, riak), bukan kartu; makin genting; cara keluarnya diperagakan; penonton dapat bekal; lucu dari tokoh yang serius; salah sangka awal dibalas di akhir.
 - **Hindari**: cerita sedih bermodal air mata, tokoh duduk mengobrol, fakta di kartu, cerita tanpa bahaya atau teka-teki.
 - **Mesin**: `src/stik/`, gambar periksa `scripts/stik.sh`. `src/tokoh3d`, `src/tokoh`, dan `src/film` hanya arsip; pemeriksa menolaknya untuk video baru.
@@ -29,7 +39,7 @@ Arke menolak gaya tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"
 - **Pria, wanita, anak, remaja, dan orang tua langsung terbaca** dari tinggi, bentuk badan, rambut, wajah, dan gerak. Minimal tiga pembeda per tokoh; warna baju tidak dihitung. Tabel ukurannya di 26.4.
 - **Uji siluet**: semua tokoh dihitamkan dan dijajarkan; pria, wanita, anak, dan orang tua harus tetap bisa ditebak.
 - Tokoh pendamping tetap orang baru di tiap cerita. `docs/acuan-tokoh/` hanya dipakai untuk melihat beda pria, wanita, anak, dan orang tua; gambarnya sendiri (3D) tidak ditiru lagi.
-- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju mengikuti tema dengan sentuhan merah bata. Suaranya tetap ElevenLabs "Hary" (`IrYd4UHXbHwNdmPDOwLF`). Datanya `KEPALA_ARFIY` di `src/stik/pemeranBaru.ts`. Suaranya ElevenLabs "Hary" `IrYd4UHXbHwNdmPDOwLF`.
+- **Tokoh tetap (dipilih Arke, bagian 26.7)**: remaja pria 17 tahun berkemeja merah bata, bernama Arfiy, tokoh utama di semua video. Wajah, rambut, badan, dan suara tidak berubah; baju khasnya kemeja merah bata, diganti hanya bila cerita memerlukannya (28.3). Suaranya tetap ElevenLabs "Hary" (`IrYd4UHXbHwNdmPDOwLF`). Datanya `KEPALA_ARFIY` di `src/stik/pemeranBaru.ts`. Suaranya ElevenLabs "Hary" `IrYd4UHXbHwNdmPDOwLF`.
 - Kirim satu lembar 16:9 (semua tokoh, versi hitam polos, dan tiga sisi tokoh utama), lalu tunggu persetujuan Arke sebelum menganimasikan.
 
 ## 0. Gaya gambar (TERKUNCI)

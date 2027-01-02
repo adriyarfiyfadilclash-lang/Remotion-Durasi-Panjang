@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -962,7 +962,7 @@ Permintaan pengguna: "Saya juga ingin ada CTA dan hook serta pengenalan nama cha
 - Persetujuan pengguna dicatat lewat `node scripts/gerbang.mjs setuju <cerita> suara|render "<kata pengguna>"`. Di repo ini gerbang belum dipasang otomatis, jadi jalankan `node scripts/gerbang.mjs buka <cerita> suara` sendiri sebelum membuat suara.
 
 ## 27. Gaya pantai dan listrik (keputusan pengguna, 1 Jan 2027)
-**Menang atas semua bagian lain, termasuk 25.7, 26.3, dan 26.5.** Pengguna menolak tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong": cerita, tokoh, latar, dan cahayanya. Patokan: `docs/patokan-pantai-listrik.jpg` (atas pantai, bawah listrik; dirender dari kode aslinya). Tiru caranya, jangan mengulang kejadian atau tokohnya.
+**Menang atas semua bagian lain kecuali bagian 28, termasuk atas 25.7, 26.3, dan 26.5.** Pengguna menolak tokoh 3D dan cerita sedih ("seperti ayam goreng yang berjalan"). Semua video baru meniru "Kenapa Pantai Paling Tenang Malah Ditutup" dan "Kenapa Bapak Ini Lari Seperti Pocong": cerita, tokoh, latar, dan cahayanya. Patokan: `docs/patokan-pantai-listrik.jpg` (atas pantai, bawah listrik; dirender dari kode aslinya). Tiru caranya, jangan mengulang kejadian atau tokohnya.
 
 Yang **tetap** dari versi durasi panjang: 16:9, 10-15 menit, 5-7 babak (26.1, 26.2), Arfiy sebagai tokoh utama beserta suaranya (26.7), nama channel dan CTA (26.8). Angka 9:16, 60-179 detik, dan subtitle 70% dari skill akun tidak dipakai di sini.
 
@@ -1005,3 +1005,50 @@ Yang **tetap** dari versi durasi panjang: 16:9, 10-15 menit, 5-7 babak (26.1, 26
 - Durasi yang diminta sekitar **10 menit**. Wajib ada hook, pengenalan Arfiy World sebelum detik 60, dan CTA (26.8).
 - Resep 27.4 tetap berlaku, tetapi tempatnya boleh berpindah mengikuti hari.
 - **Film "kosong" (Besok Pagi, Jakarta Cuma Ada Kamu)**: gambar tokoh di `docs/kosong-2d/` (disetujui pengguna 1 Jan 2027), naskah sudah disetujui. Narator diperbanyak atas permintaan pengguna (221 kalimat). Seluruh suara dan render disetujui 1 Jan 2027; jangan membuat ulang suaranya. Panjang film 13:39. Pemeran suara di `src/cerita/kosongPemeran.json`. Gambar per babak: `src/stik/kosong/babak1.tsx` sampai `babak6.tsx`, mesinnya `mesin.tsx`, tempat `Dunia.tsx` dan `KotaDunia.tsx`, benda `Benda.tsx` dan `Set.tsx`. Urutan kerja: `waktu-kosong.mjs`, `lihat-kosong.mjs` (lembar periksa), `CERITA=kosong campur-suara.py`, `render-kosong.sh`, `OUT=out/kosong gabung.py`. Orang: `arfiyTidur`, `arfiyLusuh`, `ratmi`, `satpam`, `ibu`. Hewan dan sosok 2D: `src/stik/kosong/Hewan.tsx`. Jalan raya: `src/stik/kosong/KotaDunia.tsx`.
+
+## 28. Pola cerita dari bedahan channel TOI (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Buat di aturan", sesudah membaca bedahan channel YouTube TOI (@TOI-Histoire). **Menang atas bagian lain** untuk susunan cerita, lelucon, baju Arfiy, dan jarak gambar. Gaya gambar, tokoh 2D di dunia 3D, rasio, durasi 10-15 menit, nama channel, CTA, dan gerbang persetujuan tetap dari bagian 26 dan 27.
+
+Dasarnya: data 43 video, naskah 5 video, thumbnail, dan cuplikan gambar. Gerak, kecepatan potongan, musik, dan efek suaranya **belum dibedah**; jangan menulis seolah sudah. **Ambil polanya saja.** Cerita, kalimat, tokoh, jaket biru, dan gambar TOI tidak ditiru. Ide "nenek atau keluarga melatihmu diam-diam" sudah banyak ditiru orang, jadi tidak dipakai.
+
+### 28.1 Susunan cerita
+1. **Pembuka**: langsung di tengah kejadian, tanpa salam dan tanpa menerangkan tempat.
+2. **Satu aturan aneh** yang bisa dijelaskan dalam satu kalimat, dan batasnya jelas (kapan berlaku, apa yang tidak bisa).
+3. **Enak dulu, lalu makin kacau**: kejadian sehari-hari (sekolah, angkot, warung, belanja), tiap kejadian lebih besar daripada sebelumnya.
+4. **Rahasia terbongkar atau keadaan berbalik di sekitar tengah film**, lalu muncul masalah yang lebih besar. Jangan menyimpan semuanya untuk akhir.
+5. **Ada harganya**: keanehan itu merugikan tokoh atau melukai orang dekatnya.
+6. **Puncak**: tokoh melepas sesuatu yang ia inginkan demi orang lain, dan keluar dari bahaya memakai hal-hal kecil yang sudah ditanam di awal.
+7. **Hangat sebentar**: satu adegan pendek yang kembali ke gambar atau gerak di awal. Bukan cerita sedih bermodal air mata (27.4).
+8. **Kejutan terakhir yang lucu**, sebaiknya datang dari keluarga atau tetangga. Jenis kejutannya tidak boleh sama dengan video sebelumnya; "ternyata dia juga punya kemampuan yang sama" jangan dipakai terus.
+
+Untuk cerita pengandaian (27.6), susunan ini menggantikan resep 27.4 nomor 2, 3, dan 4. Nomor lainnya tetap berlaku bila cocok; sebab nyata dan sumber hanya wajib bila ceritanya memuat fakta.
+
+### 28.2 Lelucon dan narasi
+- **Tanam lalu panen**: setiap benda, kalimat, atau gerak lucu yang menonjol di awal harus kembali dengan arti baru. Minimal tiga benda ditanam; buat daftarnya (benda, ditanam di mana, dipanen di mana) bersama naskah.
+- Tokoh utama tenang dan merasa semuanya biasa; orang di sekitarnya yang panik.
+- Jawaban tokoh pendek dan datar. Leluconnya tidak dijelaskan.
+- Narasi rapat dan sering diselingi percakapan pendek, supaya tidak terasa kosong. Diam hanya untuk momen tegang atau reaksi lucu.
+- CTA masuk ke dalam cerita sebagai lelucon (subscribe menambah sesuatu di dunia cerita). Letaknya boleh di awal atau tengah, tidak harus menjelang akhir; aturan letak di 24.3 dan 26.8 tidak dipakai lagi.
+
+### 28.3 Gambar
+- **Satu baju khas Arfiy**: kemeja merah bata terbuka, kaus krem, celana biru tua. Ini baju bawaan di semua video dan thumbnail, supaya ia cepat dikenali. Ganti hanya bila cerita benar-benar memerlukannya (tidur, seragam, renang, acara resmi), dengan sentuhan merah bata; sesudah itu kembali ke baju khas. Ini mempersempit "pakaian mengikuti tema" di 26.7.
+- **Setengah badan** untuk bicara dan bereaksi, sehingga wajahnya besar dan terbaca di HP. **Badan utuh** untuk aksi, lelucon tubuh, dan memperkenalkan tempat. Ini mengganti "dekat hanya sebentar" dan ukuran 25-45% di 27.2. Jangan memakai jarak yang sama lebih dari tiga gambar berturut-turut.
+- Tokoh pendamping dibedakan lewat rambut, kacamata atau topi, lalu warna baju.
+- Tempatnya sehari-hari, cerah, dan penuh benda yang masuk akal.
+- Thumbnail: satu kejadian mustahil yang langsung terbaca, wajah besar, dan tulisan paling banyak tiga kata atau tanpa tulisan.
+
+### 28.4 Memilih ide
+- Utamakan: kemampuan atau aturan aneh dalam hidup sehari-hari, dan kekuatan atau jati diri yang disembunyikan. Seri kampung aneh tetap ditolak pengguna (27.6).
+- Pakai kebiasaan orang Indonesia supaya berbeda dari channel luar.
+- Judul tetap mengikuti 27.6: langsung sebut kejadiannya.
+- Bila satu video ramai, usulkan lanjutan dengan pola yang sama tetapi masalah, tempat, dan kejutannya baru.
+
+### 28.5 Pemeriksaan naskah (sebelum ditunjukkan ke pengguna)
+- [ ] Aturan anehnya bisa diucapkan dalam satu kalimat
+- [ ] Tiap babak lebih kacau daripada babak sebelumnya
+- [ ] Ada pembalikan di sekitar tengah film
+- [ ] Minimal tiga benda ditanam dan semuanya dipanen
+- [ ] Tokoh melepas sesuatu demi orang lain
+- [ ] CTA menjadi bagian cerita
+- [ ] Kejutan terakhir baru dan lucu
+- [ ] Tidak ada kejadian, kalimat, atau tokoh yang sama dengan video TOI
