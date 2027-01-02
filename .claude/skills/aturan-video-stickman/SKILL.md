@@ -7,7 +7,7 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 **Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Pola cerita" (bagian 28 file lengkap) menang atas semuanya, lalu "PATOKAN UTAMA" (bagian 27), lalu "Permintaan terbaru" (bagian 26).
 
-Aturan lengkap (bagian 0-18 dan 24-33, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
+Aturan lengkap (bagian 0-18 dan 24-34, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
 
@@ -31,6 +31,9 @@ Gait, foot locking, counter rotation, overlapping action, additive lean, stride 
 
 ## Tokoh pendamping tidak boleh kembar (bagian 33, diminta Arke 2 Jan 2027, WAJIB)
 Hanya Arfiy yang tetap. Semua tokoh lain dibuat baru dari tema: beda kepala, rambut, tinggi, badan, baju, barang, dan cara berdiri (minimal lima dari tujuh). Tidak memakai ulang tokoh lama demi cepat, termasuk untuk gambar contoh. Uji siluet wajib dikirim.
+
+## Pakaian sesuai tempat dan kegiatan (bagian 34, diminta Arke 2 Jan 2027, WAJIB)
+Berlaku untuk semua tokoh, termasuk Arfiy. Sebelum tiap adegan, tentukan tempat, jam, cuaca, kegiatan, dan sempat ganti baju atau tidak; baju, alas kaki, dan barang mengikuti itu. Arfiy yang berganti tetap punya satu sentuhan merah bata. Salah kostum hanya boleh sebagai lelucon yang ditanggapi tokoh lain. Selalu sopan. Tabel tempat dan daftar periksa di bagian 34.
 
 ## Gerak tangan (bagian 32, diminta Arke 2 Jan 2027, WAJIB)
 Arm swing, arc, wrist lag, elbow control, hand shape, finger transition, reach, contact lock, grip fit, weight, two-hand coordination, gesture on beat, gesture hold, hand acting, release dan follow-through. Lengan tetap garis tipis dan jari tetap garis pendek. Satu kalimat paling banyak satu gestur besar; tangan tidak menutupi mata atau mulut saat bicara. Rincian dan daftar periksa di bagian 32.

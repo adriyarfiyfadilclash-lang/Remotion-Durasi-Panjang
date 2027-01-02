@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, bagian 31 gerak kaki dan tubuh, bagian 32 gerak tangan, dan bagian 33 tokoh pendamping yang tidak boleh kembar.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, bagian 31 gerak kaki dan tubuh, bagian 32 gerak tangan, bagian 33 tokoh pendamping yang tidak boleh kembar, dan bagian 34 pakaian sesuai tempat dan kegiatan.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1031,7 +1031,7 @@ Untuk cerita pengandaian (27.6), susunan ini menggantikan resep 27.4 nomor 2, 3,
 - CTA masuk ke dalam cerita sebagai lelucon (subscribe menambah sesuatu di dunia cerita). Letaknya boleh di awal atau tengah, tidak harus menjelang akhir; aturan letak di 24.3 dan 26.8 tidak dipakai lagi.
 
 ### 28.3 Gambar
-- **Satu baju khas Arfiy**: kemeja merah bata terbuka, kaus krem, celana biru tua. Ini baju bawaan di semua video dan thumbnail, supaya ia cepat dikenali. Ganti hanya bila cerita benar-benar memerlukannya (tidur, seragam, renang, acara resmi), dengan sentuhan merah bata; sesudah itu kembali ke baju khas. Ini mempersempit "pakaian mengikuti tema" di 26.7.
+- **Satu baju khas Arfiy**: kemeja merah bata terbuka, kaus krem, celana biru tua. Ini baju bawaan di semua video dan thumbnail, supaya ia cepat dikenali. Ganti hanya bila cerita benar-benar memerlukannya (tidur, seragam, renang, acara resmi), dengan sentuhan merah bata; sesudah itu kembali ke baju khas. Ini mempersempit "pakaian mengikuti tema" di 26.7. Kapan harus berganti ada di bagian 34, yang menang bila berbeda.
 - **Setengah badan** untuk bicara dan bereaksi, sehingga wajahnya besar dan terbaca di HP. **Badan utuh** untuk aksi, lelucon tubuh, dan memperkenalkan tempat. Ini mengganti "dekat hanya sebentar" dan ukuran 25-45% di 27.2. Jangan memakai jarak yang sama lebih dari tiga gambar berturut-turut.
 - Tokoh pendamping dibedakan lewat rambut, kacamata atau topi, lalu warna baju.
 - Tempatnya sehari-hari, cerah, dan penuh benda yang masuk akal.
@@ -1224,3 +1224,42 @@ Permintaan pengguna: "Sekarang karakter lainnya jangan terlihat sama demi mengej
 7. Tokoh latar di kerumunan boleh memakai rangka yang sama, asalkan kepala, rambut, tinggi, dan bajunya divariasikan dari seed dan tidak ada dua yang sama berdampingan.
 
 Contoh (menunggu persetujuan pengguna): `LembarSekolah` dan `ContohSekolah` di `src/stik/contoh/`, berisi kepala sekolah, ketua OSIS, siswi heboh, dan teman sebangku.
+
+## 34. Pakaian harus sesuai tempat dan kegiatan (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Sekarang pakaian harus menyesuaikan tema maksudnya itu ketika lagi di kamar mandi gak mungkin kan makai jas tolong buat di aturan". Rincian di bawah ditulis Claude. **Berlaku untuk semua tokoh, termasuk Arfiy.** Melengkapi 26.3; menang atas baju khas 28.3 bila bertentangan.
+
+### 34.1 Aturan
+1. Sebelum menggambar tiap adegan, jawab: **di mana, jam berapa, cuacanya apa, sedang apa, dan apakah ia sempat berganti baju?** Pakaian mengikuti jawabannya.
+2. **Uji masuk akal**: apakah orang sungguhan memakai ini di sini? Bila tidak, ganti.
+3. Yang disesuaikan bukan hanya baju, tetapi juga **alas kaki, tas, topi, kacamata, dan barang di tangan**. Di dalam rumah tanpa sepatu, tidur tanpa tas, di kamar mandi tanpa HP kecuali itu leluconnya.
+4. Arfiy memakai baju khasnya untuk kegiatan sehari-hari. Bila tempatnya tidak cocok, ia berganti, dengan **satu sentuhan merah bata** (handuk, garis celana, keliman). Kepala dan rambutnya tidak berubah.
+5. Tokoh lain juga berganti, dan tetap dikenali dari kepala, rambut, dan warna khasnya.
+6. **Salah kostum hanya boleh bila itu leluconnya**, dan tokoh lain harus bereaksi. Contoh: Ketua OSIS tetap berjas saat berenang karena terlalu resmi. Bila tidak ada yang bereaksi, itu kesalahan gambar.
+7. **Kesinambungan**: baju berganti hanya bila waktu atau tempat berganti dan ia sempat berganti. Orang yang mendadak terbangun tetap berbaju tidur. Baju basah, kotor, atau sobek tetap begitu sampai diganti.
+8. **Selalu sopan.** Adegan mandi diperlihatkan dari luar pintu, lewat suara air, atau kepala dari balik tirai. Di depan kamera tokoh memakai kaus dan celana, dengan handuk di bahu. Tidak ada tokoh tanpa baju, terutama anak dan remaja.
+
+### 34.2 Panduan
+| Tempat atau kegiatan | Cocok | Tidak cocok |
+|---|---|---|
+| Kamar mandi, sikat gigi | Kaus, celana pendek, handuk di bahu, sandal jepit | Jas, seragam lengkap, sepatu, tas |
+| Tidur, baru bangun | Kaus tidur atau piyama, tanpa alas kaki | Kemeja rapi, sepatu, tas |
+| Santai di rumah | Kaus, daster, sarung, sandal atau tanpa alas kaki | Jas, sepatu |
+| Dapur, memasak | Baju rumah, celemek, lengan digulung | Jas, gaun pesta |
+| Sekolah | Seragam sesuai hari, sepatu, ransel; guru berseragam dinas | Piyama, sandal jepit |
+| Olahraga | Kaus olahraga, celana olahraga, sepatu olahraga | Kemeja, rok panjang formal, tas selempang |
+| Renang, pantai | Baju renang tertutup atau kaus dan celana pendek, topi | Jas, sepatu kulit |
+| Hujan | Jas hujan, payung, sepatu bot, atau baju basah | Baju kering tanpa pelindung |
+| Kondangan, acara resmi | Batik, kebaya, jas, sepatu rapi | Kaus tidur, sandal jepit |
+| Masjid, pengajian | Baju koko, sarung, peci, mukena atau kerudung | Celana pendek |
+| Sawah, kebun, bengkel | Baju kerja lusuh, caping atau sarung tangan, sepatu bot | Baju putih rapi, jas |
+| Rumah sakit | Pasien berbaju pasien; dokter berjas putih | Baju pesta |
+| Gunung, malam dingin | Jaket, kupluk, celana panjang | Kaus tipis, celana pendek |
+
+Tempat yang tidak ada di tabel memakai pertanyaan 34.1 nomor 1. Seragam dan baju adat diperiksa dulu supaya tidak salah.
+
+### 34.3 Pemeriksaan
+- [ ] Daftar adegan punya kolom "baju" untuk tiap tokoh, lengkap dengan alas kaki dan barangnya
+- [ ] Tiap baju lolos uji masuk akal
+- [ ] Pergantian baju punya alasan dan waktu yang cukup
+- [ ] Salah kostum yang disengaja ditandai dan ada yang bereaksi
+- [ ] Semua baju ganti masuk ke lembar tokoh yang disetujui pengguna sebelum dianimasikan
