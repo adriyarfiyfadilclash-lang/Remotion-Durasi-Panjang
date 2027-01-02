@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, bagian 31 gerak kaki dan tubuh, dan bagian 32 gerak tangan.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, bagian 31 gerak kaki dan tubuh, bagian 32 gerak tangan, dan bagian 33 tokoh pendamping yang tidak boleh kembar.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1211,3 +1211,16 @@ Permintaan pengguna: "Sekarang untuk tangan juga", sesudah bagian 31. Daftar tek
 - [ ] Puncak gestur tepat di kata yang ditekan
 - [ ] Mata dan mulut tidak tertutup saat bicara
 - [ ] Kedua tangan tidak bercermin tanpa alasan
+
+## 33. Tokoh pendamping tidak boleh terlihat sama (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Sekarang karakter lainnya jangan terlihat sama demi mengejar kecepatan harus menyesuaikan tema kecuali pemeran utama" (salah ketik dirapikan). Rincian di bawah ditulis Claude. Memperkuat 25.1; bila berbeda, bagian ini yang dipakai.
+
+1. **Hanya Arfiy yang tetap.** Semua tokoh lain dibuat baru untuk tema tiap film. Dilarang memakai ulang tokoh film lama, termasuk untuk gambar contoh dan tokoh latar, walaupun lebih cepat. Pengecualian: cerita bersambung, atau pengguna meminta orang itu kembali.
+2. **Ganti baju atau warna bukan tokoh baru.** Tiap pendamping berbeda dari pendamping film lain dan dari teman satu filmnya di minimal **lima** dari tujuh hal: tinggi, lebar badan, bentuk kepala, rambut atau penutup kepala, jenis pakaian, barang khas, dan cara berdiri atau berjalan. Bentuk kepala dan rambut wajib termasuk.
+3. **Lahir dari tema.** Tulis dulu siapa dia, pekerjaannya, sifatnya, dan perannya di cerita; rupa dan barangnya mengikuti itu. Baju sesuai tempat, tetapi orang yang berseragam sama tetap dibedakan dari kepala, rambut, badan, dan cara memakainya.
+4. **Gambar baru bila perlu.** Bila pilihan rambut atau baju yang ada tidak cukup, buat bentuk baru di kode. Jangan memilih yang paling mirip demi cepat.
+5. **Gaya tetap terkunci** (0, 27.1, 31.1): kepala putih besar, tangan dan kaki garis hitam tipis, mata dan garis luar yang sama. Lengan baju boleh menutup pangkal garis tangan, tetapi tetap ramping.
+6. **Uji siluet wajib** untuk setiap film: semua tokoh, termasuk Arfiy, dihitamkan dan dijajarkan. Dua siluet yang tertukar berarti salah satunya digambar ulang. Kirim lembarnya ke pengguna dan tunggu persetujuan sebelum dianimasikan.
+7. Tokoh latar di kerumunan boleh memakai rangka yang sama, asalkan kepala, rambut, tinggi, dan bajunya divariasikan dari seed dan tidak ada dua yang sama berdampingan.
+
+Contoh (menunggu persetujuan pengguna): `LembarSekolah` dan `ContohSekolah` di `src/stik/contoh/`, berisi kepala sekolah, ketua OSIS, siswi heboh, dan teman sebangku.

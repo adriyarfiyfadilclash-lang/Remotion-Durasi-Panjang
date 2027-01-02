@@ -7,7 +7,7 @@ import { Alat, BARU, belakangBadan, busana, depanBadan, kepalaAtas, rambutBelaka
 import type { Jari as JariP, Pose as PoseP, Titik } from "./tipe";
 
 export type { Titik } from "./tipe";
-export type Jari = JariP | "dua";
+export type Jari = JariP | "dua" | "rapat";
 export type Pose = Omit<PoseP, "jari"> & { jari: [Jari, Jari] };
 export type Siapa = "jupri" | "karso" | "tito" | "ojek" | "pasar" | "ratna" | "broto" | "nisa" | "tamuA" | "tamuB" | "tamuC" | SiapaBaru;
 type C2 = CanvasRenderingContext2D;
@@ -89,12 +89,16 @@ export const lukis = (c: C2, siapa: Siapa, s: Pose, kananTerang: boolean) => {
   if (siapa === "jupri") { coret(TINTA, 0.085, [x - 0.16, 1.1 + y], [x, 1.0 + y], [x + 0.16, 1.1 + y]); coret("#7fb0c0", 0.06, [x - 0.16, 1.1 + y], [x, 1.0 + y], [x + 0.16, 1.1 + y]); }
   if (N) depanBadan(N, alat);
   const lengan = () => s.tangan.forEach((t0, i) => {
-    const d = i ? 1 : -1, bahu: Titik = [x + d * 0.17 * Math.min(1.15, L), 1.02 + y], [siku, t] = sendi(bahu, t0, 0.225, d); anggota(bahu, siku, t);
+    const d = i ? 1 : -1, bahu: Titik = [x + d * 0.17 * Math.min(1.15, L), 1.02 + y], [siku, t] = sendi(bahu, t0, 0.225, s.jari[i] === "rapat" && t0[1] > bahu[1] + 0.15 ? -d : d /* hormat: siku keluar, wajah tidak tertutup */); anggota(bahu, siku, t);
+    // Lengan baju menutup pangkal garis tangan; garisnya sendiri tidak berubah
+    if (N?.lengan) { const [w, pj] = N.lengan, campur = (a: Titik, b: Titik, p: number): Titik => [a[0] + (b[0] - a[0]) * p, a[1] + (b[1] - a[1]) * p], jalur: Titik[] = pj > 1 ? [bahu, siku, campur(siku, t, (pj - 1) * 0.78)] : [bahu, campur(bahu, siku, pj)], ujung = jalur[jalur.length - 1], asal = jalur[jalur.length - 2], n = Math.hypot(ujung[0] - asal[0], ujung[1] - asal[1]) || 1, e: Titik = [(ujung[0] - asal[0]) / n, (ujung[1] - asal[1]) / n];
+      const garis = (warna: string, tebal: number) => { c.beginPath(); jalur.forEach((q, j) => (j ? c.lineTo(...q) : c.moveTo(...q))); c.lineCap = "round"; c.lineWidth = tebal; c.strokeStyle = warna; c.stroke(); };
+      garis(TINTA, 0.094); garis(w, 0.056); coret(TINTA, 0.014, [ujung[0] - e[0] * 0.012 - e[1] * 0.032, ujung[1] - e[1] * 0.012 + e[0] * 0.032], [ujung[0] - e[0] * 0.012 + e[1] * 0.032, ujung[1] - e[1] * 0.012 - e[0] * 0.032]); }
     if (siapa === "karso" && i === 0) for (const q of [0.12, 0.2]) { bulat(t[0] + (siku[0] - t[0]) * q, t[1] + (siku[1] - t[1]) * q, 0.022, 0.022); isi("#9c6a35", 0.01); }
     if (siapa === "ratna" && i === 1) { bulat(t[0] + (siku[0] - t[0]) * 0.2, t[1] + (siku[1] - t[1]) * 0.2, 0.028, 0.028); isi("#e6b83c", 0.012); }
     if (N?.tambah?.includes("sarungTangan")) { bulat(t[0], t[1], 0.075, 0.085); isi(N.warna!, 0.022); return; }
     const rx = Math.atan2(t[1] - siku[1], t[0] - siku[0]); bulat(t[0], t[1], 0.034, 0.034); c.fillStyle = TINTA; c.fill();
-    const jr = s.jari[i], sudut = jr === "buka" ? [-0.75, -0.25, 0.25, 0.75] : jr === "dua" ? [-0.22, 0.22] : jr === "tunjuk" ? [0] : [-0.5, 0.5], pj = jr === "buka" ? 0.085 : jr === "tunjuk" || jr === "dua" ? 0.12 : 0.045;
+    const jr = s.jari[i], sudut = jr === "buka" ? [-0.75, -0.25, 0.25, 0.75] : jr === "dua" ? [-0.22, 0.22] : jr === "rapat" ? [-0.16, -0.05, 0.06, 0.17] : jr === "tunjuk" ? [0] : [-0.5, 0.5], pj = jr === "buka" ? 0.085 : jr === "tunjuk" || jr === "dua" || jr === "rapat" ? 0.12 : 0.045;
     sudut.forEach((q) => coret(TINTA, 0.019, t, [t[0] + Math.cos(rx + q) * pj, t[1] + Math.sin(rx + q) * pj]));
     if (jr === "buka") coret(TINTA, 0.019, t, [t[0] + Math.cos(rx + d * 1.5) * 0.06, t[1] + Math.sin(rx + d * 1.5) * 0.06]);
   });

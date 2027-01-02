@@ -8,12 +8,13 @@ import { Olah, PantulanLangit, Pencahayaan, useCahaya } from "../../LightingSyst
 import { acak, BayanganSentuh, Kabel, kanvas } from "../kampung/bahan";
 import { Mangga } from "../kampung/tanaman";
 import { huruf } from "../KlipStik";
-import { K, Ktx, O, V3 } from "../kosong/mesin";
+import type { Kuas } from "../kosong/Hewan";
+import { K, Ktx, O, Pose, V3 } from "../kosong/mesin";
 import { useTungguDunia } from "../tunggu";
 import { Genangan } from "./Genangan";
 
 const MATA: V3 = [0.25, 1.5, 7.6], KE: V3 = [0.1, 0.62, -3], FOV = 38;
-const KTX: K = { g: 0, n: 30, f: 0, p: 0, t: () => 0, mata: MATA, dialog: [] };
+const KTX: K = { g: 0, n: 30, f: 24, p: 0, t: () => 0, mata: MATA, dialog: [] };
 const derau = (x: number, z: number, s = 0) => { const i = Math.floor(x), j = Math.floor(z), a = x - i, b = z - j, p = a * a * (3 - 2 * a), q = b * b * (3 - 2 * b), h = (m: number, n: number) => acak(m * 1.37 + n * 57.31 + s * 13.7); return (h(i, j) * (1 - p) + h(i + 1, j) * p) * (1 - q) + (h(i, j + 1) * (1 - p) + h(i + 1, j + 1) * p) * q; };
 const fbm = (x: number, z: number, s = 0) => [1, 2.1, 4.3, 8.7].reduce((t, k, i) => t + derau(x * k, z * k, s + i) * 0.5 ** (i + 1), 0) / 0.94;
 const halus = (a: number, b: number, x: number) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -147,6 +148,9 @@ const DaunGugur: React.FC = () => {
 const Kamera: React.FC = () => { const k = useThree((x) => x.camera) as THREE.PerspectiveCamera; k.position.set(...MATA); k.fov = FOV; k.lookAt(...KE); k.updateProjectionMatrix(); k.updateMatrixWorld(); return null; };
 const Pantul: React.FC = () => <PantulanLangit k={useCahaya()} kuat={0.62} />;
 const Lukis: React.FC<{ selesai: (f: number) => void }> = ({ selesai }) => { const f = useCurrentFrame(), advance = useThree((s) => s.advance); useLayoutEffect(() => { advance(f); selesai(f); }); return null; };
+/** HP yang dipakai merekam, dan buku yang dipeluk. */
+const hp = (k: Kuas, p: Pose) => { const [x, y] = p.tangan[1]; k.pipa("#1d2230", 0.1, [x - 0.02, y + 0.01], [x + 0.0, y + 0.16]); k.pipa("#7fc4e8", 0.055, [x - 0.018, y + 0.03], [x - 0.002, y + 0.14]); };
+const buku = (k: Kuas) => { k.pipa("#c9503f", 0.16, [-0.07, 0.8], [0.07, 0.8]); k.pipa("#fff3d8", 0.03, [-0.05, 0.83], [0.05, 0.83]); };
 const KAKI: V3 = [-0.3, 0, 1.75];
 const Dunia: React.FC = () => {
   const [tanah, air] = useMemo(() => [petak(false), petak(true)], []), pagar = useMemo(() => Array.from({ length: 34 }, (_, i) => [-9 + i * 0.55 + acak(i) * 0.2, 0, -14 - acak(i * 3) * 1.5, 3.4 + acak(i * 5) * 2.6]), []);
@@ -162,8 +166,10 @@ export const ContohSekolah: React.FC = () => {
     <ThreeCanvas width={width} height={height} shadows frameloop="never" camera={{ fov: FOV, near: 0.1, far: 400 }} gl={{ antialias: false, preserveDrawingBuffer: true }}>
       <Pencahayaan jam={16.3} nyata luas={9.5} pusat={[0, 0, -1]} hadap={-0.9}><Ktx.Provider value={KTX}>
         <Kamera /><Dunia />
-        <O s="sari" x={-2.25} z={0.9} o={{ kepala: [0.45, 0.05], mata: [0.8, 0], alis: 1, mulut: 0.75, kaget: 0.6, tangan: [[-0.3, 0.72], [0.2, 1.06]], jari: ["buka", "buka"], kaki: [[-0.13, 0], [0.14, 0]] }} />
-        <O s="satpam" x={2.05} z={0.7} o={{ kepala: [-0.4, 0.05], mata: [-0.7, 0], alis: 0.4, senyum: 0.1, tangan: [[-0.26, 0.64], [0.27, 1.43]], jari: ["genggam", "dua"], kaki: [[-0.1, 0], [0.1, 0]] }} />
+        <O s="bayu" x={-1.85} z={-1.1} o={{ kepala: [0.5, 0], mata: [0.85, 0], senyum: -0.12, alis: 0.1, tangan: [[-0.17, 0.8], [0.17, 0.82]], kaki: [[-0.09, 0], [0.09, 0]] }} gambar={buku} />
+        <O s="mira" x={-2.1} z={1.0} o={{ kepala: [0.45, 0.05], mata: [0.8, 0], alis: 1, mulut: 0.85, senyum: 0.8, tangan: [[-0.45, 0.96], [0.5, 1.12]], jari: ["buka", "genggam"], kaki: [[-0.13, 0], [0.14, 0.03]] }} gambar={hp} />
+        <O s="danu" x={2.95} z={0.1} o={{ kepala: [-0.35, 0.1], mata: [-0.75, 0], alis: 0.5, alisMiring: -0.3, senyum: 0, tangan: [[-0.24, 0.62], [0.225, 1.36]], jari: ["rapat", "rapat"], kaki: [[-0.06, 0], [0.06, 0]] }} />
+        <O s="kepsek" x={1.55} z={0.95} o={{ condong: -0.09, kepala: [-0.5, -0.25], mata: [-0.8, 0], alis: 1, alisMiring: 0.4, senyum: 1, mulut: 0.4, tangan: [[-0.11, 0.8], [-0.03, 0.8]], jari: ["rapat", "rapat"], kaki: [[-0.1, 0], [0.1, 0]] }} />
         <O s="arfiy" x={KAKI[0]} z={KAKI[2]} o={{ condong: 0.05, kepala: [0.28, 0], mata: [0.75, 0.1], alis: 0.7, alisMiring: 0.5, senyum: -0.1, mulut: 0.35, keringat: 0.8, kaki: [[-0.27, 0.05], [0.24, 0]], tangan: [[-0.5, 1.0], [0.53, 1.1]], jari: ["buka", "buka"] }} />
         <Pantul /><Olah fokus={4.9} kabur={3.2} ao={0.75} pendar={0.34} warnaKuat={1.08} rinci={1} /><Lukis selesai={selesai} />
       </Ktx.Provider></Pencahayaan>
