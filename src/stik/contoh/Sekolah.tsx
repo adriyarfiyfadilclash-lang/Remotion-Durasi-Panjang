@@ -19,7 +19,7 @@ const derau = (x: number, z: number, s = 0) => { const i = Math.floor(x), j = Ma
 const fbm = (x: number, z: number, s = 0) => [1, 2.1, 4.3, 8.7].reduce((t, k, i) => t + derau(x * k, z * k, s + i) * 0.5 ** (i + 1), 0) / 0.94;
 const halus = (a: number, b: number, x: number) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 // Cekungan: x, z, jari-jari x, jari-jari z, dalam
-const CEKUNG: number[][] = [[0.15, 2.95, 2.75, 1.6, 0.085], [3.5, 1.6, 1.3, 0.5, 0.06], [-3.5, 1.5, 1.35, 0.65, 0.06], [0.6, -1.9, 2.3, 0.55, 0.055], [-4.4, -2.1, 1.4, 0.4, 0.05], [4.9, -1.4, 1.2, 0.4, 0.05]];
+const CEKUNG: number[][] = [[0.15, 2.95, 2.75, 1.6, 0.085], [0.2, 1.85, 1.75, 0.62, 0.075], [3.5, 1.6, 1.3, 0.5, 0.06], [-3.5, 1.5, 1.35, 0.65, 0.06], [0.6, -1.9, 2.3, 0.55, 0.055], [-4.4, -2.1, 1.4, 0.4, 0.05], [4.9, -1.4, 1.2, 0.4, 0.05]];
 /** Tinggi tanah. Di bawah 0 terisi air; petak bunga di depan selasar menggunung. */
 const tinggi = (x: number, z: number) => {
   let h = 0.016 + (fbm(x * 0.5, z * 0.5) - 0.5) * 0.03;
@@ -130,11 +130,11 @@ const Berkas: React.FC = () => {
   return <>{[[-2.9, -2.6, 1.0, 0.30], [-1.5, -3.2, 0.7, 0.24], [0.3, -3.6, 1.2, 0.2], [2.3, -3.9, 0.8, 0.16]].map(([x, z, l, o], i) => <mesh key={i} position={[x, 2.7, z]} rotation={[0, 0, -sudut]} renderOrder={4}><planeGeometry args={[l, 7.5]} /><meshBasicMaterial map={t} color="#ffd89a" transparent opacity={o} blending={THREE.AdditiveBlending} depthWrite={false} fog={false} toneMapped={false} /></mesh>)}</>;
 };
 /** Butiran: percikan langkah, tetes dari talang, dan debu cahaya; semua dari seed dan nomor frame. */
-const Butiran: React.FC<{ kaki: V3 }> = ({ kaki }) => {
-  const f = useCurrentFrame() / 30, N = 54, T = 70, D = 130;
+const Butiran: React.FC<{ kaki: V3; /** Detik sesudah mendarat; tanpa ini percikannya beku (gambar diam). */ tp?: number }> = ({ kaki, tp }) => {
+  const f = useCurrentFrame() / 30, N = 110, T = 70, D = 130;
   const [air, debu] = useMemo(() => [new THREE.InstancedMesh(new THREE.SphereGeometry(1, 8, 6), new THREE.MeshStandardMaterial({ color: "#dfeaf2", roughness: 0.05, metalness: 0.1, emissive: "#8fa3b5", emissiveIntensity: 0.25 }), N + T), new THREE.InstancedMesh(new THREE.SphereGeometry(1, 6, 5), new THREE.MeshBasicMaterial({ color: "#fff0c4", transparent: true, opacity: 0.55, fog: false }), D)], []);
   useLayoutEffect(() => { const o = new THREE.Object3D();
-    for (let i = 0; i < N; i++) { const a = acak(i * 3 + 2) * 6.283, v = 0.5 + acak(i * 5) * 1.1, u = 0.1 + acak(i * 7) * 0.14, vy = 1.3 + acak(i * 11) * 1.5, y = vy * u - 4.9 * u * u; o.position.set(kaki[0] + Math.cos(a) * v * u * 1.5, Math.max(0.01, y), kaki[2] + Math.sin(a) * v * u); o.rotation.set(0, 0, -Math.cos(a) * 0.5); const r = 0.003 + acak(i * 13) ** 2 * 0.009; o.scale.set(r, r * 1.9, r); o.updateMatrix(); air.setMatrixAt(i, o.matrix); }
+    for (let i = 0; i < N; i++) { if (tp !== undefined || i >= 54) { const a = acak(i * 3 + 2) * 6.283, v = 0.35 + acak(i * 5) * 1.5, vy = 1.4 + acak(i * 11) ** 1.5 * 2.9, u = tp ?? -1, y = vy * u - 4.9 * u * u, r = u <= 0 || y < 0 ? 0 : 0.006 + acak(i * 13) ** 2 * 0.016; o.position.set(kaki[0] + Math.cos(a) * (0.1 + v * u), Math.max(0, y), kaki[2] + Math.sin(a) * (0.08 + v * u * 0.7)); o.rotation.set(0, 0, -Math.cos(a) * 0.5); o.scale.set(r, r * 1.7, r); o.updateMatrix(); air.setMatrixAt(i, o.matrix); continue; } const a = acak(i * 3 + 2) * 6.283, v = 0.5 + acak(i * 5) * 1.1, u = 0.1 + acak(i * 7) * 0.14, vy = 1.3 + acak(i * 11) * 1.5, y = vy * u - 4.9 * u * u; o.position.set(kaki[0] + Math.cos(a) * v * u * 1.5, Math.max(0.01, y), kaki[2] + Math.sin(a) * v * u); o.rotation.set(0, 0, -Math.cos(a) * 0.5); const r = 0.003 + acak(i * 13) ** 2 * 0.009; o.scale.set(r, r * 1.9, r); o.updateMatrix(); air.setMatrixAt(i, o.matrix); }
     for (let i = 0; i < T; i++) { const p = (acak(i * 17) + f * 1.1) % 1; o.position.set((acak(i * 19) - 0.5) * 16, 3.1 - 3.1 * p * p, -4.3 + acak(i * 23) * 0.06); o.rotation.set(0, 0, 0); o.scale.set(0.008, 0.02 + 0.06 * p, 0.008); o.updateMatrix(); air.setMatrixAt(N + i, o.matrix); }
     for (let i = 0; i < D; i++) { o.position.set((acak(i * 29) - 0.5) * 9 + Math.sin(f * 0.4 + i) * 0.1, 0.3 + acak(i * 31) * 3.3, -3.5 + acak(i * 37) * 6); o.scale.setScalar(0.004 + acak(i * 41) ** 3 * 0.011); o.updateMatrix(); debu.setMatrixAt(i, o.matrix); }
     air.instanceMatrix.needsUpdate = debu.instanceMatrix.needsUpdate = true; });
@@ -149,14 +149,14 @@ const Kamera: React.FC = () => { const k = useThree((x) => x.camera) as THREE.Pe
 const Pantul: React.FC = () => <PantulanLangit k={useCahaya()} kuat={0.62} />;
 const Lukis: React.FC<{ selesai: (f: number) => void }> = ({ selesai }) => { const f = useCurrentFrame(), advance = useThree((s) => s.advance); useLayoutEffect(() => { advance(f); selesai(f); }); return null; };
 /** HP yang dipakai merekam, dan buku yang dipeluk. */
-const hp = (k: Kuas, p: Pose) => { const [x, y] = p.tangan[1]; k.pipa("#1d2230", 0.1, [x - 0.02, y + 0.01], [x + 0.0, y + 0.16]); k.pipa("#7fc4e8", 0.055, [x - 0.018, y + 0.03], [x - 0.002, y + 0.14]); };
-const buku = (k: Kuas) => { k.pipa("#c9503f", 0.16, [-0.07, 0.8], [0.07, 0.8]); k.pipa("#fff3d8", 0.03, [-0.05, 0.83], [0.05, 0.83]); };
+export const hp = (k: Kuas, p: Pose) => { const [x, y] = p.tangan[1]; k.pipa("#1d2230", 0.1, [x - 0.02, y + 0.01], [x + 0.0, y + 0.16]); k.pipa("#7fc4e8", 0.055, [x - 0.018, y + 0.03], [x - 0.002, y + 0.14]); };
+export const buku = (k: Kuas) => { k.pipa("#c9503f", 0.16, [-0.07, 0.8], [0.07, 0.8]); k.pipa("#fff3d8", 0.03, [-0.05, 0.83], [0.05, 0.83]); };
 const KAKI: V3 = [-0.3, 0, 1.75];
-const Dunia: React.FC = () => {
+export const Dunia: React.FC<{ kaki?: V3; tp?: number; cincin?: [number, number, number][] }> = ({ kaki = [KAKI[0] + 0.24, 0, KAKI[2] + 0.02], tp, cincin = [[KAKI[0] + 0.24, KAKI[2] + 0.05, 0.3], [1.25, 3.1, 0.16], [-1.2, 2.9, 0.1]] }) => {
   const [tanah, air] = useMemo(() => [petak(false), petak(true)], []), pagar = useMemo(() => Array.from({ length: 34 }, (_, i) => [-9 + i * 0.55 + acak(i) * 0.2, 0, -14 - acak(i * 3) * 1.5, 3.4 + acak(i * 5) * 2.6]), []);
-  return <><Tanah g={tanah} /><Genangan bentuk={air} cincin={[[KAKI[0] + 0.24, KAKI[2] + 0.05, 0.3], [1.25, 3.1, 0.16], [-1.2, 2.9, 0.1]]} /><Gedung /><Bunga /><Semak titik={pagar} warna={["#4f8044", "#5f9048", "#457448"]} />
+  return <><Tanah g={tanah} /><Genangan bentuk={air} cincin={cincin} /><Gedung /><Bunga /><Semak titik={pagar} warna={["#4f8044", "#5f9048", "#457448"]} />
     <Mangga pos={[-4.7, 0, -1.9]} s={0.82} benih={4} warna="#7fa63f" /><Kotak p={[-4.7, 0.16, -1.9]} u={[1.5, 0.34, 1.5]} w="#e4d8bf" /><BayanganSentuh pos={[-4.7, 0.03, -1.9]} uk={[2.3, 2.3]} kuat={0.6} /><group position={[3.55, 0, -3.3]} scale={0.7}><Bendera pos={[0, 0, 0]} /></group>
-    <Kabel a={[-9, 5.4, -4]} b={[9, 5.9, -5.5]} turun={0.5} /><DaunGugur /><Berkas /><Butiran kaki={[KAKI[0] + 0.24, 0, KAKI[2] + 0.02]} /></>;
+    <Kabel a={[-9, 5.4, -4]} b={[9, 5.9, -5.5]} turun={0.5} /><DaunGugur /><Berkas /><Butiran kaki={kaki} tp={tp} /></>;
 };
 export const ContohSekolah: React.FC = () => {
   const { width, height } = useVideoConfig(), selesai = useTungguDunia(), [h] = useState(() => delayRender("huruf")), [siap, setSiap] = useState(false);

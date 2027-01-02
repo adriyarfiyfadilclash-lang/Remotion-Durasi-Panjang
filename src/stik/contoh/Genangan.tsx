@@ -13,7 +13,7 @@ void main(){
   float isi=smoothstep(0.,.022,vD);
   vec2 r=(texture2D(derau,vW.xz*vec2(.10,.16)+vec2(t*.008,t*.005),1.5).gb+texture2D(derau,vW.xz*vec2(.19,.31)-vec2(t*.006,t*.009),1.5).gb-1.)*.9;
   // Cincin riak di tempat kaki atau tetes air menyentuh genangan
-  for(int i=0;i<3;i++){ vec2 d=vW.xz-cincin[i].xy; float j=length(d),R=cincin[i].z; r+=normalize(d+1e-5)*sin((j-R)*46.)*exp(-abs(j-R)*7.)*.55*step(.01,R); }
+  for(int i=0;i<3;i++){ vec2 d=vW.xz-cincin[i].xy; float j=length(d),R=cincin[i].z; r+=normalize(d+1e-5)*sin((j-R)*46.)*exp(-abs(j-R)*7.)*.55*exp(-max(R-.3,0.)*1.9)*step(.01,R); }
   float jauh=length(cameraPosition-vW); vec3 v=(cameraPosition-vW)/jauh; vec2 u=vP.xy/vP.w*.5+.5;
   vec2 g=vec2(r.x,r.y)*(.021/(1.+jauh*.06));
   vec3 c=vec3(0.); float s=0.;
@@ -26,7 +26,7 @@ void main(){
 }`;
 
 /** `bentuk` = petak tanah datar di y 0 dengan atribut \`dalam\` (meter di bawah muka air; negatif = kering). Tanah diberi nama "tanah" supaya tidak ikut terpantul. */
-export const Genangan: React.FC<{ bentuk: THREE.BufferGeometry; cincin?: [number, number, number][]; rinci?: number }> = ({ bentuk, cincin = [], rinci = 0.75 }) => {
+export const Genangan: React.FC<{ bentuk: THREE.BufferGeometry; cincin?: [number, number, number][]; rinci?: number }> = ({ bentuk, cincin = [], rinci = 0.55 }) => {
   const f = useCurrentFrame(), size = useThree((s) => s.size);
   const a = useMemo(() => {
     const rt = new THREE.WebGLRenderTarget(Math.round(size.width * rinci), Math.round(size.height * rinci), { samples: 4, colorSpace: THREE.SRGBColorSpace });
@@ -44,7 +44,8 @@ export const Genangan: React.FC<{ bentuk: THREE.BufferGeometry; cincin?: [number
     a.m.uniforms.cermin.value.multiplyMatrices(k.projectionMatrix, k.matrixWorldInverse);
     const tutup: THREE.Object3D[] = [];
     scene.traverse((o) => { if (o.visible && o.name === "tanah") { tutup.push(o); o.visible = false; } });
-    gl.setRenderTarget(a.rt); gl.clear(); gl.render(scene, k); gl.setRenderTarget(null);
+    // Peta bayangan cukup digambar sekali: dipakai pantulan, lalu dipakai lagi oleh gambar utama
+    gl.shadowMap.autoUpdate = true; gl.setRenderTarget(a.rt); gl.clear(); gl.render(scene, k); gl.setRenderTarget(null); gl.shadowMap.autoUpdate = false;
     tutup.forEach((o) => { o.visible = true; });
   }, 0.5);
   return <mesh name="tanah" geometry={bentuk} material={a.m} renderOrder={2} frustumCulled={false} />;
