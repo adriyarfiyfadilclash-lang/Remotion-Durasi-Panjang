@@ -12,6 +12,7 @@ import { FILM } from "./film/jamFilm";
 import { FilmKosong } from "./stik/kosong/FilmKosong";
 import { SampulKosong } from "./stik/kosong/Sampul";
 import { FILM as KOSONG } from "./stik/kosong/film";
+import { ContohSekolah } from "./stik/contoh/Sekolah";
 import tes from "./data/tes.json";
 
 const FPS = 30;
@@ -27,6 +28,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="KosongOrang" component={KosongOrang} width={1920} height={1080} />
     <Still id="KosongHewan" component={KosongHewan} width={1920} height={1080} />
     <Still id="SampulKosong" component={SampulKosong} width={1920} height={1080} defaultProps={{}} />
+    <Still id="ContohSekolah" component={ContohSekolah} width={1920} height={1080} />
     <Still id="KosongHook" component={KosongHook} width={1920} height={1080} />
     <Still id="KosongSiluet" component={KosongSiluet} width={1920} height={1080} />
     <Still id="Sampul" component={Sampul} width={1920} height={1080} />

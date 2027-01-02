@@ -1056,7 +1056,7 @@ Untuk cerita pengandaian (27.6), susunan ini menggantikan resep 27.4 nomor 2, 3,
 ## 29. Dua puluh teknik latar 3D (permintaan pengguna, 2 Jan 2027)
 Permintaan pengguna: "Tambah ini di aturan dan jangan render dulu", lalu daftar lengkap di 29.1. Isi tiap nomor di 29.1 dan butir "Cek" adalah kata pengguna; 29.2 sampai 29.4 ditulis Claude sesudah membaca kode, dan boleh diubah. Melengkapi bagian 17 dan 18. Berlaku untuk **dunia 3D saja**; tokoh tetap 2D datar (27.1).
 
-**Semua render ditahan**, termasuk gambar uji, sampai pengguna menyuruh dengan jelas. Gerbang suara dan render (24.7, 26.9) tetap berlaku sesudah itu.
+**Semua render ditahan**, termasuk gambar uji, sampai pengguna menyuruh dengan jelas. Satu gambar uji (`ContohSekolah`) diminta pengguna dengan "Coba render contoh gambar" (2 Jan 2027); izin itu hanya untuk gambar contoh, bukan film. Gerbang suara dan render (24.7, 26.9) tetap berlaku sesudah itu.
 
 ### 29.1 Daftar teknik
 1. **Displacement**: tanah, batu, jalan, atap punya tonjolan nyata (displacementMap atau geser verteks).
@@ -1097,7 +1097,8 @@ Permintaan pengguna: "Tambah ini di aturan dan jangan render dulu", lalu daftar 
 |---|---|
 | Ada | 2, 4, 10 (pendar di `src/LightingSystem/Olah.tsx`), 12, 14, 15, 18 |
 | Sebagian | 1 dan 11 (bentuk baru digerakkan di beberapa benda, belum untuk tanah dan jalan), 3, 5 (belum melembut menurut jarak), 6 (daun saja), 9 dan 17 (kabut jarak dan berkas cahaya di `CahayaLangit.ts`), 13, 16, 19 (tersebar per adegan), 20 (kepekatan warna ada, penyelarasan per tempat dan waktu belum) |
-| Belum ada | 7, 8 |
+| Baru dibuat untuk gambar uji, belum disetujui pengguna | 7 dan 8 untuk genangan (`src/stik/contoh/Genangan.tsx`), 13 untuk semak alpha-cut, 1 dan 11 untuk paving (`src/stik/contoh/Sekolah.tsx`) |
+| Belum ada | 8 untuk kain dan daun |
 
 ### 29.4 Urutan kerja sesudah pengguna mengizinkan
 1. Buat 7 dan 8, lalu lengkapi yang masih sebagian, mulai dari yang dipakai film berikutnya.
