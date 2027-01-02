@@ -7,7 +7,7 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 **Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Pola cerita" (bagian 28 file lengkap) menang atas semuanya, lalu "PATOKAN UTAMA" (bagian 27), lalu "Permintaan terbaru" (bagian 26).
 
-Aturan lengkap (bagian 0-18 dan 24-31, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
+Aturan lengkap (bagian 0-18 dan 24-32, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
 
@@ -28,6 +28,9 @@ Displacement, procedural texture, alpha-cut foliage, instancing, soft shadow, su
 
 ## Gerak kaki dan tubuh (bagian 31, diminta Arke 2 Jan 2027, WAJIB)
 Gait, foot locking, counter rotation, overlapping action, additive lean, stride warping, anticipation, hang time, landing recovery, motion warping, surface normal, hand IK, inertialization, kinetic chain, active ragdoll. **Gaya dan bentuk tokoh tidak berubah**; yang diperbaiki hanya geraknya, di titik sendi 2D. Cara pakai, status kode, dan daftar periksa di bagian 31.
+
+## Gerak tangan (bagian 32, diminta Arke 2 Jan 2027, WAJIB)
+Arm swing, arc, wrist lag, elbow control, hand shape, finger transition, reach, contact lock, grip fit, weight, two-hand coordination, gesture on beat, gesture hold, hand acting, release dan follow-through. Lengan tetap garis tipis dan jari tetap garis pendek. Satu kalimat paling banyak satu gestur besar; tangan tidak menutupi mata atau mulut saat bicara. Rincian dan daftar periksa di bagian 32.
 **Semua render ditahan**, termasuk gambar uji, sampai Arke menyuruh dengan jelas.
 
 ## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, menang atas semua kecuali bagian 28)

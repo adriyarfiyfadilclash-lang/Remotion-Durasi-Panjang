@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, dan bagian 31 gerak kaki dan tubuh.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, bagian 31 gerak kaki dan tubuh, dan bagian 32 gerak tangan.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1169,3 +1169,44 @@ Permintaan pengguna: "Saran untuk gerakan kaki", lalu lima belas nama teknik di 
 - [ ] Tangan menempel pada benda selama dipegang
 - [ ] Cara jalan tiap tokoh bisa dibedakan dari siluetnya
 - [ ] Diperiksa dari rangkaian gambar berurutan, bukan satu gambar
+
+## 32. Lima belas teknik gerak tangan (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Sekarang untuk tangan juga", sesudah bagian 31. Daftar tekniknya **usulan Claude**, jadi boleh diubah pengguna. Gaya terkunci di 31.1 berlaku penuh: lengan tetap garis hitam tipis, telapak tetap titik kecil, jari tetap garis pendek hitam. Tidak ada tangan berdaging, kuku, atau sarung tangan putih kartun. Render tetap ditahan (29).
+
+### 32.1 Teknik
+| No | Teknik | Aturan pakai | Status kode |
+|---|---|---|---|
+| 1 | Arm swing | Ayunan lengan dari bahu, berlawanan dengan kaki; kecil saat santai, siku menekuk saat lari, hilang saat membawa barang atau ketakutan | Sebagian: ayunan sederhana |
+| 2 | Arc | Tangan bergerak melengkung, bukan lurus, kecuali pukulan atau gerak robot yang memang lucu | Belum ada |
+| 3 | Wrist lag | Lengan jalan dulu, telapak dan jari menyusul sedikit, lalu berhenti belakangan | Belum ada |
+| 4 | Elbow control | Siku menekuk ke arah wajar, tidak berbalik tiba-tiba, tidak menembus badan | Sebagian: arah siku tetap per sisi |
+| 5 | Hand shape | Bentuk jari dipilih dari arti: buka, genggam, tunjuk, dua, lalu ditambah jempol, rapat, cubit, pegang, dan memohon | Sebagian: empat bentuk pertama ada |
+| 6 | Finger transition | Jari membuka dan menutup bertahap minimal 2 gambar, tidak berganti bentuk mendadak | Belum ada |
+| 7 | Reach | Mata melihat benda dulu, lalu badan, lalu tangan; jari membuka sebelum sampai | Dibuat manual per adegan |
+| 8 | Contact lock | Sejak disentuh sampai dilepas, tangan menempel di titik pegang benda, walau badan atau kamera bergerak | Belum ada |
+| 9 | Grip fit | Jari menyesuaikan benda: gagang digenggam, kertas dicubit, piring ditopang dari bawah | Belum ada |
+| 10 | Weight | Benda berat membuat bahu turun, lengan lurus, dan badan condong melawan; benda ringan bergerak lincah | Belum ada |
+| 11 | Two-hand coordination | Dua tangan pada satu benda bergerak sebagai satu kesatuan; di luar itu kanan dan kiri tidak bercermin | Dibuat manual per adegan |
+| 12 | Gesture on beat | Puncak gerak tangan jatuh tepat pada kata yang ditekan, lalu tahan sebentar | Sebagian: tangan naik sedikit ikut keras suara |
+| 13 | Gesture hold | Sesudah gestur, tangan diam atau turun pelan; tidak terus bergoyang selama bicara | Belum ada |
+| 14 | Hand acting | Emosi terlihat di tangan: gemetar, meremas ujung baju, menggaruk kepala, menyembunyikan tangan, mengusap keringat | Dibuat manual per adegan |
+| 15 | Release dan follow-through | Saat melempar atau melepas, benda lepas di titik tercepat dan tangan meneruskan lengkungnya | Belum ada |
+
+### 32.2 Cara memakai
+- **Dasar setiap gerak tangan**: 2, 3, 4, dan 6. Nomor 7 sampai 11 dipakai setiap kali memegang benda. Nomor 12 dan 13 dipakai saat bicara.
+- Satu kalimat paling banyak satu gestur besar. Kalimat datar boleh tanpa gestur, karena tangan yang diam membuat gestur berikutnya terbaca.
+- Tangan tidak menutupi mata atau mulut saat tokoh bicara, kecuali itu leluconnya (menutup mulut karena keceplosan).
+- Gestur terbaca dari siluet: tangan berada di luar garis badan, bukan di depan baju yang ramai. Ini penting karena lengannya tipis dan banyak gambar setengah badan (28.3).
+- Arfiy punya dua kebiasaan tangan yang tetap: mengangkat telapak tanda "tenang" saat menyanggupi, dan menggaruk belakang kepala saat sadar salah (usulan Claude, boleh diubah). Jangan dipakai lebih dari tiga kali per video. Tokoh lain tidak memakai kebiasaan ini.
+- Gestur yang sama tidak diulang persis oleh satu tokoh dalam 10 detik (14). Hindari gestur yang dianggap kasar di Indonesia, termasuk menunjuk orang tua dengan telunjuk; pakai telapak terbuka atau jempol.
+- Gerak tangan dan kaki yang terjadi bersama mengikuti urutan tenaga di 31 nomor 14.
+- Dihitung dari nomor frame seperti 31.3, sehingga hasil tiap potongan render selalu sama.
+
+### 32.3 Pemeriksaan
+- [ ] Bentuk lengan, telapak, dan jari sama dengan gaya acuan
+- [ ] Panjang lengan tidak berubah; siku tidak berbalik mendadak
+- [ ] Tangan menempel di titik pegang selama memegang, tanpa celah atau tembus
+- [ ] Benda berat terlihat berat
+- [ ] Puncak gestur tepat di kata yang ditekan
+- [ ] Mata dan mulut tidak tertutup saat bicara
+- [ ] Kedua tangan tidak bercermin tanpa alasan
