@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, dan bagian 30 pengatur mutunya.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1103,3 +1103,25 @@ Permintaan pengguna: "Tambah ini di aturan dan jangan render dulu", lalu daftar 
 1. Buat 7 dan 8, lalu lengkapi yang masih sebagian, mulai dari yang dipakai film berikutnya.
 2. Render **satu gambar uji** dan ukur detik per frame dengan dan tanpa teknik berat (perkiraan paling berat: 7, 9, 16, 17).
 3. Kirim gambar dan perkiraan waktu render ke pengguna, lalu tunggu persetujuan sebelum dipakai di film.
+
+## 30. Delapan pengatur mutu (usulan Claude, disetujui pengguna "Ya", 2 Jan 2027)
+Menjaga supaya teknik di bagian 29 tidak saling merusak. Angka di bagian ini usulan Claude dan **belum diuji**; sesuaikan sesudah gambar uji pertama. Render tetap ditahan (29).
+
+1. **Anti-kedip**: daun, tekstur, garis, pantulan, dan bayangan tidak berkelip atau merayap saat kamera atau benda bergerak. Noise menempel pada benda, bukan pada layar. Detail halus dikurangi di kejauhan. Cek: bandingkan frame berurutan di adegan yang kameranya bergerak, karena gambar diam tidak menunjukkan masalah ini.
+2. **Tokoh menyatu dengan latar** (melengkapi 17.8): teknik dunia ikut mengenai tokoh. Warna cahaya tempat jatuh ke badan, bayangan tokoh mengikuti tonjolan tanah, kabut menipiskan tokoh yang jauh, lantai mengilap memantulkannya. Kaki meninggalkan jejak, debu, atau percikan bila tanahnya memungkinkan. Mata, mulut, dan kulit putih tetap jelas.
+3. **Fokus kamera**: latar sedikit kabur saat tokoh bicara atau bereaksi dari dekat; seluruh gambar jelas saat tempat, petunjuk, atau benda tanaman (28.2) penting. Pindah fokus hanya untuk mengarahkan mata. Tokoh yang sedang bicara tidak pernah kabur.
+4. **Permukaan ikut cuaca dan usia**: saat hujan, aspal, tanah, dan tembok menggelap dan mengilap bertahap, genangan muncul di bagian rendah, lalu mengering perlahan. Debu, lumut, karat, goresan, dan noda ditempatkan karena alasan (lembap, sering disentuh, terlindung), bukan acak merata.
+5. **Batas berat render**: benda jauh memakai bentuk lebih sederhana, bayangan hanya dari benda yang terlihat pengaruhnya, benda di luar bingkai tidak digambar. Patokan awal: film lalu sekitar 4,2 detik per gambar per pekerja. Adegan yang lebih dari dua kali patokan disederhanakan atau dilaporkan dulu ke pengguna. Penyederhanaan tidak boleh tampak sebagai lompatan bentuk.
+6. **Tempat konsisten**: satu tempat dibuat dari satu kode dan satu seed. Letak pintu, meja, noda, dan tanaman sama di semua adegan dan sudut. Yang berubah hanya karena cerita, dan perubahan itu dibawa ke adegan berikutnya (meja yang patah tetap patah).
+7. **Suara tempat** (melengkapi poin 19 dan 29 aturan animasi): tiap tempat punya suara dasar sendiri (kelas, lorong, kantin, halaman, jalan). Gema mengikuti besar dan bahan ruangan; suara dari balik pintu lebih redam dan pelan. Suara dasar tidak terputus kasar saat sudut kamera berganti, selalu di bawah dialog, dan boleh berhenti mendadak untuk lelucon atau ketegangan. Hemat kredit ElevenLabs: pakai ulang suara yang sudah ada sebelum membuat baru, dan jangan membuat dua kali.
+8. **Gerak kamera beralasan** (melengkapi 13.3): sebelum membuat adegan, tulis satu alasan gerak kameranya: mengikuti orang, mengungkap sesuatu, mendekat ke perasaan, atau menunjukkan besarnya tempat. Tanpa alasan, kamera diam. Gerak mulai dan berhenti halus, dan berhenti sebelum lelucon supaya leluconnya terbaca.
+
+### 30.1 Pemeriksaan tiap adegan
+- [ ] Minimal 4 teknik dari bagian 29 yang cocok, dan gambar contohnya disebut
+- [ ] Tidak ada kedip di frame berurutan
+- [ ] Tokoh menerima cahaya, bayangan, dan pijakan tempat itu
+- [ ] Yang penting berada dalam fokus
+- [ ] Permukaan sesuai cuaca dan kejadian sebelumnya
+- [ ] Waktu render masih dalam batas
+- [ ] Letak benda sama dengan adegan lain di tempat itu
+- [ ] Ada suara tempat, dan kamera punya alasan bergerak

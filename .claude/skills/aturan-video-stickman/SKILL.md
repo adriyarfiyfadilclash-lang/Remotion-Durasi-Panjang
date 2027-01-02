@@ -7,7 +7,7 @@ description: "Aturan video animasi stickman kepala putih Arke (versi durasi panj
 
 **Versi durasi panjang: 16:9, 10-15 menit.** Bagian "Pola cerita" (bagian 28 file lengkap) menang atas semuanya, lalu "PATOKAN UTAMA" (bagian 27), lalu "Permintaan terbaru" (bagian 26).
 
-Aturan lengkap (bagian 0-18 dan 24-29, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
+Aturan lengkap (bagian 0-18 dan 24-30, 40 poin animasi, Hybrid 2.5D, naskah dan komedi, penggerak cerita, gaya latar Stylized Semi-Realistic 3D, cahaya 24 jam, dan daftar tema terpakai) ada di file `docs/ATURAN-VIDEO.md` di repo ini. Baca file itu seluruhnya sebelum mulai mengerjakan film. Bila file tidak ada, minta Arke mengirim ulang file ATURAN-VIDEO. Bila isi file dan ringkasan ini berbeda, file yang menang.
 
 File patokan yang disebut aturan (PATOKAN-GAYA.png, PATOKAN-GERAK.mp4, Contoh_Gerak_Paus.mp4, kapal-pulau/film/kemas2.py, tiga/paus/proyek/src/kotak/hidup.ts) belum tentu ada. Bila tidak ada, bilang ke Arke dan minta dikirim; jangan mengarang isinya.
 
@@ -24,6 +24,7 @@ Hasil bedahan channel TOI. Ambil polanya saja; cerita, kalimat, tokoh, dan gamba
 ## Dua puluh teknik latar 3D (bagian 29, diminta Arke 2 Jan 2027, WAJIB)
 Displacement, procedural texture, alpha-cut foliage, instancing, soft shadow, subsurface scattering, planar reflection, animated normal, volumetric fog, emissive + bloom, noise displacement, procedural modeling, instanced foliage, PBR material, shadow mapping, water shader, volumetric light, sky lighting, particle system, bloom + color grading. Hanya untuk dunia 3D; tokoh tetap 2D datar.
 **Tiap adegan memakai minimal 4 teknik yang cocok dengan tempatnya**, dibandingkan dengan gambar contoh sebelum dianimasikan. Rincian dan status kodenya di bagian 29.
+**Delapan pengatur mutu (bagian 30, WAJIB)**: anti-kedip, tokoh menyatu dengan latar, fokus kamera, permukaan ikut cuaca, batas berat render, tempat konsisten, suara tempat, gerak kamera beralasan. Isi daftar periksa 30.1 untuk tiap adegan.
 **Semua render ditahan**, termasuk gambar uji, sampai Arke menyuruh dengan jelas.
 
 ## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, menang atas semua kecuali bagian 28)
