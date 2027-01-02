@@ -1127,7 +1127,7 @@ Menjaga supaya teknik di bagian 29 tidak saling merusak. Angka di bagian ini usu
 - [ ] Ada suara tempat, dan kamera punya alasan bergerak
 
 ## 31. Lima belas teknik gerak kaki dan tubuh (permintaan pengguna, 2 Jan 2027)
-Permintaan pengguna: "Saran untuk gerakan kaki", lalu lima belas nama teknik di bawah, dan "Jangan ubah style animasi pertahankan karakter tetap menggunakan style". Nama teknik dari pengguna; penjelasan, angka, dan status ditulis Claude sesudah membaca kode. Melengkapi 0b, bagian 3 (poin 1-7), dan bagian 14. Render tetap ditahan (29).
+Permintaan pengguna: "Saran untuk gerakan kaki", lalu lima belas nama teknik di bawah, dan "Jangan ubah style animasi pertahankan karakter tetap menggunakan style". Nama teknik dari pengguna; penjelasan, angka, dan status ditulis Claude sesudah membaca kode. Melengkapi 0b, bagian 7 (poin 1-7), dan bagian 14. Render tetap ditahan (29).
 
 ### 31.1 Gaya tetap terkunci (MENANG atas semua teknik di bawah)
 - Yang berubah hanya **gerak**, bukan gambar: kepala putih besar, badan kacang kecil, tangan dan kaki garis hitam tipis yang panjang, garis luar, wajah, baju, dan ukuran tubuh tetap (27.1, 27.3).
