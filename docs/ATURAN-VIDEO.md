@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, dan bagian 30 pengatur mutunya.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D, bagian 30 pengatur mutunya, dan bagian 31 gerak kaki dan tubuh.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1125,3 +1125,47 @@ Menjaga supaya teknik di bagian 29 tidak saling merusak. Angka di bagian ini usu
 - [ ] Waktu render masih dalam batas
 - [ ] Letak benda sama dengan adegan lain di tempat itu
 - [ ] Ada suara tempat, dan kamera punya alasan bergerak
+
+## 31. Lima belas teknik gerak kaki dan tubuh (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Saran untuk gerakan kaki", lalu lima belas nama teknik di bawah, dan "Jangan ubah style animasi pertahankan karakter tetap menggunakan style". Nama teknik dari pengguna; penjelasan, angka, dan status ditulis Claude sesudah membaca kode. Melengkapi 0b, bagian 3 (poin 1-7), dan bagian 14. Render tetap ditahan (29).
+
+### 31.1 Gaya tetap terkunci (MENANG atas semua teknik di bawah)
+- Yang berubah hanya **gerak**, bukan gambar: kepala putih besar, badan kacang kecil, tangan dan kaki garis hitam tipis yang panjang, garis luar, wajah, baju, dan ukuran tubuh tetap (27.1, 27.3).
+- Tokoh tetap 2D datar. Teknik yang berasal dari 3D ditiru pada titik sendi 2D. Tidak ada tulang 3D, otot, betis, paha berdaging, atau telapak realistis.
+- Panjang paha, betis, lengan atas, dan lengan bawah tidak memanjang, kecuali regangan sesaat untuk lelucon.
+- Rasa geraknya tetap kartun yang jelas dan lucu, bukan rekaman gerak manusia. Bila hasilnya jadi realistis atau kaku, teknik itu dikurangi.
+
+### 31.2 Teknik
+| No | Teknik | Aturan pakai | Status kode |
+|---|---|---|---|
+| 1 | Gait | Pola langkah sesuai orang dan keadaan: santai, buru-buru, mengendap, lelah, takut, tua, anak kecil, berlari. Tiap tokoh punya cara jalan sendiri yang tetap | Sebagian: satu pola dengan kadar lari (`jalan` di `src/stik/stikAlat.ts`) |
+| 2 | Foot locking | Telapak yang menapak diam di satu titik dunia sampai diangkat, juga saat kamera bergerak | Ada untuk jalan lurus |
+| 3 | Counter rotation | Bahu dan lengan berlawanan dengan pinggul dan kaki; kepala tetap menghadap tujuan | Sebagian: ayunan lengan |
+| 4 | Overlapping action | Rambut, ujung baju, tas, dan tangan menyusul beberapa gambar sesudah badan berhenti | Sebagian |
+| 5 | Additive lean | Condong ke depan saat mulai, ke belakang saat mengerem, ke dalam saat berbelok; ditambahkan di atas gerak yang sedang berjalan | Sebagian |
+| 6 | Stride warping | Panjang dan jumlah langkah menyesuaikan jarak, supaya sampai tepat tanpa meluncur | Ada untuk jalan lurus |
+| 7 | Anticipation | Merunduk atau mundur sedikit sebelum melompat, lari, mengangkat, atau kaget | Dibuat manual per adegan |
+| 8 | Hang time | Tertahan sebentar di puncak lompatan; lebih lama untuk lelucon, pendek untuk bahaya | Belum ada |
+| 9 | Landing recovery | Mendarat dengan lutut menekuk, badan turun, lalu tegak lagi; makin tinggi jatuhnya makin lama pulihnya | Belum ada |
+| 10 | Motion warping | Jalur lompat atau langkah digeser halus supaya mendarat atau berhenti tepat di kursi, tangga, atau pintu | Belum ada |
+| 11 | Surface normal | Telapak miring dan tinggi kaki mengikuti tanah, tangga, atau tanjakan; badan tetap menjaga keseimbangan | Belum ada |
+| 12 | Hand IK | Tangan benar-benar sampai dan menempel di benda selama dipegang; siku menekuk wajar | Sebagian: sendi dua ruas ada, titik pegang masih diisi manual |
+| 13 | Inertialization | Pindah gerak (jalan ke lari, lari ke diam) meneruskan kecepatan sebelumnya, tanpa loncatan pose | Belum ada |
+| 14 | Kinetic chain | Tenaga merambat berurutan: kaki, pinggul, badan, bahu, siku, tangan. Dipakai saat melempar, mendorong, menendang, dan mengangkat | Belum ada |
+| 15 | Active ragdoll | Saat tersandung, terdorong, atau jatuh, tubuh lemas mengikuti benturan tetapi tetap berusaha seimbang, lalu bangkit | Belum ada; ditiru dengan pegas |
+
+### 31.3 Cara memakai
+- **Dasar setiap langkah**: 1, 2, 3, 5, dan 6. Nomor 4, 7, dan 13 dipakai pada setiap perubahan gerak. Nomor 8 sampai 12, 14, dan 15 dipakai saat ada lompatan, jatuh, benda, tanjakan, atau benturan.
+- Gerak besar hanya untuk kejadian atau lelucon. Tokoh yang sedang bicara tidak ikut bergoyang berlebihan, supaya wajahnya terbaca.
+- Arfiy berjalan agak cepat dan condong sedikit ke depan, sesuai sifatnya yang cepat menyanggupi (usulan Claude, boleh diubah). Cara jalannya sama di semua video.
+- Render dikerjakan per potongan, jadi nomor 13 dan 15 tidak boleh bergantung pada gambar sebelumnya: dihitung langsung dari nomor frame atau dari data yang disiapkan sekali. Hasil tiap frame harus selalu sama.
+- Film dirender 15 gambar per detik. Ancang-ancang, tahanan di puncak, dan pendaratan masing-masing minimal 2 gambar supaya terlihat.
+
+### 31.4 Pemeriksaan
+- [ ] Bentuk tokoh sama persis dengan gambar acuannya, sebelum dan sesudah teknik dipakai
+- [ ] Telapak yang menapak tidak bergeser, tidak melayang, dan tidak tembus tanah
+- [ ] Lutut dan siku tidak berbalik arah atau meloncat
+- [ ] Mulai, berhenti, dan berbelok punya ancang-ancang dan sisa gerak
+- [ ] Tangan menempel pada benda selama dipegang
+- [ ] Cara jalan tiap tokoh bisa dibedakan dari siluetnya
+- [ ] Diperiksa dari rangkaian gambar berurutan, bukan satu gambar
