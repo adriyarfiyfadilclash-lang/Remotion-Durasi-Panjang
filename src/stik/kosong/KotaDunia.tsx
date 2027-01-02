@@ -46,7 +46,7 @@ export const Halte: React.FC<{ pos: V3; arah?: number }> = ({ pos, arah = 0 }) =
 /** Daun kering dan plastik yang menggelinding di jalan. */
 const Serpih: React.FC = () => { const t = useCurrentFrame() / 15; return <>{Array.from({ length: 34 }, (_, i) => { const x = ((acak(i * 3) * 22 + t * (0.3 + acak(i) * 0.5)) % 22) - 11, z = 1.5 - acak(i * 7) * 32; return <mesh key={i} position={[x, 0.03 + 0.05 * Math.abs(Math.sin(t * 3 + i)), z]} rotation={[-1.4 + 0.3 * Math.sin(t * 4 + i), 0, acak(i * 5) * 6 + t]} scale={0.7 + acak(i * 11) * 0.8} castShadow><circleGeometry args={[0.11, 5]} /><meshStandardMaterial color={["#c98a3c", "#a8622c", "#d9b45a", "#f4f1e6"][i % 4]} side={THREE.DoubleSide} roughness={0.9} /></mesh>; })}</>; };
 
-export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "mati"; kabut?: [number, number] }> = ({ iklan = 1, lampu = "merah", kabut = [45, 210] }) => {
+export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "mati"; kabut?: [number, number]; /** false: tanpa papan iklan (untuk gambar sampul). */ papan?: boolean }> = ({ iklan = 1, lampu = "merah", kabut = [45, 210], papan = true }) => {
   const k = useCahaya(), aspal = useLukis("#6c6f78", ["#5b5e67", "#7e818a", "#64676f"], 81, { ulang: [7, 40], bintik: 2600 }), paving = useLukis("#c9b99c", ["#b3a184", "#dccdb2"], 82, { ulang: [3, 60], bintik: 700, garis: (c) => { c.strokeStyle = "rgba(90,70,50,.35)"; c.lineWidth = 5; for (let i = 0; i <= 4; i++) { c.beginPath(); c.moveTo(0, i * 128); c.lineTo(512, i * 128); c.stroke(); c.beginPath(); c.moveTo(i * 128, 0); c.lineTo(i * 128, 512); c.stroke(); } } }), tanah = useLukis("#9fae7a", ["#8a9a66", "#b4bf8e"], 83, { ulang: [30, 30] });
   const putih = <meshStandardMaterial color="#f6f1e2" roughness={0.9} transparent opacity={0.92} />, kuning = <meshStandardMaterial color="#f0c04a" roughness={0.9} />;
   const beton = <meshStandardMaterial color="#c4bdb0" roughness={0.95} />;
@@ -61,7 +61,7 @@ export const KotaDunia: React.FC<{ iklan?: number; lampu?: "merah" | "hijau" | "
     <mesh rotation={REBAH} position={[-4.9, 0.013, -3.3]}><planeGeometry args={[9, 0.3]} />{putih}</mesh>
     <LampuMerah pos={[-10.7, 0.18, -3.9]} nyala={lampu} /><LampuMerah pos={[10.7, 0.18, -2.6]} nyala={lampu} />
     <Halte pos={[12.5, 0.18, -13.5]} arah={-0.42} />
-    <PapanIklan pos={[-11.3, 0.18, -15.6]} arah={0.28} nyala={iklan} />
+    {papan && <PapanIklan pos={[-11.3, 0.18, -15.6]} arah={0.28} nyala={iklan} />}
     {GEDUNG.map((g) => <Gedung key={g.b} g={g} />)}
     {/* Jalan layang */}
     <group position={[0, 0, -66]}><mesh position={[0, 8.6, 0]} castShadow receiveShadow><boxGeometry args={[150, 1.1, 7]} />{beton}</mesh><mesh position={[0, 9.5, 3.4]} castShadow><boxGeometry args={[150, 0.8, 0.25]} /><meshStandardMaterial color="#dcd5c6" roughness={0.9} /></mesh>{[-32, -11.6, 11.6, 32].map((x) => <mesh key={x} position={[x, 4, 0]} castShadow><cylinderGeometry args={[0.9, 0.9, 8.2, 18]} />{beton}</mesh>)}</group>

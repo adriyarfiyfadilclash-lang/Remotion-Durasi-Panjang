@@ -10,6 +10,7 @@ import { StikArfiy, StikFinal, StikPemeran } from "./stik/Lembar";
 import { KosongHewan, KosongHook, KosongOrang, KosongSiluet } from "./stik/kosong/LembarKosong";
 import { FILM } from "./film/jamFilm";
 import { FilmKosong } from "./stik/kosong/FilmKosong";
+import { SampulKosong } from "./stik/kosong/Sampul";
 import { FILM as KOSONG } from "./stik/kosong/film";
 import tes from "./data/tes.json";
 
@@ -25,6 +26,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="StikFinal" component={StikFinal} width={1920} height={1080} />
     <Still id="KosongOrang" component={KosongOrang} width={1920} height={1080} />
     <Still id="KosongHewan" component={KosongHewan} width={1920} height={1080} />
+    <Still id="SampulKosong" component={SampulKosong} width={1920} height={1080} defaultProps={{}} />
     <Still id="KosongHook" component={KosongHook} width={1920} height={1080} />
     <Still id="KosongSiluet" component={KosongSiluet} width={1920} height={1080} />
     <Still id="Sampul" component={Sampul} width={1920} height={1080} />
