@@ -33,7 +33,7 @@ Gait, foot locking, counter rotation, overlapping action, additive lean, stride 
 Hanya Arfiy yang tetap. Semua tokoh lain dibuat baru dari tema: beda kepala, rambut, tinggi, badan, baju, barang, dan cara berdiri (minimal lima dari tujuh). Tidak memakai ulang tokoh lama demi cepat, termasuk untuk gambar contoh. Uji siluet wajib dikirim.
 
 ## Pakaian sesuai tempat dan kegiatan (bagian 34, diminta Arke 2 Jan 2027, WAJIB)
-Berlaku untuk semua tokoh, termasuk Arfiy. Sebelum tiap adegan, tentukan tempat, jam, cuaca, kegiatan, dan sempat ganti baju atau tidak; baju, alas kaki, dan barang mengikuti itu. Arfiy yang berganti tetap punya satu sentuhan merah bata. Salah kostum hanya boleh sebagai lelucon yang ditanggapi tokoh lain. Selalu sopan. Tabel tempat dan daftar periksa di bagian 34.
+Berlaku untuk semua tokoh, termasuk Arfiy. Sebelum tiap adegan, tentukan tempat, jam, cuaca, kegiatan, dan sempat ganti baju atau tidak; baju, alas kaki, dan barang mengikuti itu. Baju Arfiy ditetapkan per film menurut kebutuhan tema dan ditunjukkan di lembar tokoh; selalu ada satu sentuhan merah bata selama masuk akal. Salah kostum hanya boleh sebagai lelucon yang ditanggapi tokoh lain. Selalu sopan. Tabel tempat dan daftar periksa di bagian 34.
 
 ## Gerak tangan (bagian 32, diminta Arke 2 Jan 2027, WAJIB)
 Arm swing, arc, wrist lag, elbow control, hand shape, finger transition, reach, contact lock, grip fit, weight, two-hand coordination, gesture on beat, gesture hold, hand acting, release dan follow-through. Lengan tetap garis tipis dan jari tetap garis pendek. Satu kalimat paling banyak satu gestur besar; tangan tidak menutupi mata atau mulut saat bicara. Rincian dan daftar periksa di bagian 32.

@@ -1232,7 +1232,7 @@ Permintaan pengguna: "Sekarang pakaian harus menyesuaikan tema maksudnya itu ket
 1. Sebelum menggambar tiap adegan, jawab: **di mana, jam berapa, cuacanya apa, sedang apa, dan apakah ia sempat berganti baju?** Pakaian mengikuti jawabannya.
 2. **Uji masuk akal**: apakah orang sungguhan memakai ini di sini? Bila tidak, ganti.
 3. Yang disesuaikan bukan hanya baju, tetapi juga **alas kaki, tas, topi, kacamata, dan barang di tangan**. Di dalam rumah tanpa sepatu, tidur tanpa tas, di kamar mandi tanpa HP kecuali itu leluconnya.
-4. Arfiy memakai baju khasnya untuk kegiatan sehari-hari. Bila tempatnya tidak cocok, ia berganti, dengan **satu sentuhan merah bata** (handuk, garis celana, keliman). Kepala dan rambutnya tidak berubah.
+4. **Baju Arfiy ditentukan per film menurut kebutuhan tema** (pengguna: "Sesuaikan kebutuhan tema nantinya di aturan", 2 Jan 2027), tidak dikunci sekarang. Saat menulis naskah, tetapkan baju utamanya untuk film itu dan baju gantinya untuk tiap tempat, lalu tunjukkan di lembar tokoh. Baju khas 28.3 dipakai bila temanya sehari-hari dan cocok. Di tema lain ia mengikuti tema (sekolah: seragam), dengan **satu sentuhan merah bata** (luaran, handuk, garis celana, keliman) selama masuk akal. Kepala dan rambutnya tidak berubah.
 5. Tokoh lain juga berganti, dan tetap dikenali dari kepala, rambut, dan warna khasnya.
 6. **Salah kostum hanya boleh bila itu leluconnya**, dan tokoh lain harus bereaksi. Contoh: Ketua OSIS tetap berjas saat berenang karena terlalu resmi. Bila tidak ada yang bereaksi, itu kesalahan gambar.
 7. **Kesinambungan**: baju berganti hanya bila waktu atau tempat berganti dan ia sempat berganti. Orang yang mendadak terbangun tetap berbaju tidur. Baju basah, kotor, atau sobek tetap begitu sampai diganti.
