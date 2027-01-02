@@ -1,6 +1,6 @@
 # Aturan video (versi durasi panjang)
 
-Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah sepuluh teknik latar 3D.
+Berlaku untuk repo Remotion-Durasi-Panjang: **16:9, 10-15 menit**. Urutan menang: bagian 28 (pola cerita, baju khas, jarak gambar), lalu bagian 27 (gaya pantai dan listrik, tokoh 2D), lalu bagian 26 (rasio, durasi, Arfiy, channel), lalu bagian lain. Bagian 29 menambah dua puluh teknik latar 3D.
 
 ## 0. Gaya gambar (TERKUNCI, disetujui pengguna)
 Patokan: `PATOKAN-GAYA.png` dan dua video contoh (Samurai dan Bank). Aturan lain hanya MENAMBAH detail dan kualitas gerak. Bila bertentangan, bagian ini yang menang, kecuali tampilan latar: untuk itu bagian 17 yang menang. Gaya hanya berubah bila pengguna memintanya dengan jelas.
@@ -1053,31 +1053,53 @@ Untuk cerita pengandaian (27.6), susunan ini menggantikan resep 27.4 nomor 2, 3,
 - [ ] Kejutan terakhir baru dan lucu
 - [ ] Tidak ada kejadian, kalimat, atau tokoh yang sama dengan video TOI
 
-## 29. Sepuluh teknik latar 3D (permintaan pengguna, 2 Jan 2027)
-Permintaan pengguna: "Tambah ini di aturan dan jangan render dulu", dengan sepuluh teknik di bawah. Nama teknik dari pengguna; cara pakai, batas, dan status ditulis Claude sesudah membaca kode, dan boleh diubah. Melengkapi bagian 17 dan 18. Berlaku untuk **dunia 3D saja**; tokoh tetap 2D datar (27.1).
+## 29. Dua puluh teknik latar 3D (permintaan pengguna, 2 Jan 2027)
+Permintaan pengguna: "Tambah ini di aturan dan jangan render dulu", lalu daftar lengkap di 29.1. Isi tiap nomor di 29.1 dan butir "Cek" adalah kata pengguna; 29.2 sampai 29.4 ditulis Claude sesudah membaca kode, dan boleh diubah. Melengkapi bagian 17 dan 18. Berlaku untuk **dunia 3D saja**; tokoh tetap 2D datar (27.1).
 
 **Semua render ditahan**, termasuk gambar uji, sampai pengguna menyuruh dengan jelas. Gerbang suara dan render (24.7, 26.9) tetap berlaku sesudah itu.
 
-| No | Teknik | Dipakai untuk | Aturan pakai | Status kode per 2 Jan 2027 |
-|---|---|---|---|---|
-| 1 | Displacement | Tanah tidak rata, jalan berlubang, gundukan, ombak, genting | Hanya permukaan besar atau yang dekat kamera; tinggi kecil; kaki tokoh tetap menapak pada tinggi tanah yang sama | Sebagian: bentuk digerakkan di pantai, belum ada untuk tanah dan jalan |
-| 2 | Procedural texture | Tembok, aspal, kayu, tanah, kain latar | Dibuat dari kode dengan angka acak berbenih; tidak ada bidang besar polos; di belakang wajah tokoh lebih tenang | Ada (`kanvas`, `acak` di `src/stik/kampung/bahan.tsx`) |
-| 3 | Alpha-cut foliage | Daun, rumput, semak, pagar tanaman | Potongan tegas (`alphaTest`), bukan transparan halus, supaya urutan gambar benar; bayangannya ikut berbentuk daun | Ada sebagian (`bahan.tsx`) |
-| 4 | Instancing | Rumput, pohon, kursi, genting, jendela, pagar | Wajib bila benda yang sama lebih dari sekitar 20; ukuran, arah, dan warna divariasikan | Ada (`InstancedMesh`) |
-| 5 | Soft shadow | Semua adegan | Satu sumber bayangan utama; tepi lembut; selalu ada bayangan sentuh di bawah kaki dan benda | Ada; kelembutan yang melebar menurut jarak belum |
-| 6 | Subsurface scattering | Daun melawan matahari, kain tipis, lilin, lampion, es | Ditiru dengan cahaya tembus dari belakang; tidak dipakai di kulit tokoh | Sebagian: daun saja (`tanaman.tsx`) |
-| 7 | Planar reflection | Lantai sekolah mengilap, genangan, air tenang, kaca | Paling banyak satu bidang pantul per adegan; resolusi rendah dan agak kabur; tokoh ikut terpantul | Belum ada |
-| 8 | Animated normal | Riak air, genangan kena hujan, kain berkibar halus | Dua lapis bergeser ke arah berbeda, dihitung dari nomor frame | Belum ada |
-| 9 | Volumetric fog | Pagi, hutan, berkas cahaya jendela, debu, panggung | Tipis; wajah dan tulisan tetap terbaca; ada alasan di cerita | Sebagian: kabut jarak dan berkas cahaya (`CahayaLangit.ts`), belum berupa kabut bervolume |
-| 10 | Emissive + bloom | Lampu, layar, papan nyala, matahari, benda ajaib | Hanya sumber cahaya yang berpendar; kepala putih dan langit tidak ikut silau | Emissive ada, bloom belum ada |
+### 29.1 Daftar teknik
+1. **Displacement**: tanah, batu, jalan, atap punya tonjolan nyata (displacementMap atau geser verteks).
+2. **Procedural texture**: kayu, batu, tanah, karat, noda dibuat dari noise ber-seed di kode.
+3. **Alpha-cut foliage**: daun, rumput, semak dari bidang bertekstur dengan alphaTest, dipasang bersilang.
+4. **Instancing**: benda banyak (rumput, daun, genteng, batu, orang jauh) pakai InstancedMesh dengan variasi dari seed.
+5. **Soft shadow**: tepi bayangan lembut, makin kabur makin jauh; bayangan kontak tetap tajam.
+6. **Subsurface scattering**: daun, buah, lilin, kain tipis menyala hangat saat cahaya dari belakang.
+7. **Planar reflection**: lantai mengilap, genangan, kaca, air memantulkan benda, sedikit buram.
+8. **Animated normal**: air, kain, daun beriak lewat normal map yang bergeser menurut frame.
+9. **Volumetric fog**: kabut dan berkas cahaya mengikuti sumber cahaya, waktu, dan cuaca; tidak menutupi tokoh.
+10. **Emissive + bloom**: lampu, layar, api, neon, jendela malam menyala dengan bloom secukupnya, tidak silau.
+11. **Noise displacement**: tanah, bukit, jalan rusak, tumpukan pasir digeser noise ber-seed berlapis, bukan bidang rata.
+12. **Procedural modeling**: rumah, pagar, genteng, rak, tiang, kabel dibangun dari kode dengan variasi dari seed.
+13. **Instanced foliage**: rumput, semak, pohon, daun gugur pakai InstancedMesh dengan variasi dan goyangan angin searah.
+14. **PBR material**: tiap bahan punya warna, kekasaran, dan logam sendiri (kayu, seng, kaca, kain, aspal), tetap gaya kartun.
+15. **Shadow mapping**: bayangan lampu utama cukup tajam, tanpa gerigi atau bocor; bayangan kontak tetap ada.
+16. **Water shader**: air beriak, memantulkan langit, lebih gelap di dalam, berbuih di tepi.
+17. **Volumetric light**: berkas cahaya terlihat lewat jendela, celah atap, lampu jalan, sela daun.
+18. **Sky lighting**: langit dan cahayanya ikut waktu dan cuaca bagian 18, awan bergerak; saat badai kilat boleh menerangi sesaat.
+19. **Particle system**: debu, asap, uap, percikan, hujan, daun terbang, kunang-kunang dengan gravitasi, angin, dan umur dari seed.
+20. **Bloom + color grading**: pendar secukupnya; warna tiap adegan diselaraskan dengan waktu dan suasana, sama di tempat dan waktu yang sama.
 
-### 29.1 Cara memakai
-- Kesepuluhnya tersedia sebagai alat, **tidak harus muncul semua dalam satu adegan**. Nomor 2, 4, dan 5 dasar setiap adegan; sisanya dipilih bila cocok dengan tempat, cuaca, dan ceritanya.
-- Semua gerak dihitung dari nomor frame, hasil tiap frame selalu sama, tanpa `Math.random()`.
-- Tokoh harus tetap paling mudah terlihat (17.8). Efek yang membuat tokoh kalah menonjol dikurangi.
-- Mesin render tidak punya GPU (17.11). Bila suatu teknik hanya ditiru, sebutkan dengan jujur. Yang diperkirakan paling berat: 7, 9, dan 10; ukur dulu.
+**Cek (WAJIB)**: tiap adegan memakai minimal 4 teknik yang cocok dengan tempatnya, dibandingkan dengan gambar contoh sebelum dianimasikan.
 
-### 29.2 Urutan kerja sesudah pengguna mengizinkan
-1. Buat teknik yang belum ada: 7, 8, 10, lalu lengkapi 1, 5, 6, dan 9.
-2. Render **satu gambar uji** dan ukur detik per frame dengan dan tanpa teknik berat.
+### 29.2 Cara memakai
+- Yang berpasangan dikerjakan sebagai satu sistem: 1 dengan 11, 3 dan 4 dengan 13, 5 dengan 15, 9 dengan 17, 10 dengan 20. Saat menghitung minimal 4, satu pasangan dihitung satu, supaya adegannya benar-benar kaya.
+- Nomor 5 dan 15: bayangan kontak tajam, tepi bayangan melembut menurut jarak dari bendanya. "Cukup tajam" berarti bersih, bukan keras.
+- Nomor 4: orang jauh tetap gambar 2D datar yang digandakan, bukan tokoh 3D.
+- Nomor 8: untuk daun dan kain di kejauhan saja; yang dekat digerakkan bentuknya.
+- Semua gerak dihitung dari nomor frame dan semua acak dari seed; `Math.random()` dilarang.
+- Tulis teknik yang dipakai tiap adegan di daftar adegan, bersama gambar contoh yang dibandingkan. Gambar contoh bawaan: `docs/patokan-pantai-listrik.jpg`; gambar yang disetujui pengguna untuk film itu menggantikannya.
+- Tokoh harus tetap paling mudah terlihat (17.8). Kurangi efek yang membuat tokoh kalah menonjol.
+- Mesin render tidak punya GPU (17.11). Bila suatu teknik hanya ditiru, sebutkan dengan jujur.
+
+### 29.3 Status kode per 2 Jan 2027 (dibaca dari kode, belum diuji ulang)
+| Keadaan | Nomor |
+|---|---|
+| Ada | 2, 4, 10 (pendar di `src/LightingSystem/Olah.tsx`), 12, 14, 15, 18 |
+| Sebagian | 1 dan 11 (bentuk baru digerakkan di beberapa benda, belum untuk tanah dan jalan), 3, 5 (belum melembut menurut jarak), 6 (daun saja), 9 dan 17 (kabut jarak dan berkas cahaya di `CahayaLangit.ts`), 13, 16, 19 (tersebar per adegan), 20 (kepekatan warna ada, penyelarasan per tempat dan waktu belum) |
+| Belum ada | 7, 8 |
+
+### 29.4 Urutan kerja sesudah pengguna mengizinkan
+1. Buat 7 dan 8, lalu lengkapi yang masih sebagian, mulai dari yang dipakai film berikutnya.
+2. Render **satu gambar uji** dan ukur detik per frame dengan dan tanpa teknik berat (perkiraan paling berat: 7, 9, 16, 17).
 3. Kirim gambar dan perkiraan waktu render ke pengguna, lalu tunggu persetujuan sebelum dipakai di film.

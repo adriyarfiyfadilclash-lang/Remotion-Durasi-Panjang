@@ -21,8 +21,9 @@ Hasil bedahan channel TOI. Ambil polanya saja; cerita, kalimat, tokoh, dan gamba
 - **Jarak**: setengah badan untuk bicara dan bereaksi, badan utuh untuk aksi dan tempat.
 - Thumbnail: satu kejadian mustahil, wajah besar, paling banyak tiga kata.
 
-## Sepuluh teknik latar 3D (bagian 29, diminta Arke 2 Jan 2027)
-Displacement, procedural texture, alpha-cut foliage, instancing, soft shadow, subsurface scattering, planar reflection, animated normal, volumetric fog, emissive + bloom. Hanya untuk dunia 3D; tokoh tetap 2D datar. Dipilih sesuai adegan, tidak harus semua sekaligus. Aturan pakai dan status kodenya di bagian 29.
+## Dua puluh teknik latar 3D (bagian 29, diminta Arke 2 Jan 2027, WAJIB)
+Displacement, procedural texture, alpha-cut foliage, instancing, soft shadow, subsurface scattering, planar reflection, animated normal, volumetric fog, emissive + bloom, noise displacement, procedural modeling, instanced foliage, PBR material, shadow mapping, water shader, volumetric light, sky lighting, particle system, bloom + color grading. Hanya untuk dunia 3D; tokoh tetap 2D datar.
+**Tiap adegan memakai minimal 4 teknik yang cocok dengan tempatnya**, dibandingkan dengan gambar contoh sebelum dianimasikan. Rincian dan status kodenya di bagian 29.
 **Semua render ditahan**, termasuk gambar uji, sampai Arke menyuruh dengan jelas.
 
 ## PATOKAN UTAMA: video pantai dan listrik (bagian 27, diputuskan Arke 1 Jan 2027, menang atas semua kecuali bagian 28)
